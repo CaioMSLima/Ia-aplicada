@@ -30,6 +30,10 @@ playwright-report/
 test-results/
 blob-report/
 
+# Downloaded FFmpeg builds and generated Neo4j databases
+**/ffmpeg-portable/ffmpeg-*-essentials_build/
+**/neo4j/data/
+
 # Terraform state and local working data
 .terraform/
 *.tfstate
