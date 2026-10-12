@@ -1,0 +1,15 @@
+name: local-npm-registry
+
+services:
+  verdaccio:
+    image: verdaccio/verdaccio:6
+    container_name: local-npm-registry
+    restart: unless-stopped
+    ports:
+      - "4873:4873"
+    volumes:
+      - verdaccio-storage:/verdaccio/storage
+
+volumes:
+  verdaccio-storage:
+    name: local-npm-registry-storage

@@ -1,0 +1,6 @@
+Top 5 Most Sold Products:
+1. Beans - 4 sales
+2. Soap - 1 sale
+3. Toothpaste - 1 sale
+4. Rice - 1 sale
+5. Shampoo - 1 sale

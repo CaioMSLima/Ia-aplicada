@@ -1,0 +1,41 @@
+2026-07-12 00:05:02.818+0000 INFO  Logging config in use: File '/var/lib/neo4j/conf/user-logs.xml'
+2026-07-12 00:05:02.841+0000 INFO  Starting...
+2026-07-12 00:05:03.958+0000 INFO  This instance is ServerId{dbf200d6} (dbf200d6-5812-4015-90f8-3782d15dee47)
+2026-07-12 00:05:04.700+0000 INFO  ======== Neo4j 5.14.0 ========
+2026-07-12 00:05:31.504+0000 INFO  Bolt enabled on 0.0.0.0:7687.
+2026-07-12 00:05:32.001+0000 INFO  HTTP enabled on 0.0.0.0:7474.
+2026-07-12 00:05:32.002+0000 INFO  Remote interface available at http://localhost:7474/
+2026-07-12 00:05:32.005+0000 INFO  id: E2219825A55BBBE6316260666CEB2BE0FBF4C81C386B4E9A0948FF65AAD50BF0
+2026-07-12 00:05:32.006+0000 INFO  name: system
+2026-07-12 00:05:32.006+0000 INFO  creationDate: 2026-07-12T00:05:05.719Z
+2026-07-12 00:05:32.007+0000 INFO  Started.
+2026-07-12 00:40:06.832+0000 ERROR Client triggered an unexpected error [Neo.DatabaseError.General.UnknownError]: Failed to transmit operation result: Response write failure, reference f70d52a4-f993-4e57-b743-0f9b9ad3a0d3.
+2026-07-12 01:31:17.167+0000 ERROR Client triggered an unexpected error [Neo.DatabaseError.General.UnknownError]: Failed to transmit operation result: Response write failure, reference fb940720-5eb3-451e-aba7-23e158030e2e.
+2026-07-12 02:12:26.639+0000 ERROR Client triggered an unexpected error [Neo.DatabaseError.General.UnknownError]: Failed to transmit operation result: Response write failure, reference 07cd763d-4070-4d45-9503-89f749012884.
+2026-07-12 02:32:00.538+0000 ERROR Client triggered an unexpected error [Neo.DatabaseError.General.UnknownError]: Failed to transmit operation result: Response write failure, reference d4514319-af74-4286-8659-574016821676.
+2026-08-08 15:44:18.381+0000 INFO  Logging config in use: File '/var/lib/neo4j/conf/user-logs.xml'
+2026-08-08 15:44:18.447+0000 INFO  Starting...
+2026-08-08 15:44:19.775+0000 INFO  This instance is ServerId{dbf200d6} (dbf200d6-5812-4015-90f8-3782d15dee47)
+2026-08-08 15:44:20.517+0000 INFO  ======== Neo4j 5.14.0 ========
+2026-08-08 15:44:29.833+0000 INFO  Bolt enabled on 0.0.0.0:7687.
+2026-08-08 15:44:30.704+0000 INFO  HTTP enabled on 0.0.0.0:7474.
+2026-08-08 15:44:30.706+0000 INFO  Remote interface available at http://localhost:7474/
+2026-08-08 15:44:30.711+0000 INFO  id: E2219825A55BBBE6316260666CEB2BE0FBF4C81C386B4E9A0948FF65AAD50BF0
+2026-08-08 15:44:30.712+0000 INFO  name: system
+2026-08-08 15:44:30.713+0000 INFO  creationDate: 2026-07-12T00:05:05.719Z
+2026-08-08 15:44:30.714+0000 INFO  Started.
+2026-08-09 01:19:51.431+0000 INFO  Neo4j Server shutdown initiated by request
+2026-08-09 01:19:51.495+0000 INFO  Stopping...
+2026-08-10 11:22:33.528+0000 INFO  Logging config in use: File '/var/lib/neo4j/conf/user-logs.xml'
+2026-08-10 11:22:33.566+0000 INFO  Starting...
+2026-08-10 11:22:34.486+0000 INFO  This instance is ServerId{dbf200d6} (dbf200d6-5812-4015-90f8-3782d15dee47)
+2026-08-10 11:22:35.338+0000 INFO  ======== Neo4j 5.14.0 ========
+2026-08-10 11:22:44.827+0000 INFO  Bolt enabled on 0.0.0.0:7687.
+2026-08-10 11:22:45.491+0000 INFO  HTTP enabled on 0.0.0.0:7474.
+2026-08-10 11:22:45.493+0000 INFO  Remote interface available at http://localhost:7474/
+2026-08-10 11:22:45.496+0000 INFO  id: E2219825A55BBBE6316260666CEB2BE0FBF4C81C386B4E9A0948FF65AAD50BF0
+2026-08-10 11:22:45.497+0000 INFO  name: system
+2026-08-10 11:22:45.498+0000 INFO  creationDate: 2026-07-12T00:05:05.719Z
+2026-08-10 11:22:45.499+0000 INFO  Started.
+2026-08-10 12:44:47.300+0000 INFO  Neo4j Server shutdown initiated by request
+2026-08-10 12:44:47.334+0000 INFO  Stopping...

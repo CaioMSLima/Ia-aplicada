@@ -1,0 +1,24 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "service-token",
+      "description": "Service token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "customers-mcp": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        // "-y", "--registry=http://localhost:4873","@caio-matos/customers-mcp@latest"
+        "-y", "@caio-matos/customers-mcp@latest"
+
+      ],
+      "env": {
+        "SERVICE_TOKEN": "4e94ee95-7b79-4d2c-a5e0-4c30085bd221"
+      }
+    }
+  }
+}

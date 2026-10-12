@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "customers-mcp": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "--experimental-strip-types",
+        "./src/index.ts"
+      ],
+      "env": {
+        "SERVICE_TOKEN": "COLOQUE_O_NOVO_TOKEN_AQUI"
+      }
+    }
+  }
+}

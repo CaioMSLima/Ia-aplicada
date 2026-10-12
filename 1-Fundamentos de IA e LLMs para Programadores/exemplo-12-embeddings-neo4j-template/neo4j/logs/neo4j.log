@@ -1,0 +1,27 @@
+2026-07-10 22:11:52.801+0000 INFO  Logging config in use: File '/var/lib/neo4j/conf/user-logs.xml'
+2026-07-10 22:11:52.819+0000 INFO  Starting...
+2026-07-10 22:11:53.504+0000 INFO  This instance is ServerId{8c42d120} (8c42d120-adb9-4014-92bb-78f60ef657fa)
+2026-07-10 22:11:53.996+0000 INFO  ======== Neo4j 5.14.0 ========
+2026-07-10 22:12:13.383+0000 INFO  Bolt enabled on 0.0.0.0:7687.
+2026-07-10 22:12:13.885+0000 INFO  HTTP enabled on 0.0.0.0:7474.
+2026-07-10 22:12:13.887+0000 INFO  Remote interface available at http://localhost:7474/
+2026-07-10 22:12:13.890+0000 INFO  id: 22A793FDD78B9E80DB569F837C4C61E894F256742C33EE4957FFF680C10F9F2E
+2026-07-10 22:12:13.891+0000 INFO  name: system
+2026-07-10 22:12:13.892+0000 INFO  creationDate: 2026-07-10T22:11:54.714Z
+2026-07-10 22:12:13.892+0000 INFO  Started.
+2026-07-11 20:04:05.248+0000 INFO  Logging config in use: File '/var/lib/neo4j/conf/user-logs.xml'
+2026-07-11 20:04:05.277+0000 INFO  Starting...
+2026-07-11 20:04:06.408+0000 INFO  This instance is ServerId{8c42d120} (8c42d120-adb9-4014-92bb-78f60ef657fa)
+2026-07-11 20:04:07.416+0000 INFO  ======== Neo4j 5.14.0 ========
+2026-07-11 20:04:17.382+0000 INFO  Bolt enabled on 0.0.0.0:7687.
+2026-07-11 20:04:18.451+0000 INFO  HTTP enabled on 0.0.0.0:7474.
+2026-07-11 20:04:18.454+0000 INFO  Remote interface available at http://localhost:7474/
+2026-07-11 20:04:18.462+0000 INFO  id: 22A793FDD78B9E80DB569F837C4C61E894F256742C33EE4957FFF680C10F9F2E
+2026-07-11 20:04:18.463+0000 INFO  name: system
+2026-07-11 20:04:18.464+0000 INFO  creationDate: 2026-07-10T22:11:54.714Z
+2026-07-11 20:04:18.465+0000 INFO  Started.
+2026-07-11 20:31:42.728+0000 WARN  [bolt-18] Unsupported authentication token, missing key `principal`
+2026-07-11 20:31:42.743+0000 WARN  [bolt-19] Unsupported authentication token, missing key `principal`
+2026-07-11 20:31:42.762+0000 WARN  [bolt-20] Unsupported authentication token, missing key `principal`
+2026-07-11 23:44:13.490+0000 INFO  Neo4j Server shutdown initiated by request
+2026-07-11 23:44:13.495+0000 INFO  Stopping...
