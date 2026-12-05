@@ -1,0 +1,19 @@
+<section class="receipt" aria-labelledby="receipt-title">
+  <div class="check" aria-hidden="true">✓</div>
+  <h1 id="receipt-title">Dados confirmados</h1>
+  <p class="subtitle">Comprovante demonstrativo. Nenhuma transferência foi realizada.</p>
+
+  <p class="amount">{{ valorFormatado() }}</p>
+
+  <dl>
+    <div><dt>ID da transação</dt><dd>{{ idTransacao() }}</dd></div>
+    <div><dt>Recebedor</dt><dd>{{ nome() }}</dd></div>
+    @if (data(); as dataTransferencia) {
+      <div><dt>Data de agendamento</dt><dd>{{ dataTransferencia | date:'dd/MM/yyyy' }}</dd></div>
+    }
+    <div><dt>Tipo de transferência</dt><dd>Pix</dd></div>
+    <div><dt>Status</dt><dd class="status">Demonstração</dd></div>
+  </dl>
+
+  <button class="home-link" type="button" (click)="voltar.emit()">Voltar ao Início <span aria-hidden="true">→</span></button>
+</section>

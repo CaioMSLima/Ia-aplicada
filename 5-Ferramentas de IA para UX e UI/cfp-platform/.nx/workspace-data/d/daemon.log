@@ -1,0 +1,1522 @@
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:39.145Z - [Client] Starting new daemon server in background
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:39.155Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+DEBUG nx::native::watch::watcher: watching started origin=C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:39.842Z - [WATCHER]: Subscribed to changes within: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform (native)
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:39.862Z - Time taken for 'workspace context init' 10.731699999999933ms
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:40.230Z - New daemon starting from: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\daemon\server\server.js
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:40.230Z - New daemon __dirname: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\daemon\server
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:40.230Z - New daemon nxVersion: 24.1.0
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:40.232Z - New daemon getInstalledNxVersion(): 24.1.0
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:40.234Z - [Server] Starting outdated check interval (20ms)
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:40.235Z - Started listening on: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\bc3ccda0b99c7f39365d\d.sock
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:40.240Z - [LATEST-NX]: Pulling latest Nx...
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:40.263Z - [Client] Server available
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:40.263Z - [Client] Daemon server started, pid=34352
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:40.264Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:40.264Z - [Messenger] listen() complete
+DEBUG nx::native::watch::watcher: idle-window emitting events count=1
+DEBUG nx::native::watch::watcher:   [create] .nx/workspace-data/d/server-process.json
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:40.925Z - [AI-AGENTS]: Starting agent configuration status computation
+[isolated-plugin] spawned worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 36444, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-0-08e26260.sock)
+[isolated-plugin] spawned worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 30752, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-1-1f5b4f73.sock)
+[isolated-plugin] spawned worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 30524, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-2-ed323f68.sock)
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:40.982Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:40.983Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.430Z - Time taken for 'loadSpecifiedNxPlugins' 716.7332999999999ms
+[isolated-plugin] connected to worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 36444)
+[isolated-plugin] connected to worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 30752)
+[isolated-plugin] connected to worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 30524)
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.439Z - Established a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.439Z - Established a connection. Number of open connections: 2
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 36444) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-0-08e26260.sock
+[1m[33mTime taken for 'plugin worker 36444 code loading' 400.48670000000004ms[39m[22m
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 36444) connected
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 30752) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-1-1f5b4f73.sock
+[1m[33mTime taken for 'plugin worker 30752 code loading' 398.1074ms[39m[22m
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 30752) connected
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 30524) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-2-ed323f68.sock
+[1m[33mTime taken for 'plugin worker 30524 code loading' 404.52ms[39m[22m
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 30524) connected
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.441Z - Time taken for 'start-plugin-worker:C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js' 509.38200000000006ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.441Z - Time taken for 'start-plugin-worker:C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json' 499.5985999999998ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.442Z - Time taken for 'start-plugin-worker:C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json' 490.4755ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.442Z - Closed a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.443Z - Received raw message of length 4622
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.443Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.446Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=21.7474ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.468Z - Waiting for the in-progress project graph recomputation.
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 30524) loaded successfully
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 30752) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.473Z - Time taken for 'Load Nx Plugin: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json' 1234.0921999999998ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.473Z - Time taken for 'Load Nx Plugin: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json' 1232.6646999999998ms
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 36444) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.501Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.501Z - [REQUEST]: 
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.501Z - [REQUEST]: 
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.503Z - Time taken for 'loadDefaultNxPlugins' 1263.0674000000001ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.503Z - Time taken for 'Load Nx Plugin: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js' 1262.6496000000002ms
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=6.1µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2.6µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.506Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:41.508Z - [Messenger] Received message, length: 47
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[1m[33mTime taken for 'nx/core/package-json:createNodes' 2.5167999999999893ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.930Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:41.930Z - [Messenger] Received message, length: 153
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[1m[33mTime taken for 'nx/core/project-json:createNodes' 0.3125999999999749ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.945Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:41.946Z - [Messenger] Received message, length: 112
+[1m[33mTime taken for 'nx/js/dependencies-and-lockfile:createNodes' 17.468200000000024ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.959Z - Streaming message to client: progress update for topic graph-construction
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=3.1µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2.8µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.969Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.970Z - Time taken for 'build-project-configs' 454.7707999999998ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.970Z - Time taken for 'createNodes:merge' 0.6898999999998523ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.970Z - Time taken for 'native-file-deps' 0.003000000000156433ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.970Z - Time taken for 'get-workspace-files' 0.681999999999789ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.970Z - Time taken for 'read cache' 0.6578999999996995ms
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:41.972Z - [Messenger] Received message, length: 47
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:41.972Z - [Messenger] Received message, length: 47
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:41.998Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:42.003Z - [SYNC]: collect registered sync generators
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:42.011Z - Wrote project graph cache to C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\.nx\workspace-data\project-graph.json
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:42.012Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:42.012Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:42.012Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:42.012Z - Time taken for 'total for creating and serializing project graph' 565.9479000000001ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:42.012Z - Time taken for 'total execution time for createProjectGraph()' 40.378000000000156ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:42.012Z - Time taken for 'createDependencies' 32.201300000000174ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:42.012Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 31.73739999999998ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:42.012Z - Time taken for 'createMetadata' 0.03139999999984866ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:42.012Z - Time taken for 'serialize graph' 1.0603000000000975ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:42.012Z - Time taken for 'write cache' 7.347699999999804ms
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:42.013Z - [Messenger] Received message, length: 47
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:42.014Z - Done responding to the client project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:42.014Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 567. Response time: 2.
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:57:42.013Z - [Messenger] Received message, length: 283616
+Fetching nx...
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:48.639Z - [NX-CONSOLE]: Failed to use latest Nx for console status. Error: Command failed: npm install -D nx@24.1.1 --legacy-peer-deps --ignore-scripts
+npm error code E404
+npm error 404 Not Found - GET https://registry.yarnpkg.com/nx/-/nx-24.1.1.tgz - Not found
+npm error 404
+npm error 404  The requested resource 'nx@https://registry.yarnpkg.com/nx/-/nx-24.1.1.tgz' could not be found or you do not have permission to access it.
+npm error 404
+npm error 404 Note that you can also install from a
+npm error 404 tarball, folder, http url, or git url.
+npm error A complete log of this run can be found in: C:\Users\caiom\AppData\Local\npm-cache\_logs\2026-12-03T22_57_43_873Z-debug-0.log
+
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:48.639Z - [AI-AGENTS]: Failed to compute agent configuration status from latest Nx. Error: Command failed: npm install -D nx@24.1.1 --legacy-peer-deps --ignore-scripts
+npm error code E404
+npm error 404 Not Found - GET https://registry.yarnpkg.com/nx/-/nx-24.1.1.tgz - Not found
+npm error 404
+npm error 404  The requested resource 'nx@https://registry.yarnpkg.com/nx/-/nx-24.1.1.tgz' could not be found or you do not have permission to access it.
+npm error 404
+npm error 404 Note that you can also install from a
+npm error 404 tarball, folder, http url, or git url.
+npm error A complete log of this run can be found in: C:\Users\caiom\AppData\Local\npm-cache\_logs\2026-12-03T22_57_43_873Z-debug-0.log
+
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:57:48.640Z - [AI-AGENTS]: Agent configuration status computation completed: 0 fully configured, 0 outdated, 0 partially configured, 0 non-configured
+DEBUG nx::native::ide::install: Detected editor: Unknown
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.139Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.140Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.142Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.142Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.142Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=13.5678ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.157Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.157Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.157Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.157Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.158Z - Time taken for 'total for creating and serializing project graph' 14.67699999999968ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.158Z - Done responding to the client project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.158Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 15. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.158Z - [Messenger] Received message, length: 283616
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.161Z - [Messenger] Sending message type: MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.161Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.164Z - Received raw message of length 432
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.164Z - Received json message of type MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=1.5µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.164Z - Serializing response for MULTI_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.164Z - Responding to MULTI_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.164Z - [REQUEST]: Responding to the client. handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.164Z - Done responding to the client handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.164Z - Handled json message MULTI_GLOB. Handling time: 0. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.164Z - [Messenger] Received message, length: 18
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.165Z - [Messenger] Sending message type: MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.165Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.166Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.166Z - Received json message of type MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=3µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.166Z - Serializing response for MULTI_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.166Z - Responding to MULTI_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.167Z - [REQUEST]: Responding to the client. handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.167Z - Done responding to the client handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.167Z - Handled json message MULTI_GLOB. Handling time: 0. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.166Z - [Messenger] Received message, length: 2
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.169Z - [Messenger] Sending message type: GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.169Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.170Z - Received raw message of length 215
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.170Z - Received json message of type GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=900ns
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.171Z - Serializing response for GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.171Z - Responding to GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.171Z - [REQUEST]: Responding to the client. handleGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.171Z - Done responding to the client handleGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.171Z - Handled json message GLOB. Handling time: 1. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.170Z - [Messenger] Received message, length: 2
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.172Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.172Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.173Z - Received raw message of length 228
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.173Z - Received json message of type HASH_MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=1.6µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.174Z - Serializing response for HASH_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.174Z - Responding to HASH_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.174Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.174Z - Done responding to the client handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.174Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.174Z - [Messenger] Received message, length: 23
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.244Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.244Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.247Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.247Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.247Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=20.0003ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.267Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.268Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.268Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.268Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.269Z - Time taken for 'total for creating and serializing project graph' 20.836599999998725ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.269Z - Done responding to the client project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:01.269Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 21. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:01.269Z - [Messenger] Received message, length: 283616
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:33.884Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:33.884Z - Closed a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:33.885Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:33.884Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:33.885Z - [Messenger] listen() complete
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:33.949Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:33.950Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:33.954Z - Received raw message of length 4839
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:33.955Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:33.957Z - Graph recompute necessary due to env variable refresh. Changed keys: NODE_PATH
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:33.958Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=17.8888ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:33.977Z - No in-memory cached project graph found. Recomputing it...
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:33.980Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:33.980Z - [REQUEST]: 
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:33.980Z - [REQUEST]: 
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=3.3µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=800ns
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:33.981Z - Streaming message to client: progress update for topic graph-construction
+[plugin-client] restarting worker for "nx/js/dependencies-and-lockfile"
+[isolated-plugin] spawned worker for "nx/js/dependencies-and-lockfile" (pid: 424, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-3-7f9cc573.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 33216, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-4-5d542ee0.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 11184, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-5-acef8eaf.sock)
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:34.043Z - [Messenger] Received message, length: 47
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 11184)
+[isolated-plugin] connected to worker for "nx/js/dependencies-and-lockfile" (pid: 424)
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 33216)
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 424) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-3-7f9cc573.sock
+[1m[33mTime taken for 'plugin worker 424 code loading' 782.2406ms[39m[22m
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 424) connected
+[plugin-worker] "nx/core/package-json" (pid: 33216) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-4-5d542ee0.sock
+[1m[33mTime taken for 'plugin worker 33216 code loading' 776.7538999999999ms[39m[22m
+[plugin-worker] "nx/core/package-json" (pid: 33216) connected
+[plugin-worker] "nx/core/project-json" (pid: 11184) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-5-acef8eaf.sock
+[1m[33mTime taken for 'plugin worker 11184 code loading' 761.9077ms[39m[22m
+[plugin-worker] "nx/core/project-json" (pid: 11184) connected
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:34.877Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 894.3978999999963ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:34.877Z - Time taken for 'start-plugin-worker:nx/core/package-json' 869.5061999999962ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:34.877Z - Time taken for 'start-plugin-worker:nx/core/project-json' 850.9061000000002ms
+[plugin-worker] "nx/core/project-json" (pid: 11184) loaded successfully
+[1m[33mTime taken for 'nx/core/project-json:createNodes' 0.49320000000000164ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:34.923Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:34.924Z - [Messenger] Received message, length: 153
+[plugin-worker] "nx/core/package-json" (pid: 33216) loaded successfully
+[1m[33mTime taken for 'nx/core/package-json:createNodes' 3.525600000000054ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:34.945Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:34.945Z - [Messenger] Received message, length: 112
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 424) loaded successfully
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[1m[33mTime taken for 'nx/js/dependencies-and-lockfile:createNodes' 5.9221ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.575Z - Streaming message to client: progress update for topic graph-construction
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=5.7µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=19.5µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.586Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.589Z - Time taken for 'build-project-configs' 1596.196799999998ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.589Z - Time taken for 'createNodes:merge' 0.8908999999985099ms
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.591Z - [Messenger] Received message, length: 47
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.593Z - [Messenger] Received message, length: 47
+[1m[33mTime taken for 'build typescript dependencies' 0.18869999999992615ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.599Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.604Z - [SYNC]: collect registered sync generators
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.605Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.605Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.614Z - Wrote project graph cache to C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\.nx\workspace-data\project-graph.json
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.615Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.615Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.615Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.616Z - Time taken for 'total for creating and serializing project graph' 1656.3770999999979ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.616Z - Time taken for 'total execution time for createProjectGraph()' 23.32600000000093ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.616Z - Time taken for 'createDependencies' 15.62840000000142ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.616Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 14.470699999998033ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.616Z - Time taken for 'createMetadata' 0.035799999997834675ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.616Z - Time taken for 'serialize graph' 0.9412999999985914ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.616Z - Time taken for 'write cache' 9.613199999999779ms
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.618Z - [Messenger] Received message, length: 47
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.619Z - Done responding to the client project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.619Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 1657. Response time: 4.
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.619Z - [Messenger] Received message, length: 283616
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.625Z - [Messenger] Sending message type: MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.627Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.629Z - Received raw message of length 220
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.629Z - Received json message of type MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.630Z - Serializing response for MULTI_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.630Z - Responding to MULTI_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.630Z - [REQUEST]: Responding to the client. handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.630Z - Done responding to the client handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.630Z - Handled json message MULTI_GLOB. Handling time: 1. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.630Z - [Messenger] Received message, length: 4
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.631Z - [Messenger] Sending message type: MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.631Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.632Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.633Z - Received json message of type MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=1.7µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.633Z - Serializing response for MULTI_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.633Z - Responding to MULTI_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.633Z - [REQUEST]: Responding to the client. handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.633Z - Done responding to the client handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.633Z - Handled json message MULTI_GLOB. Handling time: 0. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.633Z - [Messenger] Received message, length: 2
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.699Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.700Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.701Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.701Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.701Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=13.0585ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.714Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.715Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.715Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.715Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.715Z - Time taken for 'total for creating and serializing project graph' 13.731299999999464ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.715Z - Done responding to the client project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.715Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 14. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.715Z - [Messenger] Received message, length: 283616
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.729Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.730Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.731Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.731Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.731Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=13.0079ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.746Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.746Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.747Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.747Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.747Z - Time taken for 'total for creating and serializing project graph' 15.142500000001746ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.747Z - Done responding to the client project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:35.747Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 15. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T22:58:35.747Z - [Messenger] Received message, length: 283616
+DEBUG nx::native::watch::watcher: idle-window emitting events count=26
+DEBUG nx::native::watch::watcher:   [create] frontend/src/app/app.ts
+DEBUG nx::native::watch::watcher:   [create] frontend/src/main.ts
+DEBUG nx::native::watch::watcher:   [create] frontend/tsconfig.spec.json
+DEBUG nx::native::watch::watcher:   [create] frontend-e2e/eslint.config.mjs
+DEBUG nx::native::watch::watcher:   [create] frontend/project.json
+DEBUG nx::native::watch::watcher:   [create] frontend/src/app/app.spec.ts
+DEBUG nx::native::watch::watcher:   [create] frontend/src/index.html
+DEBUG nx::native::watch::watcher:   [create] frontend-e2e/tsconfig.json
+DEBUG nx::native::watch::watcher:   [create] frontend/src/app/app.routes.ts
+DEBUG nx::native::watch::watcher:   [create] frontend/public/favicon.ico
+DEBUG nx::native::watch::watcher:   [create] frontend/tsconfig.json
+DEBUG nx::native::watch::watcher:   [create] frontend-e2e/project.json
+DEBUG nx::native::watch::watcher:   [create] frontend/src/app/app.html
+DEBUG nx::native::watch::watcher:   [create] frontend/src/styles.css
+DEBUG nx::native::watch::watcher:   [create] frontend/eslint.config.mjs
+DEBUG nx::native::watch::watcher:   [create] frontend-e2e/playwright.config.mts
+DEBUG nx::native::watch::watcher:   [create] frontend/tsconfig.app.json
+DEBUG nx::native::watch::watcher:   [create] .vscode/extensions.json
+DEBUG nx::native::watch::watcher:   [create] frontend/src/app/nx-welcome.ts
+DEBUG nx::native::watch::watcher:   [update] package.json
+DEBUG nx::native::watch::watcher:   [create] frontend/src/app/app.css
+DEBUG nx::native::watch::watcher:   [create] frontend/src/app/app.config.ts
+DEBUG nx::native::watch::watcher:   [create] eslint.config.mjs
+DEBUG nx::native::watch::watcher:   [create] frontend-e2e/src/example.spec.ts
+DEBUG nx::native::watch::watcher:   [create] tsconfig.base.json
+DEBUG nx::native::watch::watcher:   [update] nx.json
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:36.057Z - [WATCHER]: File changes detected (seq 1):
+Created:
+  - .vscode/extensions.json
+  - eslint.config.mjs
+  - frontend-e2e/eslint.config.mjs
+  - frontend-e2e/playwright.config.mts
+  - frontend-e2e/project.json
+  - frontend-e2e/src/example.spec.ts
+  - frontend-e2e/tsconfig.json
+  - frontend/eslint.config.mjs
+  - frontend/project.json
+  - frontend/public/favicon.ico
+  ... and 14 more
+Updated:
+  - nx.json
+  - package.json
+Deleted:
+(none)
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:36.058Z - [SYNC]: clearing sync generators cache due to file changes
+[isolated-plugin] spawned worker for "@nx/eslint/plugin" (pid: 24980, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-6-65eb9aaf.sock)
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=4.5µs
+[plugin-client] restarting worker for "nx/js/dependencies-and-lockfile"
+[isolated-plugin] spawned worker for "nx/js/dependencies-and-lockfile" (pid: 21896, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-7-df7ef320.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 2536, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-8-dfc069f7.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 10336, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-9-87afc5be.sock)
+[plugin-worker] "@nx/eslint/plugin" (pid: 24980) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-6-65eb9aaf.sock
+[isolated-plugin] connected to worker for "@nx/eslint/plugin" (pid: 24980)
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:36.917Z - Time taken for 'start-plugin-worker:@nx/eslint/plugin' 853.0743999999977ms
+[1m[33mTime taken for 'plugin worker 24980 code loading' 740.6948ms[39m[22m
+[plugin-worker] "@nx/eslint/plugin" (pid: 24980) connected
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 21896) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-7-df7ef320.sock
+[1m[33mTime taken for 'plugin worker 21896 code loading' 726.1084000000001ms[39m[22m
+[isolated-plugin] connected to worker for "nx/js/dependencies-and-lockfile" (pid: 21896)
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 21896) connected
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:36.935Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 856.6517000000022ms
+[plugin-worker] "nx/core/package-json" (pid: 2536) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-8-dfc069f7.sock
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 2536)
+[1m[33mTime taken for 'plugin worker 2536 code loading' 742.759ms[39m[22m
+[plugin-worker] "nx/core/package-json" (pid: 2536) connected
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:36.972Z - Time taken for 'start-plugin-worker:nx/core/package-json' 877.8142999999982ms
+[plugin-worker] "nx/core/package-json" (pid: 2536) loaded successfully
+[plugin-worker] "nx/core/project-json" (pid: 10336) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p34352-9-87afc5be.sock
+[1m[33mTime taken for 'plugin worker 10336 code loading' 748.1115ms[39m[22m
+[1m[33mTime taken for 'nx/core/package-json:createNodes' 5.3759000000000015ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 10336)
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:37.012Z - Time taken for 'start-plugin-worker:nx/core/project-json' 897.6575000000012ms
+[plugin-worker] "nx/core/project-json" (pid: 10336) connected
+[plugin-worker] "nx/core/project-json" (pid: 10336) loaded successfully
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 21896) loaded successfully
+[1m[33mTime taken for 'nx/core/project-json:createNodes' 2.818200000000047ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[1m[33mTime taken for 'nx/js/dependencies-and-lockfile:createNodes' 13.70959999999991ms[39m[22m
+Unable to find local plugin [] Map(0) {}
+Unable to find local plugin [] Map(0) {}
+Unable to find local plugin [] Map(0) {}
+[1m[31mPlugin listed in `nx.json` not found: @nx/playwright/plugin[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:37.082Z - Time taken for 'build-project-configs' 1000.5514000000039ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:37.082Z - Time taken for 'createNodes:merge' 25.22609999999986ms
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[plugin-worker] "@nx/eslint/plugin" (pid: 24980) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:37.795Z - Time taken for 'loadSpecifiedNxPlugins' 1736.290200000003ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T22:58:37.795Z - Time taken for 'Load Nx Plugin: @nx/eslint/plugin' 1736.0419000000038ms
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:28.294Z - [Server] lock file hash changed! old=4559203610518774398, new=3900436377300378779
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:28.294Z - [Server] Daemon outdated: LOCK_FILES_CHANGED
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:28.295Z - [Server] Restarting daemon...
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:28.299Z - Restarting daemon with script: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\daemon\server\start.js
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:28.299Z - Old daemon __dirname: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\daemon\server
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:28.299Z - Current process.execPath: C:\Program Files\nodejs\node.exe
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:28.317Z - Started new daemon process in background
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:28.320Z - Server stopped because: "LOCK_FILES_CHANGED"
+Failed to flush telemetry: Telemetry channel closed
+DEBUG nx::native::watch::watcher: idle-window emitting events count=2
+DEBUG nx::native::watch::watcher:   [delete] .nx/workspace-data/d/server-process.json
+DEBUG nx::native::watch::watcher:   [update] package-lock.json
+DEBUG nx::native::watch::watcher: watching started origin=C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:38.304Z - [WATCHER]: Subscribed to changes within: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform (native)
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:38.326Z - Time taken for 'workspace context init' 2.855599999998958ms
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:40.164Z - New daemon starting from: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\daemon\server\server.js
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:40.164Z - New daemon __dirname: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\daemon\server
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:40.164Z - New daemon nxVersion: 24.1.0
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:40.166Z - New daemon getInstalledNxVersion(): 24.1.0
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:40.168Z - [Server] Starting outdated check interval (20ms)
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:40.170Z - Started listening on: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\a7d5f15040d8e6394a36\d.sock
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:40.185Z - [LATEST-NX]: Pulling latest Nx...
+DEBUG nx::native::watch::watcher: idle-window emitting events count=1
+DEBUG nx::native::watch::watcher:   [create] .nx/workspace-data/d/server-process.json
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:41.098Z - [AI-AGENTS]: Starting agent configuration status computation
+[isolated-plugin] spawned worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 25744, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-0-c0c469f4.sock)
+[isolated-plugin] spawned worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 24104, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-1-44a0dcc2.sock)
+[isolated-plugin] spawned worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 28692, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-2-3b6b498c.sock)
+[isolated-plugin] spawned worker for "@nx/eslint/plugin" (pid: 36592, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-3-37bd3c7c.sock)
+[isolated-plugin] spawned worker for "@nx/playwright/plugin" (pid: 23184, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-4-77cb73b6.sock)
+[isolated-plugin] connected to worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 25744)
+[isolated-plugin] connected to worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 24104)
+[isolated-plugin] connected to worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 28692)
+[isolated-plugin] connected to worker for "@nx/eslint/plugin" (pid: 36592)
+[isolated-plugin] connected to worker for "@nx/playwright/plugin" (pid: 23184)
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 25744) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-0-c0c469f4.sock
+[1m[33mTime taken for 'plugin worker 25744 code loading' 517.6362ms[39m[22m
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 28692) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-2-3b6b498c.sock
+[1m[33mTime taken for 'plugin worker 28692 code loading' 511.04690000000005ms[39m[22m
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 24104) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-1-44a0dcc2.sock
+[1m[33mTime taken for 'plugin worker 24104 code loading' 521.5583ms[39m[22m
+[plugin-worker] "@nx/eslint/plugin" (pid: 36592) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-3-37bd3c7c.sock
+[1m[33mTime taken for 'plugin worker 36592 code loading' 510.0534ms[39m[22m
+[plugin-worker] "@nx/playwright/plugin" (pid: 23184) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-4-77cb73b6.sock
+[1m[33mTime taken for 'plugin worker 23184 code loading' 511.53729999999996ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:42.546Z - Time taken for 'start-plugin-worker:C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js' 1437.5025000000005ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:42.546Z - Time taken for 'start-plugin-worker:C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json' 994.588099999999ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:42.546Z - Time taken for 'start-plugin-worker:C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json' 983.8125999999993ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:42.547Z - Time taken for 'start-plugin-worker:@nx/eslint/plugin' 967.4260000000013ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:42.547Z - Time taken for 'start-plugin-worker:@nx/playwright/plugin' 950.2817999999988ms
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 25744) connected
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[plugin-worker] "@nx/eslint/plugin" (pid: 36592) connected
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[plugin-worker] "@nx/playwright/plugin" (pid: 23184) connected
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 28692) connected
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 24104) connected
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 28692) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:42.879Z - Time taken for 'Load Nx Plugin: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json' 2700.7134000000005ms
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 24104) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:42.906Z - Time taken for 'Load Nx Plugin: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json' 2729.668600000001ms
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 25744) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:43.036Z - Time taken for 'loadDefaultNxPlugins' 2862.4529999999995ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:43.036Z - Time taken for 'Load Nx Plugin: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js' 2861.6557999999986ms
+[plugin-worker] "@nx/playwright/plugin" (pid: 23184) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:46.879Z - Time taken for 'Load Nx Plugin: @nx/playwright/plugin' 6696.605ms
+[plugin-worker] "@nx/eslint/plugin" (pid: 36592) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:46.923Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:46.923Z - [REQUEST]: 
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:46.923Z - [REQUEST]: 
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:46.924Z - Time taken for 'loadSpecifiedNxPlugins' 6741.8135ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:46.924Z - Time taken for 'Load Nx Plugin: @nx/eslint/plugin' 6741.599600000001ms
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=6.6µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=5.2µs
+[1m[33mTime taken for 'nx/core/project-json:createNodes' 1.5093999999999141ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:46.944Z - Established a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:46.945Z - Closed a connection. Number of open connections: 0
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:46.944Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:46.947Z - [Messenger] listen() complete
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:46.948Z - Established a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:46.950Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:46.951Z - Closed a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:46.951Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:46.950Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:46.953Z - [Messenger] listen() complete
+[1m[33mTime taken for 'nx/js/dependencies-and-lockfile:createNodes' 40.1921999999995ms[39m[22m
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:48.099Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:48.099Z - [Messenger] Sending message type: GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:48.100Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:48.100Z - [Messenger] Message sent
+[1m[33mTime taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.09580000000005384ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.102Z - Received raw message of length 225
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.102Z - Received json message of type HASH_MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2.3µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.103Z - Serializing response for HASH_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.103Z - Responding to HASH_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.103Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[1m[33mTime taken for 'daemon-message-serialization-GLOB' 0.08259999999972933ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.103Z - Received raw message of length 215
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.104Z - Received json message of type GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2.7µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.105Z - Serializing response for GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.105Z - Responding to GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.105Z - [REQUEST]: Responding to the client. handleGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.105Z - Done responding to the client handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.105Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 2.
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.105Z - Done responding to the client handleGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.105Z - Handled json message GLOB. Handling time: 0. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:48.104Z - [Messenger] Received message, length: 24
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:48.104Z - [Messenger] Received message, length: 388
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:48.109Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:48.110Z - [Messenger] Message sent
+[1m[33mTime taken for 'GLOB round trip' 6.681300000000192ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - GLOB' 0.046000000000276486ms[39m[22m
+[1m[33mTime taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.047400000000379805ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.113Z - Received raw message of length 444
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.113Z - Received json message of type HASH_MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=6.8µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.115Z - Serializing response for HASH_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.115Z - Responding to HASH_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.115Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.115Z - Done responding to the client handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.115Z - Handled json message HASH_GLOB. Handling time: 2. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:48.115Z - [Messenger] Received message, length: 70
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:48.722Z - [Messenger] Sending message type: GET_FILES_IN_DIRECTORY
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:48.723Z - [Messenger] Message sent
+[1m[33mTime taken for 'HASH_MULTI_GLOB round trip' 6.708999999999833ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.04169999999976426ms[39m[22m
+[1m[33mTime taken for 'daemon-message-serialization-GET_FILES_IN_DIRECTORY' 0.07579999999961728ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.726Z - Received raw message of length 200
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.727Z - Received json message of type GET_FILES_IN_DIRECTORY
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=3.8µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.727Z - Serializing response for GET_FILES_IN_DIRECTORY message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.727Z - Responding to GET_FILES_IN_DIRECTORY message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.727Z - [REQUEST]: Responding to the client. handleNxWorkspaceFiles
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.728Z - Done responding to the client handleNxWorkspaceFiles
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.728Z - Handled json message GET_FILES_IN_DIRECTORY. Handling time: 0. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:00:48.727Z - [Messenger] Received message, length: 36
+[1m[33mTime taken for '@nx/playwright/plugin:createNodes' 1808.6099999999997ms[39m[22m
+[1m[33mTime taken for 'GET_FILES_IN_DIRECTORY round trip' 5.871499999999287ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - GET_FILES_IN_DIRECTORY' 0.04320000000006985ms[39m[22m
+[isolated-plugin] shutting down worker for "@nx/playwright/plugin" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:00:48.886Z - Closed a connection. Number of open connections: 1
+Fetching nx...
+[1m[33mTime taken for 'HASH_MULTI_GLOB round trip' 6.607299999999668ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.07290000000011787ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:05.897Z - [LATEST-NX]: Successfully pulled latest Nx to C:\Users\caiom\.nx\tmp\tmp-32356-SxZnZ7cSPK6H
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:05.904Z - [NX-CONSOLE]: Using local implementation (NX_USE_LOCAL=true or inner call)
+DEBUG nx::native::ide::install: Detected editor: Unknown
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:05.935Z - [NX-CONSOLE]: Console status check completed, shouldPrompt: false
+DEBUG nx::native::ide::install: Editor command 'code.cmd' is installed
+DEBUG nx::native::ide::install: Editor command 'code-insiders.cmd' not found
+DEBUG nx::native::ide::install: Checking if Nx Console extension is installed with: code.cmd --list-extensions
+DEBUG nx::native::ide::install: Nx Console extension is not installed
+DEBUG nx::native::ide::install: Editor command 'cursor.cmd' not found
+DEBUG nx::native::ide::install: Checking if Nx Console extension is installed with: cursor.cmd --list-extensions
+DEBUG nx::native::ide::install: Command 'cursor.cmd' not found, cannot check extension status
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:06.702Z - [AI-AGENTS]: Agent configuration status computation completed: 0 fully configured, 0 outdated, 0 partially configured, 5 non-configured
+[1m[33mTime taken for '@nx/eslint/plugin:createNodes' 20755.2387ms[39m[22m
+[isolated-plugin] shutting down worker for "@nx/eslint/plugin" after createNodes
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=3.5µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=4.2µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:07.768Z - Time taken for 'build-project-configs' 20814.0771ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:07.768Z - Time taken for 'createNodes:merge' 52.451600000000326ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:07.768Z - Time taken for 'native-file-deps' 0.01419999999779975ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:07.768Z - Time taken for 'get-workspace-files' 0.891300000002957ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:07.768Z - Time taken for 'read cache' 0.8820999999952619ms
+[1m[33mTime taken for 'build typescript dependencies' 27.22650000000067ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:07.849Z - [SYNC]: collect registered sync generators
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:07.867Z - Wrote project graph cache to C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\.nx\workspace-data\project-graph.json
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:07.869Z - Time taken for 'total execution time for createProjectGraph()' 89.40350000000035ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:07.869Z - Time taken for 'createDependencies' 77.46199999999953ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:07.869Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 77.15499999999884ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:07.869Z - Time taken for 'createMetadata' 0.03329999999550637ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:07.869Z - Time taken for 'serialize graph' 2.652799999996205ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:07.869Z - Time taken for 'write cache' 17.54069999999774ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:01:09.632Z - Closed a connection. Number of open connections: 0
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:16.783Z - Established a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:16.784Z - Closed a connection. Number of open connections: 0
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:16.784Z - Established a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:16.784Z - Closed a connection. Number of open connections: 0
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:16.785Z - Established a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:16.785Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:16.786Z - [Messenger] listen() complete
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:17.375Z - [Messenger] Sending message type: GET_NX_CONSOLE_STATUS
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:17.376Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.378Z - Received raw message of length 4545
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.378Z - Received json message of type GET_NX_CONSOLE_STATUS
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.380Z - Graph recompute necessary due to env variable refresh. Changed keys: NODE_PATH, NX_DRY_RUN, NX_GENERATE_QUIET, NX_INTERACTIVE
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.380Z - Serializing response for GET_NX_CONSOLE_STATUS message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.380Z - Responding to GET_NX_CONSOLE_STATUS message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.380Z - [REQUEST]: Responding to the client. handleGetNxConsoleStatus
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.382Z - Done responding to the client handleGetNxConsoleStatus
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.382Z - Handled json message GET_NX_CONSOLE_STATUS. Handling time: 0. Response time: 2.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:17.382Z - [Messenger] Received message, length: 22
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:17.425Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:17.425Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.428Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.428Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.428Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=10.1415ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.439Z - No in-memory cached project graph found. Recomputing it...
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.440Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.440Z - [REQUEST]: 
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.440Z - [REQUEST]: 
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=1.6µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=1.5µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.441Z - Streaming message to client: progress update for topic graph-construction
+[plugin-client] restarting worker for "@nx/eslint/plugin"
+[isolated-plugin] spawned worker for "@nx/eslint/plugin" (pid: 4884, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-5-9e22ef20.sock)
+[plugin-client] restarting worker for "@nx/playwright/plugin"
+[isolated-plugin] spawned worker for "@nx/playwright/plugin" (pid: 32568, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-6-8460cdc6.sock)
+[plugin-client] restarting worker for "nx/js/dependencies-and-lockfile"
+[isolated-plugin] spawned worker for "nx/js/dependencies-and-lockfile" (pid: 32096, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-7-231df95a.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 30032, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-8-c2251e8d.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 24072, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-9-8dcdd10d.sock)
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:17.512Z - [Messenger] Received message, length: 47
+[plugin-worker] "@nx/eslint/plugin" (pid: 4884) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-5-9e22ef20.sock
+[plugin-worker] "@nx/playwright/plugin" (pid: 32568) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-6-8460cdc6.sock
+[1m[33mTime taken for 'plugin worker 4884 code loading' 400.927ms[39m[22m
+[1m[33mTime taken for 'plugin worker 32568 code loading' 387.83369999999996ms[39m[22m
+[isolated-plugin] connected to worker for "@nx/eslint/plugin" (pid: 4884)
+[isolated-plugin] connected to worker for "@nx/playwright/plugin" (pid: 32568)
+[plugin-worker] "@nx/playwright/plugin" (pid: 32568) connected
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.934Z - Time taken for 'start-plugin-worker:@nx/eslint/plugin' 490.7075000000041ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.934Z - Time taken for 'start-plugin-worker:@nx/playwright/plugin' 477.5170999999973ms
+[plugin-worker] "@nx/eslint/plugin" (pid: 4884) connected
+[plugin-worker] "nx/core/package-json" (pid: 30032) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-8-c2251e8d.sock
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 32096) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-7-231df95a.sock
+[isolated-plugin] connected to worker for "nx/js/dependencies-and-lockfile" (pid: 32096)
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 30032)
+[1m[33mTime taken for 'plugin worker 32096 code loading' 408.0256ms[39m[22m
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 32096) connected
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.969Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 497.3561999999947ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:17.969Z - Time taken for 'start-plugin-worker:nx/core/package-json' 488.02120000000286ms
+[1m[33mTime taken for 'plugin worker 30032 code loading' 403.9377ms[39m[22m
+[plugin-worker] "nx/core/package-json" (pid: 30032) connected
+[plugin-worker] "nx/core/project-json" (pid: 24072) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-9-8dcdd10d.sock
+[plugin-worker] "nx/core/package-json" (pid: 30032) loaded successfully
+[1m[33mTime taken for 'plugin worker 24072 code loading' 421.41179999999997ms[39m[22m
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 24072)
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:18.014Z - Time taken for 'start-plugin-worker:nx/core/project-json' 520.7209000000003ms
+[plugin-worker] "nx/core/project-json" (pid: 24072) connected
+[1m[33mTime taken for 'nx/core/package-json:createNodes' 4.7047999999999774ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:18.021Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:18.023Z - [Messenger] Received message, length: 203
+[plugin-worker] "nx/core/project-json" (pid: 24072) loaded successfully
+[1m[33mTime taken for 'nx/core/project-json:createNodes' 1.7855000000000132ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:18.032Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:18.032Z - [Messenger] Received message, length: 177
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 32096) loaded successfully
+[1m[33mTime taken for 'nx/js/dependencies-and-lockfile:createNodes' 25.679700000000025ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:18.082Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:18.083Z - [Messenger] Received message, length: 140
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[plugin-worker] "@nx/eslint/plugin" (pid: 4884) loaded successfully
+[plugin-worker] "@nx/playwright/plugin" (pid: 32568) loaded successfully
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:19.358Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:19.361Z - Established a connection. Number of open connections: 3
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:19.361Z - Established a connection. Number of open connections: 4
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:19.361Z - Established a connection. Number of open connections: 5
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:19.359Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:19.361Z - Closed a connection. Number of open connections: 4
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:19.362Z - Closed a connection. Number of open connections: 3
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:19.362Z - [Messenger] listen() complete
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:19.361Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:19.363Z - [Messenger] listen() complete
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.182Z - [Messenger] Sending message type: GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.182Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.183Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.183Z - [Messenger] Message sent
+[1m[33mTime taken for 'daemon-message-serialization-GLOB' 0.10429999999996653ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.184Z - Received raw message of length 215
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.184Z - Received json message of type GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2.7µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.185Z - Serializing response for GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.185Z - Responding to GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.185Z - [REQUEST]: Responding to the client. handleGlob
+[1m[33mTime taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.08780000000024302ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.186Z - Received raw message of length 225
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.186Z - Received json message of type HASH_MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=5.4µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.186Z - Serializing response for HASH_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.187Z - Responding to HASH_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.187Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.187Z - Done responding to the client handleGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.187Z - Handled json message GLOB. Handling time: 1. Response time: 2.
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.187Z - Done responding to the client handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.187Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.188Z - [Messenger] Received message, length: 24
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.188Z - [Messenger] Received message, length: 388
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.193Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.194Z - [Messenger] Message sent
+[1m[33mTime taken for 'GLOB round trip' 6.958299999999781ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - GLOB' 0.06770000000005894ms[39m[22m
+[1m[33mTime taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.10519999999996799ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.197Z - Received raw message of length 444
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.197Z - Received json message of type HASH_MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.197Z - Serializing response for HASH_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.197Z - Responding to HASH_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.197Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.197Z - Done responding to the client handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.197Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.197Z - [Messenger] Received message, length: 70
+[1m[33mTime taken for '@nx/eslint/plugin:createNodes' 1126.8766999999998ms[39m[22m
+[1m[33mTime taken for 'HASH_MULTI_GLOB round trip' 4.760200000000168ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.02790000000004511ms[39m[22m
+[isolated-plugin] shutting down worker for "@nx/eslint/plugin" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.481Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.482Z - [Messenger] Received message, length: 102
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.557Z - Closed a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.668Z - [Messenger] Sending message type: GET_FILES_IN_DIRECTORY
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.668Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.671Z - Received raw message of length 200
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.671Z - Received json message of type GET_FILES_IN_DIRECTORY
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=3.6µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.671Z - Serializing response for GET_FILES_IN_DIRECTORY message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.671Z - Responding to GET_FILES_IN_DIRECTORY message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.671Z - [REQUEST]: Responding to the client. handleNxWorkspaceFiles
+[1m[33mTime taken for 'HASH_MULTI_GLOB round trip' 6.830600000000231ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.05120000000033542ms[39m[22m
+[1m[33mTime taken for 'daemon-message-serialization-GET_FILES_IN_DIRECTORY' 0.05910000000039872ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.671Z - Done responding to the client handleNxWorkspaceFiles
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.671Z - Handled json message GET_FILES_IN_DIRECTORY. Handling time: 0. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.671Z - [Messenger] Received message, length: 36
+[1m[33mTime taken for '@nx/playwright/plugin:createNodes' 1330.1244ms[39m[22m
+[1m[33mTime taken for 'GET_FILES_IN_DIRECTORY round trip' 4.304899999999634ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - GET_FILES_IN_DIRECTORY' 0.029399999999895954ms[39m[22m
+[isolated-plugin] shutting down worker for "@nx/playwright/plugin" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.681Z - Streaming message to client: progress update for topic graph-construction
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=19.7µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=12.3µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.698Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.699Z - Time taken for 'build-project-configs' 3244.9505000000063ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.699Z - Time taken for 'createNodes:merge' 4.2990999999892665ms
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.702Z - [Messenger] Received message, length: 47
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.702Z - [Messenger] Received message, length: 47
+[1m[33mTime taken for 'build typescript dependencies' 0.14699999999993452ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.709Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.714Z - [SYNC]: collect registered sync generators
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.714Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.714Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.726Z - Wrote project graph cache to C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\.nx\workspace-data\project-graph.json
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.727Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.727Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.727Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.728Z - Time taken for 'total for creating and serializing project graph' 3298.802199999991ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.728Z - Time taken for 'total execution time for createProjectGraph()' 24.109400000001187ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.728Z - Time taken for 'createDependencies' 13.774600000004284ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.728Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 13.468999999997322ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.728Z - Time taken for 'createMetadata' 0.021200000002863817ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.728Z - Time taken for 'serialize graph' 1.4373999999952503ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.728Z - Time taken for 'write cache' 11.993999999991502ms
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.730Z - [Messenger] Received message, length: 47
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.731Z - Done responding to the client project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.731Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 3299. Response time: 4.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:20.731Z - [Messenger] Received message, length: 475558
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.774Z - Closed a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:20.792Z - Closed a connection. Number of open connections: 0
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:36.823Z - Established a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:36.823Z - Closed a connection. Number of open connections: 0
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:36.824Z - Established a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:36.824Z - Closed a connection. Number of open connections: 0
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:36.825Z - Established a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:36.825Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:36.826Z - [Messenger] listen() complete
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:37.345Z - [Messenger] Sending message type: GET_NX_CONSOLE_STATUS
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:37.346Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.348Z - Received raw message of length 4545
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.348Z - Received json message of type GET_NX_CONSOLE_STATUS
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.349Z - Serializing response for GET_NX_CONSOLE_STATUS message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.349Z - Responding to GET_NX_CONSOLE_STATUS message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.349Z - [REQUEST]: Responding to the client. handleGetNxConsoleStatus
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.349Z - Done responding to the client handleGetNxConsoleStatus
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.349Z - Handled json message GET_NX_CONSOLE_STATUS. Handling time: 1. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:37.349Z - [Messenger] Received message, length: 22
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:37.375Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:37.376Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.377Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.377Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.377Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=17.9636ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.396Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.396Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.396Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.396Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.398Z - Time taken for 'total for creating and serializing project graph' 18.764500000004773ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.398Z - Done responding to the client project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:02:37.398Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 19. Response time: 2.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:02:37.399Z - [Messenger] Received message, length: 475558
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.166Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.167Z - Closed a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.167Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:11.168Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:11.169Z - [Messenger] listen() complete
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:11.222Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:11.223Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.224Z - Received raw message of length 4839
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.224Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.225Z - Graph recompute necessary due to env variable refresh. Changed keys: NODE_PATH, NX_DRY_RUN, NX_GENERATE_QUIET, NX_INTERACTIVE
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.225Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=11.1167ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.237Z - No in-memory cached project graph found. Recomputing it...
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.238Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.238Z - [REQUEST]: 
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.238Z - [REQUEST]: 
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=15.4µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=1.2µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.240Z - Streaming message to client: progress update for topic graph-construction
+[plugin-client] restarting worker for "@nx/eslint/plugin"
+[isolated-plugin] spawned worker for "@nx/eslint/plugin" (pid: 36144, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-a-23a15eb9.sock)
+[plugin-client] restarting worker for "@nx/playwright/plugin"
+[isolated-plugin] spawned worker for "@nx/playwright/plugin" (pid: 24528, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-b-c680e8cf.sock)
+[plugin-client] restarting worker for "nx/js/dependencies-and-lockfile"
+[isolated-plugin] spawned worker for "nx/js/dependencies-and-lockfile" (pid: 34232, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-c-309dd53c.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 23956, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-d-fe25ed28.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 25936, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-e-566af46d.sock)
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:11.325Z - [Messenger] Received message, length: 47
+[plugin-worker] "@nx/eslint/plugin" (pid: 36144) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-a-23a15eb9.sock
+[1m[33mTime taken for 'plugin worker 36144 code loading' 509.11019999999996ms[39m[22m
+[plugin-worker] "@nx/playwright/plugin" (pid: 24528) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-b-c680e8cf.sock
+[isolated-plugin] connected to worker for "@nx/eslint/plugin" (pid: 36144)
+[isolated-plugin] connected to worker for "@nx/playwright/plugin" (pid: 24528)
+[plugin-worker] "@nx/eslint/plugin" (pid: 36144) connected
+[1m[33mTime taken for 'plugin worker 24528 code loading' 496.2856ms[39m[22m
+[plugin-worker] "@nx/playwright/plugin" (pid: 24528) connected
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.855Z - Time taken for 'start-plugin-worker:@nx/eslint/plugin' 613.4640999999829ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.856Z - Time taken for 'start-plugin-worker:@nx/playwright/plugin' 598.3691000000108ms
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 34232) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-c-309dd53c.sock
+[1m[33mTime taken for 'plugin worker 34232 code loading' 487.10150000000004ms[39m[22m
+[isolated-plugin] connected to worker for "nx/js/dependencies-and-lockfile" (pid: 34232)
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.868Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 599.242099999974ms
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 34232) connected
+[plugin-worker] "nx/core/package-json" (pid: 23956) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-d-fe25ed28.sock
+[1m[33mTime taken for 'plugin worker 23956 code loading' 510.1998ms[39m[22m
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 23956)
+[plugin-worker] "nx/core/package-json" (pid: 23956) connected
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.910Z - Time taken for 'start-plugin-worker:nx/core/package-json' 626.2507000000332ms
+[plugin-worker] "nx/core/package-json" (pid: 23956) loaded successfully
+[plugin-worker] "nx/core/project-json" (pid: 25936) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-e-566af46d.sock
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 25936)
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.935Z - Time taken for 'start-plugin-worker:nx/core/project-json' 633.1562999999733ms
+[1m[33mTime taken for 'plugin worker 25936 code loading' 519.2180999999999ms[39m[22m
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 34232) loaded successfully
+[plugin-worker] "nx/core/project-json" (pid: 25936) connected
+[1m[33mTime taken for 'nx/core/package-json:createNodes' 4.820600000000013ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.951Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:11.953Z - [Messenger] Received message, length: 203
+[plugin-worker] "nx/core/project-json" (pid: 25936) loaded successfully
+[1m[33mTime taken for 'nx/core/project-json:createNodes' 1.2006000000000085ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:11.964Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:11.965Z - [Messenger] Received message, length: 177
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[1m[33mTime taken for 'nx/js/dependencies-and-lockfile:createNodes' 19.42710000000011ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:13.084Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:13.085Z - [Messenger] Received message, length: 140
+[plugin-worker] "@nx/eslint/plugin" (pid: 36144) loaded successfully
+[plugin-worker] "@nx/playwright/plugin" (pid: 24528) loaded successfully
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:13.569Z - Established a connection. Number of open connections: 3
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:13.569Z - Closed a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:13.570Z - Established a connection. Number of open connections: 3
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:13.570Z - Established a connection. Number of open connections: 4
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:13.570Z - Closed a connection. Number of open connections: 3
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:13.571Z - Established a connection. Number of open connections: 4
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:13.570Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:13.570Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:13.573Z - [Messenger] listen() complete
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:13.573Z - [Messenger] listen() complete
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.350Z - [Messenger] Sending message type: GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.351Z - [Messenger] Message sent
+[1m[33mTime taken for 'daemon-message-serialization-GLOB' 0.1394999999997708ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.352Z - Received raw message of length 215
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.352Z - Received json message of type GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=4µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.353Z - Serializing response for GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.353Z - Responding to GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.353Z - [REQUEST]: Responding to the client. handleGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.355Z - Done responding to the client handleGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.355Z - Handled json message GLOB. Handling time: 1. Response time: 2.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.356Z - [Messenger] Received message, length: 388
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.362Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.362Z - [Messenger] Message sent
+[1m[33mTime taken for 'GLOB round trip' 7.143300000000181ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - GLOB' 0.11599999999998545ms[39m[22m
+[1m[33mTime taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.06880000000001019ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.363Z - Received raw message of length 444
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.363Z - Received json message of type HASH_MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2.2µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.364Z - Serializing response for HASH_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.364Z - Responding to HASH_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.364Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.364Z - Done responding to the client handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.364Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.365Z - [Messenger] Received message, length: 70
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.399Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.400Z - [Messenger] Message sent
+[1m[33mTime taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.08530000000018845ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.404Z - Received raw message of length 225
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.404Z - Received json message of type HASH_MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=3.4µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.404Z - Serializing response for HASH_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.404Z - Responding to HASH_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.404Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.405Z - Done responding to the client handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.405Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.404Z - [Messenger] Received message, length: 24
+[1m[33mTime taken for '@nx/eslint/plugin:createNodes' 1035.4683ms[39m[22m
+[1m[33mTime taken for 'HASH_MULTI_GLOB round trip' 3.6222999999999956ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.039900000000216096ms[39m[22m
+[isolated-plugin] shutting down worker for "@nx/eslint/plugin" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.600Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.601Z - [Messenger] Received message, length: 102
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.664Z - Closed a connection. Number of open connections: 3
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.865Z - [Messenger] Sending message type: GET_FILES_IN_DIRECTORY
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.866Z - [Messenger] Message sent
+[1m[33mTime taken for 'HASH_MULTI_GLOB round trip' 6.113100000000031ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.04419999999981883ms[39m[22m
+[1m[33mTime taken for 'daemon-message-serialization-GET_FILES_IN_DIRECTORY' 0.08759999999983847ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.869Z - Received raw message of length 200
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.869Z - Received json message of type GET_FILES_IN_DIRECTORY
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2.7µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.869Z - Serializing response for GET_FILES_IN_DIRECTORY message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.869Z - Responding to GET_FILES_IN_DIRECTORY message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.869Z - [REQUEST]: Responding to the client. handleNxWorkspaceFiles
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.869Z - Done responding to the client handleNxWorkspaceFiles
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.869Z - Handled json message GET_FILES_IN_DIRECTORY. Handling time: 0. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.869Z - [Messenger] Received message, length: 36
+[1m[33mTime taken for '@nx/playwright/plugin:createNodes' 1325.2772ms[39m[22m
+[1m[33mTime taken for 'GET_FILES_IN_DIRECTORY round trip' 4.962200000000394ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - GET_FILES_IN_DIRECTORY' 0.08000000000038199ms[39m[22m
+[isolated-plugin] shutting down worker for "@nx/playwright/plugin" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.894Z - Streaming message to client: progress update for topic graph-construction
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=18.9µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=15.2µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.914Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.915Z - Time taken for 'build-project-configs' 3659.544099999999ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.915Z - Time taken for 'createNodes:merge' 4.331500000029337ms
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.918Z - [Messenger] Received message, length: 47
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.920Z - [Messenger] Received message, length: 47
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.931Z - Streaming message to client: progress update for topic graph-construction
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.936Z - [SYNC]: collect registered sync generators
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.937Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.937Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.948Z - Wrote project graph cache to C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\.nx\workspace-data\project-graph.json
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.949Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.949Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.949Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.950Z - Time taken for 'total for creating and serializing project graph' 3723.3589999999967ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.950Z - Time taken for 'total execution time for createProjectGraph()' 32.978399999963585ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.950Z - Time taken for 'createDependencies' 20.26459999999497ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.950Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 19.82990000001155ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.950Z - Time taken for 'createMetadata' 0.015299999970011413ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.950Z - Time taken for 'serialize graph' 1.7247999999672174ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.950Z - Time taken for 'write cache' 11.550099999993108ms
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.953Z - [Messenger] Received message, length: 47
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.956Z - Done responding to the client project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.956Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 3724. Response time: 7.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.956Z - [Messenger] Received message, length: 475558
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.968Z - [Messenger] Sending message type: MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.971Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.975Z - Received raw message of length 209
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.975Z - Received json message of type MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=6µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.976Z - Serializing response for MULTI_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.976Z - Responding to MULTI_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.976Z - [REQUEST]: Responding to the client. handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.976Z - Done responding to the client handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.976Z - Handled json message MULTI_GLOB. Handling time: 1. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.977Z - [Messenger] Received message, length: 4
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.978Z - [Messenger] Sending message type: MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.978Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.978Z - Closed a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.979Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.979Z - Received json message of type MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=108.7µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.979Z - Serializing response for MULTI_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.979Z - Responding to MULTI_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.979Z - [REQUEST]: Responding to the client. handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.980Z - Done responding to the client handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:14.980Z - Handled json message MULTI_GLOB. Handling time: 0. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:14.980Z - [Messenger] Received message, length: 2
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.093Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.094Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.095Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.095Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.095Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=23.2743ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.119Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.119Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.120Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.120Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.122Z - Time taken for 'total for creating and serializing project graph' 24.254000000015367ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.122Z - Done responding to the client project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.122Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 24. Response time: 3.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.123Z - [Messenger] Received message, length: 475558
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.147Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.148Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.148Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.149Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.149Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=10.7396ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.160Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.160Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.160Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.160Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.161Z - Time taken for 'total for creating and serializing project graph' 11.430599999963306ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.161Z - Done responding to the client project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.161Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 11. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.162Z - [Messenger] Received message, length: 475558
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.209Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.210Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.211Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.212Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.212Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=21.3825ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.234Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.234Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.235Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.235Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.238Z - Time taken for 'total for creating and serializing project graph' 22.145499999984168ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.239Z - Done responding to the client project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.239Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 22. Response time: 5.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.240Z - [Messenger] Received message, length: 475558
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.247Z - [Messenger] Sending message type: MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.248Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.248Z - Received raw message of length 214
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.248Z - Received json message of type MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2.8µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.249Z - Serializing response for MULTI_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.249Z - Responding to MULTI_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.249Z - [REQUEST]: Responding to the client. handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.250Z - Done responding to the client handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.250Z - Handled json message MULTI_GLOB. Handling time: 0. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.250Z - [Messenger] Received message, length: 4
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.252Z - [Messenger] Sending message type: MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.253Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.253Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.254Z - Received json message of type MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=4.1µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.254Z - Serializing response for MULTI_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.254Z - Responding to MULTI_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.254Z - [REQUEST]: Responding to the client. handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.256Z - Done responding to the client handleMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.256Z - Handled json message MULTI_GLOB. Handling time: 0. Response time: 2.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.257Z - [Messenger] Received message, length: 2
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.831Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.831Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.832Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.832Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.833Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=17.4105ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.851Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.851Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.851Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.851Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.853Z - Time taken for 'total for creating and serializing project graph' 18.224899999971967ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.854Z - Done responding to the client project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.854Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 19. Response time: 3.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.854Z - [Messenger] Received message, length: 475558
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.873Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.874Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.876Z - Received raw message of length 174
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.876Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.876Z - [REQUEST]: Client Request for Project Graph Received
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Settled elapsed=19.5061ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.896Z - Reusing in-memory cached project graph because no files changed.
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.896Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.897Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.897Z - [REQUEST]: Responding to the client. project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.899Z - Time taken for 'total for creating and serializing project graph' 20.400800000003073ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.899Z - Done responding to the client project-graph
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:16.899Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 20. Response time: 3.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:05:16.900Z - [Messenger] Received message, length: 475558
+DEBUG nx::native::watch::watcher: idle-window emitting events count=32
+DEBUG nx::native::watch::watcher:   [create] api-e2e/src/support/test-setup.ts
+DEBUG nx::native::watch::watcher:   [create] api/tsconfig.spec.json
+DEBUG nx::native::watch::watcher:   [create] frontend/proxy.conf.json
+DEBUG nx::native::watch::watcher:   [create] api/eslint.config.mjs
+DEBUG nx::native::watch::watcher:   [create] api/tsconfig.json
+DEBUG nx::native::watch::watcher:   [create] api/project.json
+DEBUG nx::native::watch::watcher:   [create] api-e2e/src/api/api.spec.ts
+DEBUG nx::native::watch::watcher:   [create] api-e2e/eslint.config.mjs
+DEBUG nx::native::watch::watcher:   [create] jest.config.ts
+DEBUG nx::native::watch::watcher:   [create] api/src/app/app.controller.ts
+DEBUG nx::native::watch::watcher:   [create] api/src/main.ts
+DEBUG nx::native::watch::watcher:   [create] api/tsconfig.app.json
+DEBUG nx::native::watch::watcher:   [create] api-e2e/project.json
+DEBUG nx::native::watch::watcher:   [update] package.json
+DEBUG nx::native::watch::watcher:   [update] frontend/project.json
+DEBUG nx::native::watch::watcher:   [update] nx.json
+DEBUG nx::native::watch::watcher:   [create] api-e2e/tsconfig.spec.json
+DEBUG nx::native::watch::watcher:   [create] .vscode/launch.json
+DEBUG nx::native::watch::watcher:   [create] api/src/app/app.controller.spec.ts
+DEBUG nx::native::watch::watcher:   [create] api/jest.config.cts
+DEBUG nx::native::watch::watcher:   [create] api-e2e/jest.config.cts
+DEBUG nx::native::watch::watcher:   [create] api-e2e/tsconfig.json
+DEBUG nx::native::watch::watcher:   [update] .vscode/extensions.json
+DEBUG nx::native::watch::watcher:   [create] api/src/assets/.gitkeep
+DEBUG nx::native::watch::watcher:   [create] jest.preset.js
+DEBUG nx::native::watch::watcher:   [create] api/package.json
+DEBUG nx::native::watch::watcher:   [create] api/src/app/app.service.ts
+DEBUG nx::native::watch::watcher:   [create] api/webpack.config.js
+DEBUG nx::native::watch::watcher:   [create] api-e2e/src/support/global-setup.ts
+DEBUG nx::native::watch::watcher:   [create] api-e2e/src/support/global-teardown.ts
+DEBUG nx::native::watch::watcher:   [create] api/src/app/app.module.ts
+DEBUG nx::native::watch::watcher:   [create] api/src/app/app.service.spec.ts
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:17.200Z - [WATCHER]: File changes detected (seq 1):
+Created:
+  - .vscode/launch.json
+  - api-e2e/eslint.config.mjs
+  - api-e2e/jest.config.cts
+  - api-e2e/project.json
+  - api-e2e/src/api/api.spec.ts
+  - api-e2e/src/support/global-setup.ts
+  - api-e2e/src/support/global-teardown.ts
+  - api-e2e/src/support/test-setup.ts
+  - api-e2e/tsconfig.json
+  - api-e2e/tsconfig.spec.json
+  ... and 18 more
+Updated:
+  - .vscode/extensions.json
+  - frontend/project.json
+  - nx.json
+  - package.json
+Deleted:
+(none)
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:17.201Z - [SYNC]: clearing sync generators cache due to file changes
+[isolated-plugin] spawned worker for "@nx/jest/plugin" (pid: 36536, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-f-743070fc.sock)
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=5.7µs
+[plugin-client] restarting worker for "nx/js/dependencies-and-lockfile"
+[isolated-plugin] spawned worker for "nx/js/dependencies-and-lockfile" (pid: 27344, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-g-4a10d28f.sock)
+[plugin-client] restarting worker for "nx/core/package-json"
+[isolated-plugin] spawned worker for "nx/core/package-json" (pid: 21496, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-h-2c3ae8cf.sock)
+[plugin-client] restarting worker for "nx/core/project-json"
+[isolated-plugin] spawned worker for "nx/core/project-json" (pid: 24744, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-i-90b1d282.sock)
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:17.270Z - Time taken for 'Load Nx Plugin: @nx/eslint/plugin' 19.289600000018254ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:17.270Z - Time taken for 'Load Nx Plugin: @nx/playwright/plugin' 19.193499999993946ms
+[isolated-plugin] connected to worker for "@nx/jest/plugin" (pid: 36536)
+[plugin-worker] "@nx/jest/plugin" (pid: 36536) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-f-743070fc.sock
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:18.089Z - Time taken for 'start-plugin-worker:@nx/jest/plugin' 880.5580000000191ms
+[plugin-worker] "@nx/jest/plugin" (pid: 36536) connected
+[1m[33mTime taken for 'plugin worker 36536 code loading' 800.2198000000001ms[39m[22m
+[plugin-worker] "nx/core/package-json" (pid: 21496) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-h-2c3ae8cf.sock
+[isolated-plugin] connected to worker for "nx/core/package-json" (pid: 21496)
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:18.152Z - Time taken for 'start-plugin-worker:nx/core/package-json' 915.5892999999924ms
+[1m[33mTime taken for 'plugin worker 21496 code loading' 815.557ms[39m[22m
+[plugin-worker] "nx/core/package-json" (pid: 21496) connected
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 27344) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-g-4a10d28f.sock
+[isolated-plugin] connected to worker for "nx/js/dependencies-and-lockfile" (pid: 27344)
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:18.164Z - Time taken for 'start-plugin-worker:nx/js/dependencies-and-lockfile' 941.4208999999682ms
+[1m[33mTime taken for 'plugin worker 27344 code loading' 848.1963000000001ms[39m[22m
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 27344) connected
+[plugin-worker] "nx/core/package-json" (pid: 21496) loaded successfully
+[1m[33mTime taken for 'nx/core/package-json:createNodes' 7.536200000000008ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[isolated-plugin] connected to worker for "nx/core/project-json" (pid: 24744)
+[plugin-worker] "nx/core/project-json" (pid: 24744) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-i-90b1d282.sock
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:18.222Z - Time taken for 'start-plugin-worker:nx/core/project-json' 968.6705000000075ms
+[plugin-worker] "nx/core/project-json" (pid: 24744) connected
+[1m[33mTime taken for 'plugin worker 24744 code loading' 865.7558ms[39m[22m
+[plugin-worker] "nx/core/project-json" (pid: 24744) loaded successfully
+[1m[33mTime taken for 'nx/core/project-json:createNodes' 4.581300000000056ms[39m[22m
+[plugin-worker] "nx/js/dependencies-and-lockfile" (pid: 27344) loaded successfully
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[1m[33mTime taken for 'nx/js/dependencies-and-lockfile:createNodes' 27.216900000000123ms[39m[22m
+Unable to find local plugin [] Map(0) {}
+[1m[31mPlugin listed in `nx.json` not found: @nx/webpack/plugin[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:18.429Z - Time taken for 'build-project-configs' 1199.5346000000136ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:18.429Z - Time taken for 'createNodes:merge' 93.83159999997588ms
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[plugin-worker] "@nx/jest/plugin" (pid: 36536) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:19.130Z - Time taken for 'loadSpecifiedNxPlugins' 1927.0415000000503ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:19.130Z - Time taken for 'Load Nx Plugin: @nx/jest/plugin' 1923.774700000009ms
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+
+> NX backend dropped events (rescan flag); scheduling a rescan flush
+
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=0
+DEBUG nx::native::watch::watcher: idle-window emitting events count=1
+DEBUG nx::native::watch::watcher:   [rescan] 
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:05:55.498Z - [WATCHER]: The watch reported dropped events; invalidating the graph cache.
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:14.067Z - [Server] lock file hash changed! old=3900436377300378779, new=5914899388737241470
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:14.067Z - [Server] Daemon outdated: LOCK_FILES_CHANGED
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:14.067Z - [Server] Restarting daemon...
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:14.072Z - Restarting daemon with script: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\daemon\server\start.js
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:14.072Z - Old daemon __dirname: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\daemon\server
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:14.072Z - Current process.execPath: C:\Program Files\nodejs\node.exe
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:14.087Z - Started new daemon process in background
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:14.088Z - [LATEST-NX]: Cleaning up latest Nx installation from C:\Users\caiom\.nx\tmp\tmp-32356-SxZnZ7cSPK6H
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:14.089Z - Closed a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:14.090Z - Closed a connection. Number of open connections: 0
+(node:32356) Warning: Closing file descriptor 3 on garbage collection
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:32356) [DEP0137] DeprecationWarning: Closing a FileHandle object on garbage collection is deprecated. Please close FileHandle objects explicitly using FileHandle.prototype.close(). In the future, an error will be thrown if a file descriptor is closed during garbage collection.
+(node:32356) Warning: Closing file descriptor 4 on garbage collection
+DEBUG nx::native::watch::watcher: idle-window emitting events count=2
+DEBUG nx::native::watch::watcher:   [delete] .nx/workspace-data/d/server-process.json
+DEBUG nx::native::watch::watcher:   [update] package-lock.json
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:14.184Z - [WATCHER]: File changes detected (seq 2):
+Created:
+(none)
+Updated:
+  - package-lock.json
+Deleted:
+(none)
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:14.184Z - [SYNC]: clearing sync generators cache due to file changes
+Unable to find local plugin [] Map(0) {}
+Unable to find local plugin [] Map(0) {}
+Unable to find local plugin [] Map(0) {}
+[isolated-plugin] spawned worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 19376, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-j-91f5b54c.sock)
+[isolated-plugin] spawned worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 24264, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-k-c7ae705c.sock)
+[isolated-plugin] spawned worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 36804, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-l-02640497.sock)
+[isolated-plugin] spawned worker for "@nx/eslint/plugin" (pid: 11608, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-m-154ee6e8.sock)
+[isolated-plugin] spawned worker for "@nx/playwright/plugin" (pid: 3900, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-n-38e157cb.sock)
+[isolated-plugin] spawned worker for "@nx/jest/plugin" (pid: 15380, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p32356-o-6adeb15b.sock)
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:14.716Z - [LATEST-NX]: Cleaned up latest Nx installation from C:\Users\caiom\.nx\tmp\tmp-32356-SxZnZ7cSPK6H
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:14.716Z - Server stopped because: "LOCK_FILES_CHANGED"
+Failed to flush telemetry: Telemetry channel closed
+DEBUG nx::native::watch::watcher: watching started origin=C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:15.071Z - [WATCHER]: Subscribed to changes within: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform (native)
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:15.088Z - Time taken for 'workspace context init' 3.1790000000000873ms
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:15.548Z - New daemon starting from: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\daemon\server\server.js
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:15.548Z - New daemon __dirname: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\daemon\server
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:15.548Z - New daemon nxVersion: 24.1.0
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:15.550Z - New daemon getInstalledNxVersion(): 24.1.0
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:15.552Z - [Server] Starting outdated check interval (20ms)
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:15.554Z - Started listening on: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\52d896f512844bf53910\d.sock
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:15.567Z - [LATEST-NX]: Pulling latest Nx...
+DEBUG nx::native::watch::watcher: idle-window emitting events count=1
+DEBUG nx::native::watch::watcher:   [create] .nx/workspace-data/d/server-process.json
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:16.434Z - [AI-AGENTS]: Starting agent configuration status computation
+[isolated-plugin] spawned worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 12120, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p35636-0-ae213244.sock)
+[isolated-plugin] spawned worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 16108, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p35636-1-94479ec0.sock)
+[isolated-plugin] spawned worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 32152, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p35636-2-97c64233.sock)
+[isolated-plugin] spawned worker for "@nx/eslint/plugin" (pid: 18112, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p35636-3-966e2c1b.sock)
+[isolated-plugin] spawned worker for "@nx/playwright/plugin" (pid: 34284, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p35636-4-63ee2279.sock)
+[isolated-plugin] spawned worker for "@nx/webpack/plugin" (pid: 10960, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p35636-5-8a3b7eff.sock)
+[isolated-plugin] spawned worker for "@nx/jest/plugin" (pid: 2960, socket: \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p35636-6-fffab64d.sock)
+[isolated-plugin] connected to worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 12120)
+[isolated-plugin] connected to worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 16108)
+[isolated-plugin] connected to worker for "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 32152)
+[isolated-plugin] connected to worker for "@nx/eslint/plugin" (pid: 18112)
+[isolated-plugin] connected to worker for "@nx/playwright/plugin" (pid: 34284)
+[isolated-plugin] connected to worker for "@nx/webpack/plugin" (pid: 10960)
+[isolated-plugin] connected to worker for "@nx/jest/plugin" (pid: 2960)
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 12120) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p35636-0-ae213244.sock
+[1m[33mTime taken for 'plugin worker 12120 code loading' 595.4566ms[39m[22m
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 16108) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p35636-1-94479ec0.sock
+[1m[33mTime taken for 'plugin worker 16108 code loading' 604.7363ms[39m[22m
+[plugin-worker] "@nx/eslint/plugin" (pid: 18112) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p35636-3-966e2c1b.sock
+[1m[33mTime taken for 'plugin worker 18112 code loading' 589.4766ms[39m[22m
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 32152) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p35636-2-97c64233.sock
+[1m[33mTime taken for 'plugin worker 32152 code loading' 610.5579ms[39m[22m
+[plugin-worker] "@nx/playwright/plugin" (pid: 34284) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p35636-4-63ee2279.sock
+[1m[33mTime taken for 'plugin worker 34284 code loading' 603.819ms[39m[22m
+[plugin-worker] "@nx/webpack/plugin" (pid: 10960) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p35636-5-8a3b7eff.sock
+[1m[33mTime taken for 'plugin worker 10960 code loading' 594.6477ms[39m[22m
+[plugin-worker] "@nx/jest/plugin" (pid: 2960) listening on \\.\pipe\nx\C:\Users\caiom\AppData\Local\Temp\1521a85d\p35636-6-fffab64d.sock
+[1m[33mTime taken for 'plugin worker 2960 code loading' 608.4576999999999ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:18.116Z - Time taken for 'start-plugin-worker:C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js' 1670.6148000000003ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:18.116Z - Time taken for 'start-plugin-worker:C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json' 1166.2657ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:18.116Z - Time taken for 'start-plugin-worker:C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json' 1155.8469ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:18.116Z - Time taken for 'start-plugin-worker:@nx/eslint/plugin' 1144.3709ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:18.116Z - Time taken for 'start-plugin-worker:@nx/playwright/plugin' 1135.5045ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:18.116Z - Time taken for 'start-plugin-worker:@nx/webpack/plugin' 1122.8199ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:18.116Z - Time taken for 'start-plugin-worker:@nx/jest/plugin' 1104.4703999999997ms
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 12120) connected
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js" (pid: 12120) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:18.391Z - Time taken for 'Load Nx Plugin: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\js' 2831.7313000000004ms
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 16108) connected
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[plugin-worker] "@nx/eslint/plugin" (pid: 18112) connected
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 32152) connected
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json" (pid: 16108) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:18.409Z - Time taken for 'Load Nx Plugin: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\package-json' 2848.7627ms
+[plugin-worker] "C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 32152) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:18.411Z - Time taken for 'loadDefaultNxPlugins' 2852.1821999999997ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:18.411Z - Time taken for 'Load Nx Plugin: C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json' 2849.0473ms
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[plugin-worker] "@nx/playwright/plugin" (pid: 34284) connected
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[plugin-worker] "@nx/webpack/plugin" (pid: 10960) connected
+DEBUG nx::native::telemetry: Telemetry service initialized successfully
+[plugin-worker] "@nx/jest/plugin" (pid: 2960) connected
+[plugin-worker] "@nx/eslint/plugin" (pid: 18112) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.086Z - Time taken for 'Load Nx Plugin: @nx/eslint/plugin' 3523.0697999999998ms
+[plugin-worker] "@nx/webpack/plugin" (pid: 10960) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.092Z - Time taken for 'Load Nx Plugin: @nx/webpack/plugin' 3526.7297000000003ms
+[plugin-worker] "@nx/playwright/plugin" (pid: 34284) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.094Z - Time taken for 'Load Nx Plugin: @nx/playwright/plugin' 3530.7235ms
+[plugin-worker] "@nx/jest/plugin" (pid: 2960) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.123Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.123Z - [REQUEST]: 
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.123Z - [REQUEST]: 
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.124Z - Time taken for 'loadSpecifiedNxPlugins' 3559.8193ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.124Z - Time taken for 'Load Nx Plugin: @nx/jest/plugin' 3556.1991ms
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=7.1µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2.5µs
+[1m[33mTime taken for 'nx/core/project-json:createNodes' 2.16800000000012ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[1m[33mTime taken for 'nx/core/package-json:createNodes' 4.674200000000383ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.147Z - Established a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.148Z - Closed a connection. Number of open connections: 0
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.148Z - Established a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.148Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.149Z - Closed a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.149Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.149Z - Closed a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.150Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.150Z - Established a connection. Number of open connections: 3
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:19.147Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:19.150Z - [Messenger] listen() complete
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:19.149Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:19.150Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:19.152Z - [Messenger] listen() complete
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:19.153Z - [Messenger] listen() complete
+[1m[33mTime taken for 'nx/js/dependencies-and-lockfile:createNodes' 44.18109999999979ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.431Z - Established a connection. Number of open connections: 4
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:19.428Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.432Z - Established a connection. Number of open connections: 5
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:19.431Z - [Messenger] listen() complete
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:19.434Z - Closed a connection. Number of open connections: 4
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.240Z - [Messenger] Sending message type: GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.242Z - [Messenger] Message sent
+[1m[33mTime taken for 'daemon-message-serialization-GLOB' 0.11079999999992651ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.245Z - Received raw message of length 215
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.245Z - Received json message of type GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=3µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.246Z - Serializing response for GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.247Z - Responding to GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.247Z - [REQUEST]: Responding to the client. handleGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.247Z - Done responding to the client handleGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.247Z - Handled json message GLOB. Handling time: 1. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.247Z - [Messenger] Received message, length: 869
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.255Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.256Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.257Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.258Z - [Messenger] Message sent
+[1m[33mTime taken for 'GLOB round trip' 7.3047999999998865ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - GLOB' 0.05569999999988795ms[39m[22m
+[1m[33mTime taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.0886000000000422ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.260Z - Received raw message of length 610
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.260Z - Received json message of type HASH_MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2.7µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.261Z - Serializing response for HASH_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.261Z - Responding to HASH_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.261Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.261Z - Received raw message of length 216
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.261Z - Received json message of type HASH_MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2.4µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.261Z - Serializing response for HASH_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.262Z - Responding to HASH_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.262Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[1m[33mTime taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.09420000000000073ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.262Z - Done responding to the client handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.262Z - Handled json message HASH_GLOB. Handling time: 1. Response time: 1.
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.262Z - Done responding to the client handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.262Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.262Z - [Messenger] Received message, length: 23
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.261Z - [Messenger] Received message, length: 114
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.275Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.276Z - [Messenger] Message sent
+[1m[33mTime taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.11850000000004002ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.280Z - Received raw message of length 225
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.280Z - Received json message of type HASH_MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=3.3µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.281Z - Serializing response for HASH_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.281Z - Responding to HASH_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.281Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.281Z - Done responding to the client handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.281Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.281Z - [Messenger] Received message, length: 24
+[1m[33mTime taken for '@nx/webpack/plugin:createNodes' 1143.5974999999999ms[39m[22m
+[1m[33mTime taken for 'HASH_MULTI_GLOB round trip' 6.551899999999932ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.03969999999981155ms[39m[22m
+[isolated-plugin] shutting down worker for "@nx/webpack/plugin" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.378Z - Closed a connection. Number of open connections: 3
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.488Z - [Messenger] Sending message type: HASH_MULTI_GLOB
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.490Z - [Messenger] Message sent
+[1m[33mTime taken for 'daemon-message-serialization-HASH_MULTI_GLOB' 0.2013000000001739ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.492Z - Received raw message of length 254
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.492Z - Received json message of type HASH_MULTI_GLOB
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=3.4µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.493Z - Serializing response for HASH_GLOB message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.493Z - Responding to HASH_GLOB message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.493Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.493Z - Done responding to the client handleHashMultiGlob
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:20.493Z - Handled json message HASH_GLOB. Handling time: 0. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.493Z - [Messenger] Received message, length: 24
+[1m[33mTime taken for '@nx/jest/plugin:createNodes' 1362.5508ms[39m[22m
+[1m[33mTime taken for 'HASH_MULTI_GLOB round trip' 5.787000000000262ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.05780000000004293ms[39m[22m
+[isolated-plugin] shutting down worker for "@nx/jest/plugin" after createNodes
+[1m[33mTime taken for 'HASH_MULTI_GLOB round trip' 7.729100000000017ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.04529999999977008ms[39m[22m
+Fetching nx...
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.819Z - [Messenger] Sending message type: GET_FILES_IN_DIRECTORY
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:20.821Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:21.078Z - Received raw message of length 200
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:21.079Z - Received json message of type GET_FILES_IN_DIRECTORY
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=4.3µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:21.079Z - Serializing response for GET_FILES_IN_DIRECTORY message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:21.079Z - Responding to GET_FILES_IN_DIRECTORY message
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:21.079Z - [REQUEST]: Responding to the client. handleNxWorkspaceFiles
+[1m[33mTime taken for 'HASH_MULTI_GLOB round trip' 7.720900000000256ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - HASH_MULTI_GLOB' 0.06880000000001019ms[39m[22m
+[1m[33mTime taken for 'daemon-message-serialization-GET_FILES_IN_DIRECTORY' 0.08059999999977663ms[39m[22m
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:21.079Z - Closed a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:21.079Z - Done responding to the client handleNxWorkspaceFiles
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:21.079Z - Handled json message GET_FILES_IN_DIRECTORY. Handling time: 0. Response time: 0.
+[NX v24.1.0 Daemon Client] - 2026-12-03T23:06:21.080Z - [Messenger] Received message, length: 36
+[1m[33mTime taken for '@nx/playwright/plugin:createNodes' 1956.5878000000002ms[39m[22m
+[1m[33mTime taken for 'GET_FILES_IN_DIRECTORY round trip' 265.61659999999983ms[39m[22m
+[1m[33mTime taken for 'deserialize daemon response - GET_FILES_IN_DIRECTORY' 0.08959999999979118ms[39m[22m
+[isolated-plugin] shutting down worker for "@nx/playwright/plugin" after createNodes
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:21.164Z - Closed a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:32.526Z - [LATEST-NX]: Successfully pulled latest Nx to C:\Users\caiom\.nx\tmp\tmp-35636-mBrYV5EiX6gR
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:32.530Z - [NX-CONSOLE]: Using local implementation (NX_USE_LOCAL=true or inner call)
+DEBUG nx::native::ide::install: Detected editor: Unknown
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:32.556Z - [NX-CONSOLE]: Console status check completed, shouldPrompt: false
+DEBUG nx::native::ide::install: Editor command 'code.cmd' is installed
+DEBUG nx::native::ide::install: Editor command 'code-insiders.cmd' not found
+DEBUG nx::native::ide::install: Checking if Nx Console extension is installed with: code.cmd --list-extensions
+DEBUG nx::native::ide::install: Nx Console extension is not installed
+DEBUG nx::native::ide::install: Editor command 'cursor.cmd' not found
+DEBUG nx::native::ide::install: Checking if Nx Console extension is installed with: cursor.cmd --list-extensions
+DEBUG nx::native::ide::install: Command 'cursor.cmd' not found, cannot check extension status
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:33.097Z - [AI-AGENTS]: Agent configuration status computation completed: 0 fully configured, 0 outdated, 0 partially configured, 5 non-configured
+[1m[33mTime taken for '@nx/eslint/plugin:createNodes' 17983.061400000002ms[39m[22m
+[isolated-plugin] shutting down worker for "@nx/eslint/plugin" after createNodes
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=28.5µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2.4µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:37.221Z - Time taken for 'build-project-configs' 18069.6195ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:37.221Z - Time taken for 'createNodes:merge' 73.54379999999946ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:37.221Z - Time taken for 'native-file-deps' 0.021300000000337604ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:37.221Z - Time taken for 'get-workspace-files' 0.7161999999989348ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:37.221Z - Time taken for 'read cache' 0.573499999998603ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:37.293Z - Closed a connection. Number of open connections: 0
+[1m[33mTime taken for 'build typescript dependencies' 144.8729999999996ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:37.426Z - [SYNC]: collect registered sync generators
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:37.439Z - Wrote project graph cache to C:\Users\caiom\OneDrive\Desktop\estudos\Pós em ia aplicada\projetos\5-Ferramentas de IA para UX e UI\cfp-platform\.nx\workspace-data\project-graph.json
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:37.439Z - Time taken for 'total execution time for createProjectGraph()' 213.8888999999981ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:37.439Z - Time taken for 'createDependencies' 203.8936999999969ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:37.439Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 203.70550000000003ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:37.439Z - Time taken for 'createMetadata' 0.021300000000337604ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:37.439Z - Time taken for 'serialize graph' 2.0579999999972642ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T23:06:37.439Z - Time taken for 'write cache' 11.593300000000454ms
+[NX v24.1.0 Daemon Server] - 2026-12-04T02:06:21.073Z - [LATEST-NX]: Cleaning up latest Nx installation from C:\Users\caiom\.nx\tmp\tmp-35636-mBrYV5EiX6gR
+DEBUG nx::native::watch::watcher: idle-window emitting events count=1
+DEBUG nx::native::watch::watcher:   [delete] .nx/workspace-data/d/server-process.json
+[NX v24.1.0 Daemon Server] - 2026-12-04T02:06:21.644Z - [LATEST-NX]: Cleaned up latest Nx installation from C:\Users\caiom\.nx\tmp\tmp-35636-mBrYV5EiX6gR
+[NX v24.1.0 Daemon Server] - 2026-12-04T02:06:21.645Z - Server stopped because: "10800000ms of inactivity"
+Failed to flush telemetry: Telemetry channel closed

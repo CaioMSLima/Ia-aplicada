@@ -1,0 +1,26 @@
+[
+  {
+    "ticket_id": "TKT-101",
+    "original_ref": "tkt_01",
+    "category": "BUG_CRITICO",
+    "severity": "ALTA",
+    "user_pain": "Tela branca ao realizar um Pix, obrigando o usuário a fechar e reiniciar o aplicativo.",
+    "proposed_action": "Investigar logs e exceções no fluxo Pix, corrigir a causa da tela branca e implementar tratamento de erros com opção de recuperação sem reiniciar o aplicativo."
+  },
+  {
+    "ticket_id": "TKT-102",
+    "original_ref": "tkt_05",
+    "category": "BUG_CRITICO",
+    "severity": "ALTA",
+    "user_pain": "Aplicativo fecha inesperadamente ao tentar agendar um Pix para o dia 31 em meses com apenas 30 dias no iPhone 13.",
+    "proposed_action": "Corrigir a validação de datas no calendário, impedir a seleção de dias inexistentes e adicionar testes automatizados para meses com diferentes quantidades de dias no iOS."
+  },
+  {
+    "ticket_id": "TKT-103",
+    "original_ref": "tkt_06",
+    "category": "UX_UI_IMPROVEMENT",
+    "severity": "MEDIA",
+    "user_pain": "Dificuldade para localizar o comprovante de transferência após uma mudança na interface, exigindo três cliques.",
+    "proposed_action": "Revisar a navegação e a hierarquia visual, disponibilizar acesso direto ao comprovante na tela de confirmação e no histórico de transferências, e validar a melhoria com testes de usabilidade."
+  }
+]

@@ -1,0 +1,16 @@
+<button class="menu-toggle" type="button" [attr.aria-expanded]="isMenuOpen()" aria-controls="main-navigation" [attr.aria-label]="isMenuOpen() ? 'Fechar menu' : 'Abrir menu'" (click)="isMenuOpen.set(!isMenuOpen())">
+  <span class="material-symbols-outlined" aria-hidden="true">{{ isMenuOpen() ? 'close' : 'menu' }}</span>
+</button>
+<aside [class.menu-open]="isMenuOpen()" (keydown.escape)="isMenuOpen.set(false)">
+  <div class="brand"><span aria-hidden="true">✳</span> Pix<span>App</span></div>
+  <p class="menu-label">MENU PRINCIPAL</p>
+  <nav id="main-navigation" aria-label="Menu principal">
+    <a routerLink="/pix" (click)="isMenuOpen.set(false)"><span aria-hidden="true">◇</span> Pix <span aria-hidden="true">→</span></a>
+    <a routerLink="/extrato" (click)="isMenuOpen.set(false)"><span aria-hidden="true">◇</span> Extrato <span aria-hidden="true">→</span></a>
+  </nav>
+  <p class="sidebar-note">Seu espaço para transferir com praticidade.</p>
+</aside>
+<main>
+  <header class="page-header"><span>ÁREA PIX</span><span>Transferências</span></header>
+  <router-outlet />
+</main>

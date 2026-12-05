@@ -21,7 +21,8 @@ function closed(child: ChildProcess): Promise<number | null> {
 }
 
 async function application(t: TestContext) {
-  const child = fork(indexPath, ["--port", "0"], { execArgv: ["--import", "tsx"], silent: true, windowsHide: true });
+  const child = fork(indexPath, ["--port", "0"], { execArgv: ["--import", "tsx"], silent: true, windowsHide: true,
+    env: { ...process.env, OPSPILOT_DB: ":memory:", CHAT_MODE: "local" } });
   const exit = closed(child);
   let stderr = "";
   child.stderr?.on("data", chunk => { stderr += String(chunk); });
@@ -52,7 +53,8 @@ async function application(t: TestContext) {
 }
 
 async function command(args: string[], entry = cliPath, cwd?: string) {
-  const child = spawn(process.execPath, ["--import", tsxLoader, entry, ...args], { windowsHide: true, cwd });
+  const child = spawn(process.execPath, ["--import", tsxLoader, entry, ...args], { windowsHide: true, cwd,
+    env: { ...process.env, ...(entry === indexPath ? { OPSPILOT_DB: ":memory:", CHAT_MODE: "local" } : {}) } });
   let stdout = "";
   let stderr = "";
   child.stdout.on("data", chunk => { stdout += String(chunk); });
@@ -154,7 +156,8 @@ test("ponto de entrada informa porta inválida e ocupada sem manter processo abe
   const busy = await command(["--port", new URL(app.url).port], indexPath);
   assert.equal(busy.code, 1);
   assert.equal(busy.stdout, "");
-  assert.match(busy.stderr, /Verifique a porta/);
-  assert.doesNotMatch(busy.stderr, /Error:| at /);
+  assert.match(busy.stderr, /porta .*já está em uso/);
+  assert.match(busy.stderr, /npm run dev -- --port 3001/);
+  assert.doesNotMatch(busy.stderr, /Error:|^\s+at /m);
   await app.stop();
 });

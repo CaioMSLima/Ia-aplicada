@@ -1,0 +1,36 @@
+@if (confirmado()) {
+  <app-pix-receipt [valor]="+valor()" [nome]="nome().trim()" [data]="dataAgendamento()" [idTransacao]="idTransacao()" (voltar)="voltar()" />
+} @else {
+<header class="transfer-header">
+  <p class="eyebrow">TRANSFERÊNCIA</p>
+  <h1>Faça um Pix</h1>
+  <p>Preencha os dados abaixo para preparar sua transferência.</p>
+</header>
+<div class="form-heading"><div><h2>Dados da transferência</h2><p>Informe os dados de quem vai receber.</p></div><span aria-hidden="true">↗</span></div>
+<form (submit)="confirmar($event)">
+  <p class="full-width">
+    <label for="nome-recebedor">Nome do recebedor</label>
+    <input id="nome-recebedor" name="nomeRecebedor" type="text" required [value]="nome()" (input)="nome.set($any($event.target).value)" />
+  </p>
+  <p class="full-width">
+    <label for="chave-pix">Chave Pix</label>
+    <input id="chave-pix" name="chavePix" type="text" placeholder="CPF, celular, e-mail ou chave aleatória" required [value]="chavePix()" (input)="chavePix.set($any($event.target).value); confirmado.set(false)" />
+  </p>
+  <p>
+    <label for="valor">Valor</label>
+    <input id="valor" name="valor" type="number" placeholder="0,00" min="0.01" step="0.01" required [value]="valor()" (input)="valor.set($any($event.target).value); confirmado.set(false)" />
+  </p>
+  <p>
+    <label for="data-agendamento">Data de Agendamento</label>
+    <input id="data-agendamento" name="dataAgendamento" type="date" required [value]="dataAgendamento()" (input)="dataAgendamento.set($any($event.target).value); confirmado.set(false)" />
+  </p>
+  <div class="form-actions"><p>Confira os dados antes de confirmar.</p><button type="submit">Confirmar <span aria-hidden="true">→</span></button></div>
+</form>
+}
+@if (mostrarErroLimite()) {
+  <app-error-modal
+    title="Limite Excedido"
+    message="Para sua segurança, transferências Pix acima de R$ 5.000,00 precisam ser aprovadas pelo gerente."
+    (closed)="mostrarErroLimite.set(false)"
+  />
+}

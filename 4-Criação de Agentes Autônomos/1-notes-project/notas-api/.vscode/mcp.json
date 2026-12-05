@@ -1,0 +1,19 @@
+{
+	"servers": {
+		"opspilot": {
+			"type": "stdio",
+			"command": "npm",
+			"args": [
+				"run",
+				"--silent",
+				"mcp"
+			]
+		},
+		"my-mcp-server-18f5d619": {
+			"type": "stdio",
+			"command": "notification",
+			"args": []
+		}
+	},
+	"inputs": []
+}

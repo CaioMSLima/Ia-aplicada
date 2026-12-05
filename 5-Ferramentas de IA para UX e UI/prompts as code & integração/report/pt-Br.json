@@ -1,0 +1,304 @@
+
+
+{
+  "CONTACTS_LOAD_ERROR": {
+    "title": "Contatos indisponíveis",
+    "message": "Não foi possível carregar seus contatos. Verifique sua conexão e tente novamente.",
+    "action_label": "Tentar novamente"
+  },
+  "CONTACTS_EMPTY": {
+    "title": "Nenhum contato encontrado",
+    "message": "Você ainda não tem contatos disponíveis. Cadastre um contato para continuar.",
+    "action_label": "Cadastrar contato"
+  },
+  "CONTACT_NOT_SELECTED": {
+    "title": "Selecione um contato",
+    "message": "Escolha quem receberá a transferência para continuar com o agendamento.",
+    "action_label": "Selecionar contato"
+  },
+  "CONTACT_UNAVAILABLE": {
+    "title": "Contato indisponível",
+    "message": "Não foi possível utilizar este contato. Selecione outro ou atualize os dados cadastrados.",
+    "action_label": "Selecionar outro"
+  },
+  "PIX_KEY_INVALID": {
+    "title": "Chave Pix não reconhecida",
+    "message": "Não foi possível reconhecer a Chave Pix informada. Confira os dados e tente novamente.",
+    "action_label": "Revisar Chave Pix"
+  },
+  "PIX_KEY_NOT_FOUND": {
+    "title": "Chave Pix não encontrada",
+    "message": "Não encontramos essa Chave Pix. Confira os dados ou escolha outro destinatário.",
+    "action_label": "Verificar Chave Pix"
+  },
+  "PIX_KEY_CHANGED": {
+    "title": "Dados do destinatário alterados",
+    "message": "Os dados vinculados à Chave Pix mudaram. Confira o destinatário antes de continuar.",
+    "action_label": "Revisar destinatário"
+  },
+  "RECIPIENT_VALIDATION_ERROR": {
+    "title": "Destinatário não verificado",
+    "message": "Não foi possível verificar os dados do destinatário. Tente novamente antes de confirmar.",
+    "action_label": "Tentar novamente"
+  },
+  "AMOUNT_REQUIRED": {
+    "title": "Informe o valor",
+    "message": "Informe quanto deseja transferir para continuar com o agendamento.",
+    "action_label": "Informar valor"
+  },
+  "AMOUNT_FORMAT_INVALID": {
+    "title": "Formato não reconhecido",
+    "message": "Não foi possível reconhecer o valor informado. Utilize um formato como R$ 150,00.",
+    "action_label": "Corrigir valor"
+  },
+  "AMOUNT_ZERO_OR_NEGATIVE": {
+    "title": "Valor não permitido",
+    "message": "O valor da transferência precisa ser maior que zero. Informe outro valor para continuar.",
+    "action_label": "Alterar valor"
+  },
+  "DAILY_LIMIT_EXCEEDED": {
+    "title": "Limite diário excedido",
+    "message": "O valor ultrapassa o limite diário de R$ 5.000,00. Reduza o valor para continuar.",
+    "action_label": "Alterar valor"
+  },
+  "DAILY_LIMIT_ACCUMULATED": {
+    "title": "Limite disponível insuficiente",
+    "message": "O limite disponível para a data não cobre essa transferência. Reduza o valor ou escolha outra data.",
+    "action_label": "Revisar agendamento"
+  },
+  "DAILY_LIMIT_UNAVAILABLE": {
+    "title": "Limite indisponível",
+    "message": "Não foi possível consultar seu limite de transferência. Tente novamente em instantes.",
+    "action_label": "Tentar novamente"
+  },
+  "DAILY_LIMIT_CHANGED": {
+    "title": "Limite atualizado",
+    "message": "Seu limite disponível mudou durante a confirmação. Confira o valor e tente novamente.",
+    "action_label": "Revisar valor"
+  },
+  "SCHEDULE_DATE_REQUIRED": {
+    "title": "Selecione uma data",
+    "message": "Escolha uma data futura para realizar o agendamento.",
+    "action_label": "Selecionar data"
+  },
+  "SCHEDULE_DATE_INVALID": {
+    "title": "Data não reconhecida",
+    "message": "Não foi possível reconhecer a data selecionada. Escolha uma data válida para continuar.",
+    "action_label": "Alterar data"
+  },
+  "SCHEDULE_DATE_PAST": {
+    "title": "Data anterior não permitida",
+    "message": "O agendamento precisa ter uma data futura. Selecione outro dia para continuar.",
+    "action_label": "Selecionar outra data"
+  },
+  "SCHEDULE_DATE_TODAY": {
+    "title": "Agendamento para hoje",
+    "message": "Para transferir hoje, utilize o Pix imediato. Para agendar, escolha uma data futura.",
+    "action_label": "Alterar data"
+  },
+  "SCHEDULE_DATE_EXPIRED": {
+    "title": "Data precisa ser atualizada",
+    "message": "A data escolhida não está mais disponível para agendamento. Selecione uma nova data.",
+    "action_label": "Atualizar data"
+  },
+  "SCHEDULE_DATE_UNAVAILABLE": {
+    "title": "Data indisponível",
+    "message": "Não é possível agendar para essa data. Consulte as datas disponíveis e escolha outra.",
+    "action_label": "Escolher outra data"
+  },
+  "SCHEDULE_VALIDATION_ERROR": {
+    "title": "Validação indisponível",
+    "message": "Não foi possível verificar os dados do agendamento. Tente novamente em instantes.",
+    "action_label": "Tentar novamente"
+  },
+  "REQUIRED_FIELDS_MISSING": {
+    "title": "Confira os dados",
+    "message": "Algumas informações ainda precisam ser preenchidas. Revise os campos destacados para continuar.",
+    "action_label": "Revisar informações"
+  },
+  "AUTHENTICATION_FAILED": {
+    "title": "Confirmação não realizada",
+    "message": "Não foi possível confirmar sua identidade. Verifique os dados de autenticação e tente novamente.",
+    "action_label": "Tentar novamente"
+  },
+  "AUTHENTICATION_EXPIRED": {
+    "title": "Confirmação expirada",
+    "message": "O tempo para confirmar sua identidade terminou. Inicie uma nova autenticação.",
+    "action_label": "Autenticar novamente"
+  },
+  "AUTHENTICATION_BLOCKED": {
+    "title": "Confirmação temporariamente bloqueada",
+    "message": "A autenticação está temporariamente indisponível por segurança. Consulte as opções de recuperação.",
+    "action_label": "Ver opções"
+  },
+  "AUTHENTICATION_CANCELLED": {
+    "title": "Confirmação interrompida",
+    "message": "O agendamento ainda não foi confirmado. Retome a autenticação quando desejar.",
+    "action_label": "Retomar confirmação"
+  },
+  "UNAUTHORIZED_OPERATION": {
+    "title": "Operação não autorizada",
+    "message": "Não foi possível autorizar essa transferência. Confira sua conta ou entre em contato com o suporte.",
+    "action_label": "Buscar suporte"
+  },
+  "SESSION_EXPIRED": {
+    "title": "Sessão expirada",
+    "message": "Sua sessão terminou por segurança. Entre novamente para continuar.",
+    "action_label": "Entrar novamente"
+  },
+  "NETWORK_ERROR": {
+    "title": "Problema de conexão",
+    "message": "Não foi possível conectar ao serviço. Verifique sua internet e tente novamente.",
+    "action_label": "Tentar novamente"
+  },
+  "SERVICE_UNAVAILABLE": {
+    "title": "Serviço temporariamente indisponível",
+    "message": "O serviço de agendamento está indisponível. Aguarde alguns instantes e tente novamente.",
+    "action_label": "Tentar novamente"
+  },
+  "SCHEDULE_CREATE_ERROR": {
+    "title": "Agendamento não realizado",
+    "message": "Não foi possível criar o agendamento. Revise as informações antes de tentar novamente.",
+    "action_label": "Revisar agendamento"
+  },
+  "SCHEDULE_TIMEOUT": {
+    "title": "Confirmação em andamento",
+    "message": "Ainda não recebemos a confirmação do agendamento. Consulte o status antes de tentar novamente.",
+    "action_label": "Consultar status"
+  },
+  "SCHEDULE_STATUS_UNKNOWN": {
+    "title": "Status ainda não disponível",
+    "message": "Não foi possível confirmar o resultado. Consulte novamente para evitar agendamentos duplicados.",
+    "action_label": "Consultar novamente"
+  },
+  "SCHEDULE_PENDING": {
+    "title": "Agendamento em verificação",
+    "message": "Estamos verificando a confirmação do agendamento. Acompanhe o status antes de realizar outra tentativa.",
+    "action_label": "Acompanhar status"
+  },
+  "SCHEDULE_REJECTED": {
+    "title": "Agendamento não autorizado",
+    "message": "A solicitação não foi aceita. Confira as informações e consulte o motivo antes de tentar novamente.",
+    "action_label": "Consultar motivo"
+  },
+  "SCHEDULE_DUPLICATE": {
+    "title": "Agendamento já registrado",
+    "message": "Encontramos um agendamento para esta solicitação. Consulte os detalhes antes de realizar outro.",
+    "action_label": "Ver agendamento"
+  },
+  "SCHEDULE_CONCURRENT_UPDATE": {
+    "title": "Informações atualizadas",
+    "message": "As condições do agendamento mudaram durante a confirmação. Atualize os dados para continuar.",
+    "action_label": "Atualizar dados"
+  },
+  "SCHEDULE_SUCCESS": {
+    "title": "Agendamento confirmado",
+    "message": "Sua transferência foi agendada. Consulte o comprovante e acompanhe a execução na data escolhida.",
+    "action_label": "Ver comprovante"
+  },
+  "RECEIPT_LOAD_ERROR": {
+    "title": "Comprovante indisponível",
+    "message": "Não foi possível carregar o comprovante agora. Consulte o agendamento e tente novamente.",
+    "action_label": "Tentar novamente"
+  },
+  "RECEIPT_SHARE_ERROR": {
+    "title": "Não foi possível compartilhar",
+    "message": "O compartilhamento do comprovante não foi concluído. Tente novamente ou salve uma cópia.",
+    "action_label": "Tentar novamente"
+  },
+  "SCHEDULE_LIST_ERROR": {
+    "title": "Agendamentos indisponíveis",
+    "message": "Não foi possível carregar seus agendamentos. Verifique sua conexão e tente novamente.",
+    "action_label": "Tentar novamente"
+  },
+  "SCHEDULE_LIST_EMPTY": {
+    "title": "Nenhum agendamento encontrado",
+    "message": "Não há agendamentos para exibir. Você pode criar uma nova transferência agendada.",
+    "action_label": "Criar agendamento"
+  },
+  "CANCELLATION_NOT_ALLOWED": {
+    "title": "Cancelamento indisponível",
+    "message": "Este agendamento não pode mais ser cancelado. Consulte o status para verificar o motivo.",
+    "action_label": "Consultar status"
+  },
+  "CANCELLATION_IN_PROGRESS": {
+    "title": "Cancelamento em andamento",
+    "message": "Estamos processando o cancelamento. Aguarde a confirmação antes de solicitar novamente.",
+    "action_label": "Consultar status"
+  },
+  "CANCELLATION_ERROR": {
+    "title": "Cancelamento não concluído",
+    "message": "Não foi possível cancelar o agendamento. Consulte o status atualizado antes de tentar novamente.",
+    "action_label": "Consultar status"
+  },
+  "CANCELLATION_TIMEOUT": {
+    "title": "Cancelamento em verificação",
+    "message": "Ainda não recebemos a confirmação do cancelamento. Consulte o status antes de fazer outra solicitação.",
+    "action_label": "Consultar status"
+  },
+  "CANCELLATION_ALREADY_PROCESSED": {
+    "title": "Agendamento já processado",
+    "message": "A transferência já entrou em processamento. Consulte o status para acompanhar o resultado.",
+    "action_label": "Acompanhar transferência"
+  },
+  "CANCELLATION_ALREADY_CANCELLED": {
+    "title": "Agendamento já cancelado",
+    "message": "Este agendamento já foi cancelado. Consulte os detalhes para verificar a situação atual.",
+    "action_label": "Ver detalhes"
+  },
+  "CANCELLATION_SUCCESS": {
+    "title": "Agendamento cancelado",
+    "message": "O cancelamento foi confirmado. A transferência agendada não será executada.",
+    "action_label": "Ver detalhes"
+  },
+  "EXECUTION_INSUFFICIENT_BALANCE": {
+    "title": "Saldo insuficiente",
+    "message": "Não havia saldo suficiente para executar o Pix na data prevista. Consulte o status da transferência.",
+    "action_label": "Consultar transferência"
+  },
+  "EXECUTION_LIMIT_EXCEEDED": {
+    "title": "Limite de transferência atingido",
+    "message": "A transferência não pôde ser executada devido ao limite disponível. Consulte os detalhes.",
+    "action_label": "Ver detalhes"
+  },
+  "EXECUTION_RECIPIENT_UNAVAILABLE": {
+    "title": "Destinatário indisponível",
+    "message": "Não foi possível concluir a transferência para o destinatário. Consulte o motivo e as opções disponíveis.",
+    "action_label": "Consultar motivo"
+  },
+  "EXECUTION_ERROR": {
+    "title": "Transferência não realizada",
+    "message": "Não foi possível executar o Pix agendado. Consulte os detalhes para verificar o motivo.",
+    "action_label": "Ver detalhes"
+  },
+  "EXECUTION_TIMEOUT": {
+    "title": "Transferência em verificação",
+    "message": "Ainda não recebemos a confirmação da transferência. Consulte o status antes de realizar outra.",
+    "action_label": "Consultar status"
+  },
+  "EXECUTION_PENDING": {
+    "title": "Transferência em processamento",
+    "message": "Estamos verificando o resultado da transferência. Acompanhe o status para saber quando for concluída.",
+    "action_label": "Acompanhar status"
+  },
+  "EXECUTION_RECONCILIATION_PENDING": {
+    "title": "Resultado em verificação",
+    "message": "O resultado da transferência ainda está sendo confirmado. Acompanhe o status antes de realizar outra.",
+    "action_label": "Consultar status"
+  },
+  "EXECUTION_ALREADY_CANCELLED": {
+    "title": "Transferência cancelada",
+    "message": "Este agendamento foi cancelado antes da execução. Consulte os detalhes para confirmar a situação.",
+    "action_label": "Ver detalhes"
+  },
+  "EXECUTION_SUCCESS": {
+    "title": "Transferência realizada",
+    "message": "O Pix agendado foi realizado com sucesso. O comprovante de pagamento está disponível.",
+    "action_label": "Ver comprovante"
+  },
+  "PAYMENT_RECEIPT_UNAVAILABLE": {
+    "title": "Comprovante ainda indisponível",
+    "message": "Não foi possível carregar o comprovante de pagamento. Consulte novamente em instantes.",
+    "action_label": "Tentar novamente"
+  }
+}

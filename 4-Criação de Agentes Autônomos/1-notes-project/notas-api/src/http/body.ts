@@ -3,9 +3,12 @@ import { HttpError } from "./errors.js";
 
 export const MAX_BODY_BYTES = 16 * 1024;
 
-export async function readJson(req: IncomingMessage): Promise<unknown> {
+export async function readJson(req: IncomingMessage, options: { allowRawCurlJson?: boolean } = {}): Promise<unknown> {
   const mediaType = req.headers["content-type"]?.split(";")[0]?.trim().toLowerCase();
-  if (mediaType !== "application/json") {
+  // curl -d sem -H envia este media type mesmo quando o conteúdo é JSON bruto.
+  // A exceção é opt-in apenas para /chat; não decodifica formulários.
+  const rawCurlJson = options.allowRawCurlJson && (!mediaType || mediaType === "application/x-www-form-urlencoded");
+  if (mediaType !== "application/json" && !rawCurlJson) {
     throw new HttpError(415, "UNSUPPORTED_MEDIA_TYPE", "Envie Content-Type: application/json.");
   }
   const body = await new Promise<string>((resolve, reject) => {

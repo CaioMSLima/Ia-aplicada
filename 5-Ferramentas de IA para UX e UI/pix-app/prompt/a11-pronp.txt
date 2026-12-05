@@ -1,0 +1,2 @@
+pix-app
+Atuando com base nas regras do arquivo @prompts/a11y-component-generator.md, crie um Standalone Component Angular chamado 'ErrorModal'. Ele deve receber um @Input de 'title' e 'message'. O usuário pode fechá-lo clicando no botão ou apertando a tecla ESC. Para o estilo, leia e consuma APENAS as variáveis do nosso arquivo @src/styles.css.

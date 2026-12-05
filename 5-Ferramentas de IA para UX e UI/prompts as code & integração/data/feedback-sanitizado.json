@@ -1,0 +1,17 @@
+[
+  {
+    "id": "tkt_01",
+    "author": "user_1",
+    "text": "Ao realizar um Pix, a tela ficou branca. Foi necessário fechar e reabrir o aplicativo."
+  },
+  {
+    "id": "tkt_05",
+    "author": "user_2",
+    "text": "Toda vez que tento agendar pro dia 31 num mês que tem 30 dias, o app crasha. Uso um iPhone 13."
+  },
+  {
+    "id": "tkt_06",
+    "author": "user_3",
+    "text": "Após a mudança na interface, são necessários três cliques para localizar o comprovante de transferência."
+  }
+]

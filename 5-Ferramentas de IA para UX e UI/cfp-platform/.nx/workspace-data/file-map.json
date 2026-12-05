@@ -1,0 +1,356 @@
+{
+  "version": "6.0",
+  "nxVersion": "24.1.0",
+  "pathMappings": {},
+  "nxJsonPlugins": [
+    {
+      "name": "@nx/eslint/plugin",
+      "options": {
+        "targetName": "lint"
+      }
+    },
+    {
+      "name": "@nx/playwright/plugin",
+      "options": {
+        "targetName": "e2e"
+      }
+    },
+    {
+      "name": "@nx/webpack/plugin",
+      "options": {
+        "buildTargetName": "build",
+        "serveTargetName": "serve",
+        "previewTargetName": "preview",
+        "buildDepsTargetName": "build-deps",
+        "watchDepsTargetName": "watch-deps",
+        "serveStaticTargetName": "serve-static"
+      }
+    },
+    {
+      "name": "@nx/jest/plugin",
+      "options": {
+        "targetName": "test"
+      }
+    }
+  ],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".vscode/extensions.json",
+        "hash": "5078439347900406702"
+      },
+      {
+        "file": ".vscode/launch.json",
+        "hash": "8788780858178528664"
+      },
+      {
+        "file": ".vscode/settings.json",
+        "hash": "6116244627666912728"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "12057952751283343288"
+      },
+      {
+        "file": "jest.config.ts",
+        "hash": "14236175072743533737"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "13737983450217408137"
+      },
+      {
+        "file": "nx.json",
+        "hash": "12702185941450664141"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "17710433212868120042"
+      },
+      {
+        "file": "package.json",
+        "hash": "13615561477698113959"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "16045640222629858288"
+      }
+    ],
+    "projectFileMap": {
+      "frontend": [
+        {
+          "file": "frontend/eslint.config.mjs",
+          "hash": "5257243226322363694",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "frontend/project.json",
+          "hash": "3996244317841018533"
+        },
+        {
+          "file": "frontend/proxy.conf.json",
+          "hash": "11371564546916186184"
+        },
+        {
+          "file": "frontend/public/favicon.ico",
+          "hash": "17086641664610896959"
+        },
+        {
+          "file": "frontend/src/app/app.config.ts",
+          "hash": "17072567673578843235",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "frontend/src/app/app.css",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "frontend/src/app/app.html",
+          "hash": "11987652264972370457"
+        },
+        {
+          "file": "frontend/src/app/app.routes.ts",
+          "hash": "6185150965714414910",
+          "deps": [
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "frontend/src/app/app.spec.ts",
+          "hash": "347008456060200612",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "frontend/src/app/app.ts",
+          "hash": "10946911289474791614",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "frontend/src/app/nx-welcome.ts",
+          "hash": "16360736354842470146",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "frontend/src/index.html",
+          "hash": "10958459893752702268"
+        },
+        {
+          "file": "frontend/src/main.ts",
+          "hash": "3820470197416434450",
+          "deps": [
+            "npm:@angular/platform-browser"
+          ]
+        },
+        {
+          "file": "frontend/src/styles.css",
+          "hash": "5195668842064076916"
+        },
+        {
+          "file": "frontend/tsconfig.app.json",
+          "hash": "11017204737447290997"
+        },
+        {
+          "file": "frontend/tsconfig.json",
+          "hash": "16799350628383229467"
+        },
+        {
+          "file": "frontend/tsconfig.spec.json",
+          "hash": "6501866911986492693"
+        }
+      ],
+      "api-e2e": [
+        {
+          "file": "api-e2e/eslint.config.mjs",
+          "hash": "4306073681789860965"
+        },
+        {
+          "file": "api-e2e/jest.config.cts",
+          "hash": "14961014252722642131"
+        },
+        {
+          "file": "api-e2e/project.json",
+          "hash": "15352867437349278041"
+        },
+        {
+          "file": "api-e2e/src/api/api.spec.ts",
+          "hash": "4747019362565984448",
+          "deps": [
+            "npm:axios"
+          ]
+        },
+        {
+          "file": "api-e2e/src/support/global-setup.ts",
+          "hash": "3444053551545844372",
+          "deps": [
+            "npm:@nx/node"
+          ]
+        },
+        {
+          "file": "api-e2e/src/support/global-teardown.ts",
+          "hash": "18176614999450167852",
+          "deps": [
+            "npm:@nx/node"
+          ]
+        },
+        {
+          "file": "api-e2e/src/support/test-setup.ts",
+          "hash": "11749744855473391997",
+          "deps": [
+            "npm:axios"
+          ]
+        },
+        {
+          "file": "api-e2e/tsconfig.json",
+          "hash": "2346920493880922870"
+        },
+        {
+          "file": "api-e2e/tsconfig.spec.json",
+          "hash": "17514012667061082414"
+        }
+      ],
+      "api": [
+        {
+          "file": "api/eslint.config.mjs",
+          "hash": "4306073681789860965"
+        },
+        {
+          "file": "api/jest.config.cts",
+          "hash": "17129139629318892390"
+        },
+        {
+          "file": "api/package.json",
+          "hash": "5980881798965183084",
+          "deps": [
+            "npm:@nestjs/testing",
+            "npm:@nestjs/common",
+            "npm:@nestjs/core",
+            "npm:@nestjs/platform-express",
+            "npm:reflect-metadata",
+            "npm:rxjs",
+            "npm:tslib"
+          ]
+        },
+        {
+          "file": "api/project.json",
+          "hash": "13695290313104938484"
+        },
+        {
+          "file": "api/src/app/app.controller.spec.ts",
+          "hash": "16195083839539355803",
+          "deps": [
+            "npm:@nestjs/testing"
+          ]
+        },
+        {
+          "file": "api/src/app/app.controller.ts",
+          "hash": "15276891910009544695",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "api/src/app/app.module.ts",
+          "hash": "11673476679848632172",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "api/src/app/app.service.spec.ts",
+          "hash": "17298266700909662742",
+          "deps": [
+            "npm:@nestjs/testing"
+          ]
+        },
+        {
+          "file": "api/src/app/app.service.ts",
+          "hash": "1398463054208547248",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "api/src/assets/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "api/src/main.ts",
+          "hash": "10271069903777378239",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/core"
+          ]
+        },
+        {
+          "file": "api/tsconfig.app.json",
+          "hash": "9957356043912605818"
+        },
+        {
+          "file": "api/tsconfig.json",
+          "hash": "9420862676426701392"
+        },
+        {
+          "file": "api/tsconfig.spec.json",
+          "hash": "8030639829004721301"
+        },
+        {
+          "file": "api/webpack.config.js",
+          "hash": "6809973803337539335",
+          "deps": [
+            "npm:@nx/webpack"
+          ]
+        }
+      ],
+      "frontend-e2e": [
+        {
+          "file": "frontend-e2e/eslint.config.mjs",
+          "hash": "18124935276396063808",
+          "deps": [
+            "npm:eslint-plugin-playwright"
+          ]
+        },
+        {
+          "file": "frontend-e2e/playwright.config.mts",
+          "hash": "15596407372200705173",
+          "deps": [
+            "npm:@playwright/test",
+            "npm:@nx/playwright",
+            "npm:@nx/devkit"
+          ]
+        },
+        {
+          "file": "frontend-e2e/project.json",
+          "hash": "9589688224954893727"
+        },
+        {
+          "file": "frontend-e2e/src/example.spec.ts",
+          "hash": "16019101014373124625",
+          "deps": [
+            "npm:@playwright/test"
+          ]
+        },
+        {
+          "file": "frontend-e2e/tsconfig.json",
+          "hash": "916671759131540390"
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "12215783294810945602",
+  "lockFileHash": "6064006725798201213",
+  "typescriptResolvable": true,
+  "catalogsHash": "5136264579831701344"
+}

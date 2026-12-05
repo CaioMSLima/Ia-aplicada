@@ -1,0 +1,7 @@
+// SQL literal compartilhado pela inicializacao e pelos testes de constraints.
+export const OPS_SCHEMA = [
+  "CREATE TABLE IF NOT EXISTS service (\n        id TEXT PRIMARY KEY NOT NULL,\n        name TEXT NOT NULL,\n        tier TEXT NOT NULL CHECK (tier IN ('tier1', 'tier2', 'tier3')),\n        status TEXT NOT NULL CHECK (status IN ('healthy', 'degraded', 'down'))\n      )",
+  "CREATE TABLE IF NOT EXISTS alerts (\n        id TEXT PRIMARY KEY NOT NULL,\n        service_id TEXT NOT NULL REFERENCES service(id),\n        title TEXT NOT NULL,\n        severity TEXT NOT NULL CHECK (severity IN ('sev1', 'sev2', 'sev3')),\n        status TEXT NOT NULL CHECK (status IN ('firing', 'resolved')),\n        created_at TEXT NOT NULL\n      )",
+  "CREATE TABLE IF NOT EXISTS runbook (\n        service_id TEXT PRIMARY KEY NOT NULL REFERENCES service(id),\n        title TEXT NOT NULL,\n        content TEXT NOT NULL\n      )",
+  "CREATE TABLE IF NOT EXISTS incidents (\n        id TEXT PRIMARY KEY NOT NULL,\n        title TEXT NOT NULL CHECK (length(trim(title)) > 0),\n        service_id TEXT NOT NULL CHECK (length(trim(service_id)) > 0),\n        severity TEXT NOT NULL CHECK (severity IN ('sev1', 'sev2', 'sev3')),\n        status TEXT NOT NULL CHECK (status IN ('open', 'mitigated', 'resolved')),\n        created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,\n        resolved_at TEXT,\n        summary TEXT\n      )"
+] as const;

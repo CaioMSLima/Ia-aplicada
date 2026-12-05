@@ -1,0 +1,26 @@
+﻿<section class="history" aria-labelledby="history-title">
+  <header class="history-header">
+    <h1 id="history-title">Extrato Pix</h1>
+    <p>Confira suas últimas movimentações</p>
+  </header>
+
+  <div class="history-content">
+    <h2>Recentes</h2>
+    <ul class="transaction-list" aria-label="Movimentações recentes">
+      @for (transaction of transactions(); track transaction.id) {
+        <li class="transaction">
+          <div class="transaction-details">
+            <span class="transaction-icon material-symbols-outlined" [class.received]="transaction.type === 'received'" aria-hidden="true">{{ transaction.type === 'received' ? 'arrow_upward' : 'arrow_downward' }}</span>
+            <div>
+              <p class="transaction-title">{{ transaction.title }}</p>
+              <p class="transaction-date">{{ transaction.date }}</p>
+            </div>
+          </div>
+          <span class="transaction-amount" [class.received]="transaction.type === 'received'">
+            <span class="visually-hidden">{{ transaction.type === 'received' ? 'Recebido' : 'Enviado' }}: </span>{{ transaction.type === 'received' ? '+' : '−' }} {{ transaction.amount | currency:'BRL':'symbol':'1.2-2':'pt' }}
+          </span>
+        </li>
+      }
+    </ul>
+  </div>
+</section>

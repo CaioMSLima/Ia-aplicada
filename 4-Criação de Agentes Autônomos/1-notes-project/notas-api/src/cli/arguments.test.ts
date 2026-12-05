@@ -3,7 +3,7 @@ import { test } from "node:test";
 import { ValidationError } from "../domain/errors.js";
 import { defaultDataFile, parseArguments } from "./arguments.js";
 import { resolve } from "node:path";
-import { parseServerPort } from "../index.js";
+import { parseServerPort, prepareStartupEnvironment } from "../index.js";
 import { testDirectory } from "../integration/test-directory.js";
 
 const id = "123e4567-e89b-42d3-a456-426614174000";
@@ -39,6 +39,16 @@ test("configuração do servidor valida porta sem iniciar HTTP ao importar", () 
   for (const args of [["--port"], ["--port", "abc"], ["--port", "65536"], ["--port", "-1"], ["--host", "localhost"]]) {
     assert.throws(() => parseServerPort(args), ValidationError);
   }
+});
+
+test("startup usa roteador gratuito por padrão com chave e respeita modo local", async () => {
+  assert.deepEqual(await prepareStartupEnvironment({ CHAT_MODE: "local" }), { CHAT_MODE: "local" });
+  assert.deepEqual(await prepareStartupEnvironment({ OPENROUTER_API_KEY: " key " }), {
+    CHAT_MODE: "llm", OPENROUTER_API_KEY: "key", OPENROUTER_MODEL: "openrouter/free",
+  });
+  assert.deepEqual(await prepareStartupEnvironment({ OPENROUTER_API_KEY: "key", OPENROUTER_MODEL: "custom/free" }), {
+    CHAT_MODE: "llm", OPENROUTER_API_KEY: "key", OPENROUTER_MODEL: "custom/free",
+  });
 });
 
 test("CLI resolve caminho personalizado e rejeita valores ausentes, vazios e repetidos", () => {

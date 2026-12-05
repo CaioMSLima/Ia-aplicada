@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "angular-cli": {
+      "type": "stdio",
+      "command": "npx.cmd",
+      "args": ["-y", "@angular/cli", "mcp"],
+      "cwd": "${workspaceFolder}/pix-app"
+    }
+  }
+}

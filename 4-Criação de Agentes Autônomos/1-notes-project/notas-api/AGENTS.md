@@ -38,3 +38,6 @@ Executar em `1-notas-api/`, conforme seu `package.json`:
 
 - Especificar → Planejar → Definir tarefas → Implementar.
 - Exigir revisão humana entre as fases; armazenar os artefatos em `specs/`.
+- Organizar cada feature em `specs/<NNN>-<slug>/`, com `spec.md`, `plan.md`, `tasks.md` e `checklists/requirements.md`. Manter a constituição global em `specs/constitution.md`, preservar progresso ao atualizar documentos e não marcar revisão humana automaticamente.
+
+- No planejamento, complementar cada feature com research.md, data-model.md, contracts/README.md e quickstart.md, usando links relativos. Incluir example.ts quando util e validar exemplos executaveis. Registrar lacunas explicitamente e preservar o historico de decisoes.
