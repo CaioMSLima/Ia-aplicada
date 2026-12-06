@@ -1,2 +1,29 @@
-<app-nx-welcome></app-nx-welcome>
+<main>
+  <h1>Envie uma proposta de palestra</h1>
+  <form (submit)="submit($event)" [attr.aria-busy]="sending()" novalidate>
+    @for (field of fields; track field.key) {
+      @let message = touched()[field.key] ? error(field.key) : '';
+      <div>
+        <label [for]="field.key">{{ field.label }}</label>
+        @if (field.key === 'abstract') {
+          <textarea #input [id]="field.key" [value]="values()[field.key]" required
+            [attr.aria-invalid]="message ? 'true' : null"
+            [attr.aria-describedby]="message ? field.key + '-error' : null"
+            (input)="update(field.key, input.value)" (blur)="touch(field.key)"></textarea>
+        } @else {
+          <input #input [id]="field.key" [type]="field.key === 'email' ? 'email' : 'text'"
+            [value]="values()[field.key]" required
+            [attr.aria-invalid]="message ? 'true' : null"
+            [attr.aria-describedby]="message ? field.key + '-error' : null"
+            (input)="update(field.key, input.value)" (blur)="touch(field.key)" />
+        }
+        @if (message) {
+          <p [id]="field.key + '-error'">{{ message }}</p>
+        }
+      </div>
+    }
+    <button type="submit" [disabled]="!canSubmit()">Enviar proposta</button>
+  </form>
+  <p role="status">{{ status() }}</p>
+</main>
 <router-outlet></router-outlet>
