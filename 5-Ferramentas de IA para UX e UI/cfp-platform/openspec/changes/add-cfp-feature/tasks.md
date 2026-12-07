@@ -2,12 +2,12 @@
 
 ## 1. Contrato compartilhado
 
-- [ ] 1.1 Criar a biblioteca Nx `shared-types` e exportar `SpeakerDTO` com nome, e-mail, título e resumo obrigatórios. Verificar a resolução do ponto de entrada nos dois apps e testar com Jest um DTO válido e valores inválidos.
+- [x] 1.1 Criar a biblioteca Nx `shared-types` e exportar `SpeakerDTO` com nome, e-mail, título e resumo obrigatórios. Verificar a resolução do ponto de entrada nos dois apps e testar com Jest um DTO válido e valores inválidos.
 
 ## 2. Recebimento no NestJS
 
-- [ ] 2.1 Adicionar a operação HTTP de submissão com `@Body()` e `ValidationPipe` restrito à operação. Verificar via Jest a aceitação de campos válidos e a exceção HTTP 400 para campo ausente, tipo ou formato inválido e propriedade extra.
-- [ ] 2.2 Exercitar a rota com requisição HTTP em um teste Jest para confirmar a ligação do pipe ao controller. Verificar a resposta HTTP 400 para payload inválido e sucesso para uma proposta válida.
+- [x] 2.1 Adicionar a operação HTTP de submissão com `@Body()` e `ValidationPipe` restrito à operação. Verificar via Jest a aceitação de campos válidos e a exceção HTTP 400 para campo ausente, tipo ou formato inválido e propriedade extra.
+- [x] 2.2 Exercitar a rota com requisição HTTP em um teste Jest para confirmar a ligação do pipe ao controller. Verificar a resposta HTTP 400 para payload inválido e sucesso para uma proposta válida.
 
 ## 3. Formulário Angular 22
 

@@ -1,0 +1,5 @@
+{
+  "name": "shared-types",
+  "projectType": "library",
+  "sourceRoot": "shared-types/src"
+}
