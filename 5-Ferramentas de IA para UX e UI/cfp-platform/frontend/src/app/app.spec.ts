@@ -1,20 +1,53 @@
 import { TestBed } from '@angular/core/testing';
 import { App } from './app';
-import { NxWelcome } from './nx-welcome';
 
 describe('App', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [App, NxWelcome],
+      imports: [App],
     }).compileComponents();
   });
 
-  it('should render title', async () => {
+  it('starts empty and enables submission only with valid values', async () => {
     const fixture = TestBed.createComponent(App);
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain(
-      'Welcome frontend'
-    );
+    const button = compiled.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+    expect(fixture.componentInstance.values()).toEqual({
+      name: '', email: '', title: '', abstract: '',
+    });
+    expect(fixture.componentInstance.sending()).toBe(false);
+    expect(button.disabled).toBe(true);
+
+    const fields = { name: 'Ada Silva', email: 'inválido', title: 'Angular', abstract: 'Uma palestra sobre Signals' };
+    for (const [id, value] of Object.entries(fields)) {
+      const control = compiled.querySelector<HTMLInputElement | HTMLTextAreaElement>('#' + id)!;
+      control.value = value;
+      control.dispatchEvent(new Event('input'));
+    }
+    const email = compiled.querySelector<HTMLInputElement>('#email')!;
+    email.dispatchEvent(new Event('blur'));
+    await fixture.whenStable();
+    expect(button.disabled).toBe(true);
+    expect(email.labels?.[0].textContent).toBe('E-mail');
+    expect(email.getAttribute('aria-invalid')).toBe('true');
+    expect(email.getAttribute('aria-describedby')).toBe('email-error');
+    expect(compiled.querySelector('#email-error')?.textContent).toContain('e-mail válido');
+
+    email.value = 'ada@example.com';
+    email.dispatchEvent(new Event('input'));
+    await fixture.whenStable();
+    expect(email.hasAttribute('aria-describedby')).toBe(false);
+    expect(button.disabled).toBe(false);
+
+    const submission = fixture.componentInstance.submit(new Event('submit', { cancelable: true }));
+    await fixture.whenStable();
+    expect(button.disabled).toBe(true);
+    expect(compiled.querySelector('[role="status"]')?.textContent).toContain('Simulando envio');
+
+    await submission;
+    await fixture.whenStable();
+    expect(button.disabled).toBe(false);
+    expect(compiled.querySelector('[role="status"]')?.textContent).toContain('Envio simulado com sucesso.');
   });
 });

@@ -1,8 +1,8 @@
 import { test, expect } from '@playwright/test';
 
-test('has title', async ({ page }) => {
+test('opens the CFP form with submission disabled', async ({ page }) => {
   await page.goto('/');
 
-  // Expect h1 to contain a substring.
-  expect(await page.locator('h1').innerText()).toContain('Welcome');
+  await expect(page.getByRole('heading', { name: 'Envie uma proposta de palestra' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Enviar proposta' })).toBeDisabled();
 });
