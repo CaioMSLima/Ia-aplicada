@@ -40,148 +40,152 @@
   "fileMap": {
     "nonProjectFiles": [
       {
-        "file": ".vscode/launch.json",
-        "hash": "8788780858178528664"
-      },
-      {
-        "file": "openspec/specs/.gitkeep",
-        "hash": "3244421341483603138"
-      },
-      {
-        "file": "openspec/changes/add-cfp-dashboard/.openspec.yaml",
-        "hash": "8090485787767294009"
-      },
-      {
-        "file": "openspec/changes/add-cfp-feature/specs/cfp-submission/spec.md",
-        "hash": "5732493157129050786"
-      },
-      {
-        "file": "jest.config.ts",
-        "hash": "14236175072743533737"
-      },
-      {
-        "file": ".agents/skills/openspec-apply-change/SKILL.md",
-        "hash": "4931004564599334329"
-      },
-      {
-        "file": "package.json",
-        "hash": "17179352470645515399"
-      },
-      {
-        "file": ".agents/skills/openspec/references/where-things-stand.md",
-        "hash": "12798278851641307647"
-      },
-      {
-        "file": "nx.json",
-        "hash": "12702185941450664141"
-      },
-      {
-        "file": ".vscode/settings.json",
-        "hash": "6116244627666912728"
-      },
-      {
-        "file": "openspec/changes/add-cfp-dashboard/design.md",
-        "hash": "10359498796118312741"
-      },
-      {
-        "file": "openspec/changes/archive/.gitkeep",
-        "hash": "3244421341483603138"
-      },
-      {
-        "file": "package-lock.json",
-        "hash": "9994604259008456434"
-      },
-      {
-        "file": ".agents/skills/openspec-update-change/SKILL.md",
-        "hash": "10323522782573002570"
+        "file": "openspec/changes/add-cfp-dashboard/specs/cfp-dashboard/spec.md",
+        "hash": "6471490301042403459"
       },
       {
         "file": "tsconfig.base.json",
         "hash": "3697568380219878071"
       },
       {
-        "file": ".agents/skills/.openspec-target",
-        "hash": "6088874245090643636"
-      },
-      {
-        "file": "openspec/changes/add-cfp-feature/tasks.md",
-        "hash": "17252507241660729304"
-      },
-      {
-        "file": ".agents/skills/openspec-archive-change/SKILL.md",
-        "hash": "9250027090716106659"
-      },
-      {
-        "file": ".agents/skills/openspec-propose/SKILL.md",
-        "hash": "9213343316553354547"
-      },
-      {
-        "file": ".agents/skills/openspec/references/answers.md",
-        "hash": "486238697676553857"
-      },
-      {
         "file": "openspec/changes/add-cfp-feature/.openspec.yaml",
         "hash": "6685089614829548771"
-      },
-      {
-        "file": "openspec/changes/add-cfp-feature/design.md",
-        "hash": "15986867734211134997"
-      },
-      {
-        "file": "openspec/changes/add-cfp-dashboard/tasks.md",
-        "hash": "10187545462484531481"
-      },
-      {
-        "file": ".agents/skills/openspec-explore/SKILL.md",
-        "hash": "15458029501791987766"
-      },
-      {
-        "file": "openspec/changes/add-cfp-dashboard/proposal.md",
-        "hash": "12004835474513259193"
-      },
-      {
-        "file": "eslint.config.mjs",
-        "hash": "12057952751283343288"
-      },
-      {
-        "file": ".gitignore",
-        "hash": "8470057970957317349"
-      },
-      {
-        "file": "openspec/changes/add-cfp-feature/proposal.md",
-        "hash": "13775723102409862716"
-      },
-      {
-        "file": ".agents/skills/openspec-sync-specs/SKILL.md",
-        "hash": "13124702093957728524"
-      },
-      {
-        "file": ".vscode/extensions.json",
-        "hash": "5078439347900406702"
-      },
-      {
-        "file": "docs/desenvolvimento-local.md",
-        "hash": "15008198118368200593"
       },
       {
         "file": ".agents/skills/openspec/SKILL.md",
         "hash": "16077693878450727251"
       },
       {
-        "file": "jest.preset.js",
-        "hash": "13737983450217408137"
+        "file": "openspec/changes/add-cfp-dashboard/design.md",
+        "hash": "10359498796118312741"
       },
       {
-        "file": "openspec/changes/add-cfp-dashboard/specs/cfp-dashboard/spec.md",
-        "hash": "6471490301042403459"
+        "file": "docs/desenvolvimento-local.md",
+        "hash": "15008198118368200593"
+      },
+      {
+        "file": ".agents/skills/.openspec-target",
+        "hash": "6088874245090643636"
+      },
+      {
+        "file": ".agents/skills/openspec-archive-change/SKILL.md",
+        "hash": "9250027090716106659"
+      },
+      {
+        "file": "openspec/changes/archive/.gitkeep",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": ".agents/skills/openspec-update-change/SKILL.md",
+        "hash": "10323522782573002570"
+      },
+      {
+        "file": "package.json",
+        "hash": "17179352470645515399"
+      },
+      {
+        "file": ".agents/skills/openspec-apply-change/SKILL.md",
+        "hash": "4931004564599334329"
+      },
+      {
+        "file": "openspec/specs/.gitkeep",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": ".agents/skills/openspec-propose/SKILL.md",
+        "hash": "9213343316553354547"
+      },
+      {
+        "file": "openspec/changes/add-cfp-feature/specs/cfp-submission/spec.md",
+        "hash": "5732493157129050786"
+      },
+      {
+        "file": ".vscode/launch.json",
+        "hash": "8788780858178528664"
+      },
+      {
+        "file": "debug.log",
+        "hash": "16248658303710229853"
+      },
+      {
+        "file": "openspec/changes/add-cfp-feature/proposal.md",
+        "hash": "13775723102409862716"
+      },
+      {
+        "file": ".agents/skills/openspec/references/where-things-stand.md",
+        "hash": "12798278851641307647"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "8470057970957317349"
+      },
+      {
+        "file": "openspec/changes/add-cfp-feature/tasks.md",
+        "hash": "17252507241660729304"
+      },
+      {
+        "file": "openspec/changes/add-cfp-dashboard/proposal.md",
+        "hash": "12004835474513259193"
       },
       {
         "file": "api-build.log",
         "hash": "13008345896947021176"
       },
       {
+        "file": ".agents/skills/openspec/references/answers.md",
+        "hash": "486238697676553857"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "12057952751283343288"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "9994604259008456434"
+      },
+      {
+        "file": "jest.config.ts",
+        "hash": "14236175072743533737"
+      },
+      {
+        "file": "nx.json",
+        "hash": "12702185941450664141"
+      },
+      {
+        "file": "openspec/changes/add-cfp-feature/design.md",
+        "hash": "15986867734211134997"
+      },
+      {
+        "file": ".vscode/extensions.json",
+        "hash": "5078439347900406702"
+      },
+      {
+        "file": ".agents/skills/openspec-explore/SKILL.md",
+        "hash": "15458029501791987766"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "13737983450217408137"
+      },
+      {
+        "file": ".vscode/settings.json",
+        "hash": "6116244627666912728"
+      },
+      {
         "file": "openspec/config.yaml",
         "hash": "3824138819829171359"
+      },
+      {
+        "file": "openspec/changes/add-cfp-dashboard/.openspec.yaml",
+        "hash": "8090485787767294009"
+      },
+      {
+        "file": ".agents/skills/openspec-sync-specs/SKILL.md",
+        "hash": "13124702093957728524"
+      },
+      {
+        "file": "openspec/changes/add-cfp-dashboard/tasks.md",
+        "hash": "10187545462484531481"
       }
     ],
     "projectFileMap": {
@@ -220,7 +224,7 @@
         },
         {
           "file": "api/src/app/app.controller.ts",
-          "hash": "5222193914592560551",
+          "hash": "1435124145554793915",
           "deps": [
             "npm:@nestjs/common",
             "shared-types"
@@ -242,14 +246,15 @@
         },
         {
           "file": "api/src/app/app.service.ts",
-          "hash": "1398463054208547248",
+          "hash": "18291850666085436987",
           "deps": [
-            "npm:@nestjs/common"
+            "npm:@nestjs/common",
+            "shared-types"
           ]
         },
         {
           "file": "api/src/app/cfp-submission.spec.ts",
-          "hash": "11133940750204348514",
+          "hash": "9221107467879046981",
           "deps": [
             "npm:@nestjs/common",
             "npm:@nestjs/testing",
@@ -300,37 +305,21 @@
           ]
         }
       ],
-      "frontend-e2e": [
+      "shared-types": [
         {
-          "file": "frontend-e2e/eslint.config.mjs",
-          "hash": "18124935276396063808",
+          "file": "shared-types/project.json",
+          "hash": "9746499937434441341"
+        },
+        {
+          "file": "shared-types/src/index.ts",
+          "hash": "8858885890832970415"
+        },
+        {
+          "file": "shared-types/src/speaker.dto.ts",
+          "hash": "12969280424526553066",
           "deps": [
-            "npm:eslint-plugin-playwright"
+            "npm:class-validator"
           ]
-        },
-        {
-          "file": "frontend-e2e/playwright.config.mts",
-          "hash": "15596407372200705173",
-          "deps": [
-            "npm:@playwright/test",
-            "npm:@nx/playwright",
-            "npm:@nx/devkit"
-          ]
-        },
-        {
-          "file": "frontend-e2e/project.json",
-          "hash": "9589688224954893727"
-        },
-        {
-          "file": "frontend-e2e/src/example.spec.ts",
-          "hash": "1525020882581341903",
-          "deps": [
-            "npm:@playwright/test"
-          ]
-        },
-        {
-          "file": "frontend-e2e/tsconfig.json",
-          "hash": "916671759131540390"
         }
       ],
       "api-e2e": [
@@ -383,23 +372,6 @@
           "hash": "17514012667061082414"
         }
       ],
-      "shared-types": [
-        {
-          "file": "shared-types/project.json",
-          "hash": "9746499937434441341"
-        },
-        {
-          "file": "shared-types/src/index.ts",
-          "hash": "8858885890832970415"
-        },
-        {
-          "file": "shared-types/src/speaker.dto.ts",
-          "hash": "12969280424526553066",
-          "deps": [
-            "npm:class-validator"
-          ]
-        }
-      ],
       "frontend": [
         {
           "file": "frontend/eslint.config.mjs",
@@ -422,41 +394,66 @@
         },
         {
           "file": "frontend/src/app/app.config.ts",
-          "hash": "17072567673578843235",
+          "hash": "321970809024411320",
           "deps": [
             "npm:@angular/core",
-            "npm:@angular/router"
+            "npm:@angular/router",
+            "npm:@angular/common"
           ]
         },
         {
           "file": "frontend/src/app/app.css",
-          "hash": "12128591681204363764"
+          "hash": "13618602852948754314"
         },
         {
           "file": "frontend/src/app/app.html",
-          "hash": "4998298686064213234"
+          "hash": "10088131603137394114"
         },
         {
           "file": "frontend/src/app/app.routes.ts",
-          "hash": "6185150965714414910",
+          "hash": "16616020005802880367",
           "deps": [
             "npm:@angular/router"
           ]
         },
         {
           "file": "frontend/src/app/app.spec.ts",
-          "hash": "16007686128654421336",
+          "hash": "10547229921441767286",
           "deps": [
-            "npm:@angular/core"
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@angular/common"
           ]
         },
         {
           "file": "frontend/src/app/app.ts",
-          "hash": "6813590955837682419",
+          "hash": "15171407403364526022",
           "deps": [
+            "npm:@angular/common",
             "npm:@angular/core",
             "npm:@angular/forms",
+            "npm:@angular/router",
+            "shared-types",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "frontend/src/app/cfp-dashboard.spec.ts",
+          "hash": "12973786022231416423",
+          "deps": [
+            "npm:@angular/common",
+            "npm:@angular/core",
             "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "frontend/src/app/cfp-dashboard.ts",
+          "hash": "1106453474152805685",
+          "deps": [
+            "npm:@angular/common",
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "shared-types"
           ]
         },
         {
@@ -468,19 +465,27 @@
           ]
         },
         {
+          "file": "frontend/src/app/shell.ts",
+          "hash": "3645639197206673038",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
           "file": "frontend/src/index.html",
           "hash": "10958459893752702268"
         },
         {
           "file": "frontend/src/main.ts",
-          "hash": "3820470197416434450",
+          "hash": "2820676738746590649",
           "deps": [
             "npm:@angular/platform-browser"
           ]
         },
         {
           "file": "frontend/src/styles.css",
-          "hash": "16869767755275152060"
+          "hash": "6725760575778716417"
         },
         {
           "file": "frontend/tsconfig.app.json",
@@ -493,6 +498,39 @@
         {
           "file": "frontend/tsconfig.spec.json",
           "hash": "6501866911986492693"
+        }
+      ],
+      "frontend-e2e": [
+        {
+          "file": "frontend-e2e/eslint.config.mjs",
+          "hash": "18124935276396063808",
+          "deps": [
+            "npm:eslint-plugin-playwright"
+          ]
+        },
+        {
+          "file": "frontend-e2e/playwright.config.mts",
+          "hash": "15596407372200705173",
+          "deps": [
+            "npm:@playwright/test",
+            "npm:@nx/playwright",
+            "npm:@nx/devkit"
+          ]
+        },
+        {
+          "file": "frontend-e2e/project.json",
+          "hash": "9589688224954893727"
+        },
+        {
+          "file": "frontend-e2e/src/example.spec.ts",
+          "hash": "1525020882581341903",
+          "deps": [
+            "npm:@playwright/test"
+          ]
+        },
+        {
+          "file": "frontend-e2e/tsconfig.json",
+          "hash": "916671759131540390"
         }
       ]
     }

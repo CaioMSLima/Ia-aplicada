@@ -11,6 +11,11 @@ export class AppController {
     return this.appService.getData();
   }
 
+  @Get('cfp/submissions')
+  getSubmissions(): SpeakerDTO[] {
+    return this.appService.getSubmissions();
+  }
+
   @Post('cfp/submissions')
   submitProposal(
     @Body(
@@ -21,8 +26,9 @@ export class AppController {
         forbidUnknownValues: true,
       }),
     )
-    _proposal: SpeakerDTO,
+    proposal: SpeakerDTO,
   ) {
+    this.appService.addSubmission(proposal);
     return { received: true };
   }
 }

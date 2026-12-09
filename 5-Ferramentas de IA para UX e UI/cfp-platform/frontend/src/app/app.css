@@ -3,8 +3,8 @@ main {
   grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   max-inline-size: 64rem;
   margin: clamp(1rem, 6vw, 5rem) auto;
-  background: #fff;
-  border: 1px solid #d6e2df;
+  background: var(--cfp-surface);
+  border: 1px solid var(--cfp-border);
   border-radius: 1rem;
   overflow: hidden;
   box-shadow: 0 18px 50px rgb(17 49 46 / 9%);
@@ -17,7 +17,7 @@ main {
 
 header,
 form {
-  padding: clamp(1.5rem, 5vw, 3rem);
+  padding: var(--cfp-panel-padding);
 }
 
 header {
@@ -36,7 +36,7 @@ header {
 
 h1 {
   margin: 0;
-  font-size: clamp(2rem, 5vw, 3.35rem);
+  font-size: var(--cfp-heading-size);
   line-height: 1.06;
   letter-spacing: -0.05em;
 }
@@ -86,7 +86,7 @@ textarea {
 }
 
 :focus-visible {
-  outline: 2px solid #08796b;
+  outline: 2px solid var(--cfp-focus);
   outline-offset: 3px;
 }
 
@@ -104,7 +104,7 @@ button {
   padding: 0.75rem 1rem;
   border: 0;
   border-radius: 0.5rem;
-  background: #08675a;
+  background: var(--cfp-action);
   color: #fff;
   font-weight: 650;
   cursor: pointer;

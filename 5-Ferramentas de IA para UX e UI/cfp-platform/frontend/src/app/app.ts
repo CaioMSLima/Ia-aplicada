@@ -1,6 +1,9 @@
-import { Component, computed, signal } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+import { Component, computed, DestroyRef, inject, signal } from '@angular/core';
 import { Validators, FormControl } from '@angular/forms';
-import { RouterModule } from '@angular/router';
+import { Router } from '@angular/router';
+import type { SpeakerDTO } from '@cfp/shared-types';
+import { firstValueFrom } from 'rxjs';
 
 const fields = [
   { key: 'name', label: 'Speaker name' },
@@ -12,12 +15,14 @@ const fields = [
 type Field = (typeof fields)[number]['key'];
 
 @Component({
-  imports: [RouterModule],
-  selector: 'app-root',
+  selector: 'app-cfp-form',
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
 export class App {
+  private readonly http = inject(HttpClient);
+  private readonly router = inject(Router);
+  private readonly destroyRef = inject(DestroyRef);
   protected readonly fields = fields;
   readonly values = signal({ name: '', email: '', title: '', abstract: '' });
   readonly sending = signal(false);
@@ -35,16 +40,37 @@ export class App {
     this.touched.update((touched) => ({ ...touched, [field]: true }));
   }
 
-  protected async submit(event: Event): Promise<void> {
+  async submit(event: Event): Promise<void> {
     event.preventDefault();
     if (!this.canSubmit()) return;
 
     this.sending.set(true);
-    this.status.set('Simulating submission…');
-    // Replace this delay with the CFP API request after merging the worktrees.
-    await new Promise<void>((resolve) => setTimeout(resolve, 400));
-    this.status.set('Simulated submission complete.');
-    this.sending.set(false);
+    this.status.set('Submitting proposal…');
+    const { name, email, title, abstract } = this.values();
+    const proposal: SpeakerDTO = {
+      name: name.trim(),
+      email: email.trim(),
+      title: title.trim(),
+      abstract: abstract.trim(),
+    };
+
+    try {
+      try {
+        await firstValueFrom(this.http.post('/api/cfp/submissions', proposal));
+      } catch {
+        this.status.set('Could not submit the proposal. Please try again.');
+        return;
+      }
+
+      if (this.destroyRef.destroyed) return;
+      this.status.set('Proposal submitted successfully.');
+      await new Promise<void>((resolve) => setTimeout(resolve, 2000));
+      if (!this.destroyRef.destroyed) await this.router.navigateByUrl('/dashboard');
+    } catch {
+      this.status.set('Proposal submitted successfully, but the dashboard could not open.');
+    } finally {
+      this.sending.set(false);
+    }
   }
 
   protected error(field: Field): string {

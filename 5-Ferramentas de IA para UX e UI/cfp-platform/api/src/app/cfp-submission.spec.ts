@@ -55,10 +55,22 @@ describe('POST /api/cfp/submissions', () => {
     });
   }
 
-  it('accepts a valid proposal', async () => {
+  it('lists only accepted proposals in submission order', async () => {
+    const url = `${await app.getUrl()}/api/cfp/submissions`;
+    const initial = await fetch(url);
+    expect(initial.status).toBe(200);
+    await expect(initial.json()).resolves.toEqual([]);
+
     const response = await submit(proposal);
     expect(response.status).toBe(201);
     await expect(response.json()).resolves.toEqual({ received: true });
+
+    expect((await submit({ ...proposal, email: 'invalid' })).status).toBe(400);
+    const second = { ...proposal, title: 'Second talk' };
+    expect((await submit(second)).status).toBe(201);
+    const list = await fetch(url);
+    expect(list.status).toBe(200);
+    await expect(list.json()).resolves.toEqual([proposal, second]);
   });
 
   it('rejects a proposal with an extra property', async () => {

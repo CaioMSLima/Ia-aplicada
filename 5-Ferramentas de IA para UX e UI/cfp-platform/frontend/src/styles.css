@@ -1,3 +1,28 @@
+:root {
+  --cfp-surface: #fff;
+  --cfp-border: #d6e2df;
+  --cfp-action: #08675a;
+  --cfp-focus: #08796b;
+  --cfp-panel-padding: clamp(1.5rem, 5vw, 3rem);
+  --cfp-heading-size: clamp(2rem, 5vw, 3.35rem);
+}
+
+.cfp-action {
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  color: var(--cfp-surface);
+  background: var(--cfp-action);
+  font-weight: 650;
+  text-align: center;
+}
+
+.cfp-action:hover { background: #064d43; }
+
+.cfp-action:focus-visible {
+  outline: 2px solid var(--cfp-focus);
+  outline-offset: 3px;
+}
+
 body {
   margin: 0;
   background: #eef3f2;
