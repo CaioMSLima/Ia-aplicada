@@ -248,6 +248,58 @@
         "tags": []
       }
     },
+    "shared-types": {
+      "name": "shared-types",
+      "type": "lib",
+      "data": {
+        "root": "shared-types",
+        "targets": {
+          "lint": {
+            "cache": true,
+            "inputs": [
+              "default",
+              "^default",
+              "{workspaceRoot}/eslint.config.mjs",
+              "{workspaceRoot}/tools/eslint-rules/**/*",
+              {
+                "externalDependencies": [
+                  "eslint"
+                ]
+              }
+            ],
+            "outputs": [
+              "{options.cwd ?? .}/{options.o ?? options.output-file}"
+            ],
+            "metadata": {
+              "technologies": [
+                "eslint"
+              ],
+              "description": "Runs ESLint on project",
+              "help": {
+                "command": "npx eslint --help",
+                "example": {
+                  "options": {
+                    "max-warnings": 0
+                  }
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "shared-types",
+              "command": "eslint ."
+            },
+            "configurations": {},
+            "parallelism": true
+          }
+        },
+        "name": "shared-types",
+        "projectType": "library",
+        "sourceRoot": "shared-types/src",
+        "implicitDependencies": [],
+        "tags": []
+      }
+    },
     "frontend": {
       "name": "frontend",
       "type": "app",
@@ -737,6 +789,7 @@
               "default",
               "^default",
               "{workspaceRoot}/jest.preset.js",
+              "{workspaceRoot}/shared-types/src/index.ts",
               {
                 "externalDependencies": [
                   "jest",
@@ -6128,6 +6181,15 @@
         "hash": "sha512-9aEbYZ3TbYMznPdcdr3SmIrLXwC/AKZXQeCf9Pgao5CKb8CyHuEX5jzWPTkvregvhRJHcpRO6BFoGW9ycaOkYw=="
       }
     },
+    "npm:@types/validator": {
+      "type": "npm",
+      "name": "npm:@types/validator",
+      "data": {
+        "version": "13.15.11",
+        "packageName": "@types/validator",
+        "hash": "sha512-Hpk1k5wmmbVyQSJMDrr6p0BAoXEXQGwrruN6XIINxbN2EAK5RKhajZSWs3xqSSfU4+i/NhtF3EzlHE+KQt6n0Q=="
+      }
+    },
     "npm:@types/ws": {
       "type": "npm",
       "name": "npm:@types/ws",
@@ -7440,6 +7502,24 @@
         "version": "2.3.0",
         "packageName": "cjs-module-lexer",
         "hash": "sha512-lmNyBzi6iYiqyrExTctfmjd8tInx+dHu9PBomTfH5RXS53c27JMFJgzNv5TyAnm3PgGf+MLy0+Ws41/HlVxdKQ=="
+      }
+    },
+    "npm:class-transformer": {
+      "type": "npm",
+      "name": "npm:class-transformer",
+      "data": {
+        "version": "0.5.1",
+        "packageName": "class-transformer",
+        "hash": "sha512-SQa1Ws6hUbfC98vKGxZH3KFY0Y1lm5Zm0SY8XX9zbK7FJCyVEac3ATW0RIpwzW+oOfmHE5PMPufDG9hCfoEOMw=="
+      }
+    },
+    "npm:class-validator": {
+      "type": "npm",
+      "name": "npm:class-validator",
+      "data": {
+        "version": "0.15.1",
+        "packageName": "class-validator",
+        "hash": "sha512-LqoS80HBBSCVhz/3KloUly0ovokxpdOLR++Al3J3+dHXWt9sTKlKd4eYtoxhxyUjoe5+UcIM+5k9MIxyBWnRTw=="
       }
     },
     "npm:cli-cursor": {
@@ -10646,6 +10726,15 @@
         "hash": "sha512-+bT2uH4E5LGE7h/n3evcS/sQlJXCpIp6ym8OWJ5eV6+67Dsql/LaaT7qJBAt2rzfoa/5QBGBhxDix1dMt2kQKQ=="
       }
     },
+    "npm:libphonenumber-js": {
+      "type": "npm",
+      "name": "npm:libphonenumber-js",
+      "data": {
+        "version": "1.13.18",
+        "packageName": "libphonenumber-js",
+        "hash": "sha512-2Llz3WJHYERXg0S23G9oSK2FX2eVDwjJlNiCaujI7CPedP44tFfChBv6f63hzuHQJnkIXoMOxQZ0M+XmEKjc3Q=="
+      }
+    },
     "npm:license-webpack-plugin": {
       "type": "npm",
       "name": "npm:license-webpack-plugin",
@@ -13679,6 +13768,15 @@
         "hash": "sha512-SCv6OOV6Xj2/3cXy3dGmADluJTNcL3o7hZAglNPTe+WYuEuvxgJzxPrSDLZhF+CwyQOubqgecjMmTJGMVLWjYQ=="
       }
     },
+    "npm:validator": {
+      "type": "npm",
+      "name": "npm:validator",
+      "data": {
+        "version": "13.15.35",
+        "packageName": "validator",
+        "hash": "sha512-TQ5pAGhd5whStmqWvYF4OjQROlmv9SMFVt37qoCBdqRffuuklWYQlCNnEs2ZaIBD1kZRNnikiZOS1eqgkar0iw=="
+      }
+    },
     "npm:varint": {
       "type": "npm",
       "name": "npm:varint",
@@ -14059,6 +14157,13 @@
         "type": "static"
       }
     ],
+    "shared-types": [
+      {
+        "source": "shared-types",
+        "target": "npm:class-validator",
+        "type": "static"
+      }
+    ],
     "frontend": [
       {
         "source": "frontend",
@@ -14073,6 +14178,11 @@
       {
         "source": "frontend",
         "target": "npm:@angular/router",
+        "type": "static"
+      },
+      {
+        "source": "frontend",
+        "target": "npm:@angular/forms",
         "type": "static"
       },
       {
@@ -14116,6 +14226,11 @@
       },
       {
         "source": "api",
+        "target": "npm:@nestjs/common",
+        "type": "dynamic"
+      },
+      {
+        "source": "api",
         "target": "npm:@nestjs/core",
         "type": "static"
       },
@@ -14137,6 +14252,16 @@
       {
         "source": "api",
         "target": "npm:tslib",
+        "type": "static"
+      },
+      {
+        "source": "api",
+        "target": "shared-types",
+        "type": "static"
+      },
+      {
+        "source": "api",
+        "target": "npm:class-validator",
         "type": "static"
       },
       {
@@ -19575,6 +19700,16 @@
     "npm:@nestjs/common": [
       {
         "source": "npm:@nestjs/common",
+        "target": "npm:class-transformer",
+        "type": "static"
+      },
+      {
+        "source": "npm:@nestjs/common",
+        "target": "npm:class-validator",
+        "type": "static"
+      },
+      {
+        "source": "npm:@nestjs/common",
         "target": "npm:reflect-metadata",
         "type": "static"
       },
@@ -23131,6 +23266,23 @@
       {
         "source": "npm:chokidar",
         "target": "npm:readdirp",
+        "type": "static"
+      }
+    ],
+    "npm:class-validator": [
+      {
+        "source": "npm:class-validator",
+        "target": "npm:@types/validator",
+        "type": "static"
+      },
+      {
+        "source": "npm:class-validator",
+        "target": "npm:libphonenumber-js",
+        "type": "static"
+      },
+      {
+        "source": "npm:class-validator",
+        "target": "npm:validator",
         "type": "static"
       }
     ],
@@ -32331,5 +32483,5 @@
   },
   "version": "6.0",
   "errors": [],
-  "computedAt": 1796339197427
+  "computedAt": 1796853893464
 }

@@ -29,10 +29,10 @@ describe('App', () => {
     email.dispatchEvent(new Event('blur'));
     await fixture.whenStable();
     expect(button.disabled).toBe(true);
-    expect(email.labels?.[0].textContent).toBe('E-mail');
+    expect(email.labels?.[0].textContent).toBe('Email address');
     expect(email.getAttribute('aria-invalid')).toBe('true');
     expect(email.getAttribute('aria-describedby')).toBe('email-error');
-    expect(compiled.querySelector('#email-error')?.textContent).toContain('e-mail válido');
+    expect(compiled.querySelector('#email-error')?.textContent).toContain('Enter a valid email address.');
 
     email.value = 'ada@example.com';
     email.dispatchEvent(new Event('input'));
@@ -43,11 +43,11 @@ describe('App', () => {
     const submission = fixture.componentInstance.submit(new Event('submit', { cancelable: true }));
     await fixture.whenStable();
     expect(button.disabled).toBe(true);
-    expect(compiled.querySelector('[role="status"]')?.textContent).toContain('Simulando envio');
+    expect(compiled.querySelector('[role="status"]')?.textContent).toContain('Simulating submission');
 
     await submission;
     await fixture.whenStable();
     expect(button.disabled).toBe(false);
-    expect(compiled.querySelector('[role="status"]')?.textContent).toContain('Envio simulado com sucesso.');
+    expect(compiled.querySelector('[role="status"]')?.textContent).toContain('Simulated submission complete.');
   });
 });

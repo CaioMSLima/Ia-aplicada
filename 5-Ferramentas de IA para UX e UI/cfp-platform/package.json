@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "dev": "nx serve frontend"
+  },
   "devDependencies": {
     "@angular-devkit/core": "~22.2.0",
     "@angular-devkit/schematics": "~22.2.0",

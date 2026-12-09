@@ -1,5 +1,5 @@
 {
-  "key": "10832293437628283913",
+  "key": "16538731331276791820",
   "data": {
     "nodes": {
       "npm:@acemir/cssom": {
@@ -5303,6 +5303,15 @@
           "hash": "sha512-9aEbYZ3TbYMznPdcdr3SmIrLXwC/AKZXQeCf9Pgao5CKb8CyHuEX5jzWPTkvregvhRJHcpRO6BFoGW9ycaOkYw=="
         }
       },
+      "npm:@types/validator": {
+        "type": "npm",
+        "name": "npm:@types/validator",
+        "data": {
+          "version": "13.15.11",
+          "packageName": "@types/validator",
+          "hash": "sha512-Hpk1k5wmmbVyQSJMDrr6p0BAoXEXQGwrruN6XIINxbN2EAK5RKhajZSWs3xqSSfU4+i/NhtF3EzlHE+KQt6n0Q=="
+        }
+      },
       "npm:@types/ws": {
         "type": "npm",
         "name": "npm:@types/ws",
@@ -6615,6 +6624,24 @@
           "version": "2.3.0",
           "packageName": "cjs-module-lexer",
           "hash": "sha512-lmNyBzi6iYiqyrExTctfmjd8tInx+dHu9PBomTfH5RXS53c27JMFJgzNv5TyAnm3PgGf+MLy0+Ws41/HlVxdKQ=="
+        }
+      },
+      "npm:class-transformer": {
+        "type": "npm",
+        "name": "npm:class-transformer",
+        "data": {
+          "version": "0.5.1",
+          "packageName": "class-transformer",
+          "hash": "sha512-SQa1Ws6hUbfC98vKGxZH3KFY0Y1lm5Zm0SY8XX9zbK7FJCyVEac3ATW0RIpwzW+oOfmHE5PMPufDG9hCfoEOMw=="
+        }
+      },
+      "npm:class-validator": {
+        "type": "npm",
+        "name": "npm:class-validator",
+        "data": {
+          "version": "0.15.1",
+          "packageName": "class-validator",
+          "hash": "sha512-LqoS80HBBSCVhz/3KloUly0ovokxpdOLR++Al3J3+dHXWt9sTKlKd4eYtoxhxyUjoe5+UcIM+5k9MIxyBWnRTw=="
         }
       },
       "npm:cli-cursor": {
@@ -9821,6 +9848,15 @@
           "hash": "sha512-+bT2uH4E5LGE7h/n3evcS/sQlJXCpIp6ym8OWJ5eV6+67Dsql/LaaT7qJBAt2rzfoa/5QBGBhxDix1dMt2kQKQ=="
         }
       },
+      "npm:libphonenumber-js": {
+        "type": "npm",
+        "name": "npm:libphonenumber-js",
+        "data": {
+          "version": "1.13.18",
+          "packageName": "libphonenumber-js",
+          "hash": "sha512-2Llz3WJHYERXg0S23G9oSK2FX2eVDwjJlNiCaujI7CPedP44tFfChBv6f63hzuHQJnkIXoMOxQZ0M+XmEKjc3Q=="
+        }
+      },
       "npm:license-webpack-plugin": {
         "type": "npm",
         "name": "npm:license-webpack-plugin",
@@ -12854,6 +12890,15 @@
           "hash": "sha512-SCv6OOV6Xj2/3cXy3dGmADluJTNcL3o7hZAglNPTe+WYuEuvxgJzxPrSDLZhF+CwyQOubqgecjMmTJGMVLWjYQ=="
         }
       },
+      "npm:validator": {
+        "type": "npm",
+        "name": "npm:validator",
+        "data": {
+          "version": "13.15.35",
+          "packageName": "validator",
+          "hash": "sha512-TQ5pAGhd5whStmqWvYF4OjQROlmv9SMFVt37qoCBdqRffuuklWYQlCNnEs2ZaIBD1kZRNnikiZOS1eqgkar0iw=="
+        }
+      },
       "npm:varint": {
         "type": "npm",
         "name": "npm:varint",
@@ -13779,6 +13824,7 @@
       "node_modules/@types/serve-static/node_modules/@types/send": "npm:@types/send@0.17.6",
       "node_modules/@types/sockjs": "npm:@types/sockjs",
       "node_modules/@types/stack-utils": "npm:@types/stack-utils",
+      "node_modules/@types/validator": "npm:@types/validator",
       "node_modules/@types/ws": "npm:@types/ws",
       "node_modules/@types/yargs": "npm:@types/yargs",
       "node_modules/@types/yargs-parser": "npm:@types/yargs-parser",
@@ -13925,6 +13971,8 @@
       "node_modules/chrome-trace-event": "npm:chrome-trace-event",
       "node_modules/ci-info": "npm:ci-info",
       "node_modules/cjs-module-lexer": "npm:cjs-module-lexer",
+      "node_modules/class-transformer": "npm:class-transformer",
+      "node_modules/class-validator": "npm:class-validator",
       "node_modules/cli-cursor": "npm:cli-cursor",
       "node_modules/cli-spinners": "npm:cli-spinners",
       "node_modules/cli-truncate": "npm:cli-truncate",
@@ -14281,6 +14329,7 @@
       "node_modules/less/node_modules/source-map": "npm:source-map@0.6.1",
       "node_modules/leven": "npm:leven",
       "node_modules/levn": "npm:levn",
+      "node_modules/libphonenumber-js": "npm:libphonenumber-js",
       "node_modules/license-webpack-plugin": "npm:license-webpack-plugin",
       "node_modules/lightningcss": "npm:lightningcss",
       "node_modules/lightningcss-android-arm64": "npm:lightningcss-android-arm64",
@@ -14723,6 +14772,7 @@
       "node_modules/v8-compile-cache-lib": "npm:v8-compile-cache-lib",
       "node_modules/v8-to-istanbul": "npm:v8-to-istanbul",
       "node_modules/validate-npm-package-name": "npm:validate-npm-package-name",
+      "node_modules/validator": "npm:validator",
       "node_modules/varint": "npm:varint",
       "node_modules/vary": "npm:vary",
       "node_modules/verkit": "npm:verkit",

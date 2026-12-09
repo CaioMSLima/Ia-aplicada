@@ -3,10 +3,10 @@ import { Validators, FormControl } from '@angular/forms';
 import { RouterModule } from '@angular/router';
 
 const fields = [
-  { key: 'name', label: 'Nome do palestrante' },
-  { key: 'email', label: 'E-mail' },
-  { key: 'title', label: 'Título da palestra' },
-  { key: 'abstract', label: 'Resumo' },
+  { key: 'name', label: 'Speaker name' },
+  { key: 'email', label: 'Email address' },
+  { key: 'title', label: 'Talk title' },
+  { key: 'abstract', label: 'Abstract' },
 ] as const;
 
 type Field = (typeof fields)[number]['key'];
@@ -40,18 +40,18 @@ export class App {
     if (!this.canSubmit()) return;
 
     this.sending.set(true);
-    this.status.set('Simulando envio…');
+    this.status.set('Simulating submission…');
     // Replace this delay with the CFP API request after merging the worktrees.
     await new Promise<void>((resolve) => setTimeout(resolve, 400));
-    this.status.set('Envio simulado com sucesso.');
+    this.status.set('Simulated submission complete.');
     this.sending.set(false);
   }
 
   protected error(field: Field): string {
     const value = this.values()[field].trim();
-    if (!value) return 'Preencha este campo.';
+    if (!value) return 'This field is required.';
     if (field === 'email' && Validators.email(new FormControl(value))) {
-      return 'Informe um e-mail válido.';
+      return 'Enter a valid email address.';
     }
     return '';
   }

@@ -1,1 +1,6 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  margin: 0;
+  background: #eef3f2;
+  color: #162d2b;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
