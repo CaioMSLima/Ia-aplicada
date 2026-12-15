@@ -1,0 +1,21 @@
+TRANSCRIÇÃO RECONSTRUÍDA DE BRIEFING ENVIADO COMO IMAGEM — NÃO LITERAL
+
+/opsx:new add-cfp-dashboard
+
+Objetivo: criar um dashboard para listar as palestras submetidas e permitir a consulta das propostas recebidas.
+
+Diretrizes reconstruídas:
+
+1. Backend: ampliar o CfpController para expor uma operação de consulta das propostas submetidas e manter os dados disponíveis durante a sessão local.
+
+2. Frontend: criar um CfpDashboardComponent em Angular 21, usando HttpClient para buscar os dados e Signals para representar carregamento, erro, lista vazia e propostas carregadas.
+
+3. Interface: exibir título, nome do palestrante e resumo em HTML semântico, mantendo a mesma identidade visual do formulário existente.
+
+4. Navegação: registrar a rota `/dashboard` e adicionar no CfpFormComponent um botão ou link que leve ao dashboard sem enviar o formulário.
+
+5. Qualidade: garantir estados acessíveis, foco visível por teclado e comportamento adequado com lista vazia, falha da API e resumos longos.
+
+Fonte da reconstrução: imagem enviada em 09/12/2026, validação posterior do usuário e artefatos em `openspec/changes/add-cfp-dashboard/`.
+
+Nota de versão: a imagem histórica citava Angular 21. O projeto e os artefatos OpenSpec atuais usam Angular 22; a versão acima foi preservada por fidelidade ao briefing original.

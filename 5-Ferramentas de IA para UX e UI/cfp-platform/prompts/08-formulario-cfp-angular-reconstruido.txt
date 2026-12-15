@@ -1,0 +1,23 @@
+PROMPT RECONSTRUÍDO A PARTIR DO OPENSPEC E DO CÓDIGO — NÃO É TEXTO ORIGINAL
+
+Estado de referência: funcionalidade implementada; checkboxes antigos do OpenSpec ainda não refletem todo o trabalho.
+
+Objetivo: criar o formulário Angular 22 para submissão acessível de propostas CFP e conectá-lo à API.
+
+Diretrizes:
+
+1. Criar um componente de formulário com Signals para `values`, `touched`, `sending` e `status`, além de um estado computado que permita o envio somente quando todos os campos estiverem válidos e não houver requisição em andamento.
+
+2. Exibir os campos Speaker name, Email address, Talk title e Abstract. Todos são obrigatórios; o e-mail também deve ter formato válido.
+
+3. Associar cada label ao controle, exibir a mensagem de erro após interação e aplicar `aria-invalid` e `aria-describedby`. Anunciar carregamento, sucesso e falha em uma região com `role="status"`.
+
+4. Enviar um `SpeakerDTO` normalizado para `POST /api/cfp/submissions` por HttpClient. Impedir clique ou submissão repetida enquanto a primeira requisição estiver ativa.
+
+5. Em caso de falha, preservar os valores, reabilitar o formulário e exibir “Could not submit the proposal. Please try again.” sem navegar.
+
+6. Em caso de sucesso, exibir “Proposal submitted successfully.”, aguardar aproximadamente dois segundos e navegar automaticamente para `/dashboard`. Se apenas a navegação falhar, informar que a proposta foi enviada, mas o dashboard não abriu.
+
+7. Testar estado inicial, validação e ARIA, payload HTTP, bloqueio de envio duplicado, preservação no erro, mensagem de sucesso e redirecionamento.
+
+Fontes: tarefas 3.1–3.3 de `add-cfp-feature`, `frontend/src/app/app.ts`, `app.html` e `app.spec.ts`.

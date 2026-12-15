@@ -1,0 +1,11 @@
+PEDIDOS CONFIRMADOS, ACOMPANHADOS POR CAPTURAS DE TELA
+
+Pedido 1:
+
+Poderia tirar esse botão de submissions, não precisa mais dele e quando for para o dashboard poderia criar um botão que volte para o início.
+
+Pedido 2, após o envio de outra captura de tela:
+
+O botão de back não quero que ele seja sublinhado embaixo.
+
+Observação: a primeira captura mostrava o estado visual a ajustar; as imagens originais não foram convertidas em texto e este arquivo preserva apenas os pedidos textuais confirmados.

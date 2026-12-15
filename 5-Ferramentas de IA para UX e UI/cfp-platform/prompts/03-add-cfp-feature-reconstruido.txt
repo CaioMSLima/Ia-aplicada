@@ -1,0 +1,25 @@
+PROMPT RECONSTRUÍDO DOS ARTEFATOS OPENSPEC — TEXTO ORIGINAL NÃO LOCALIZADO
+
+/opsx:new add-cfp-feature
+
+Objetivo: criar o fluxo de submissão de propostas de palestra no frontend e na API.
+
+Diretrizes reconstruídas:
+
+1. Criar um formulário acessível com os campos obrigatórios Nome do palestrante, E-mail, Título e Resumo.
+
+2. Exibir mensagens de validação associadas aos campos, manter o envio indisponível enquanto o formulário estiver inválido e anunciar o resultado da submissão.
+
+3. Criar na API NestJS uma operação de recebimento que aceite propostas válidas e devolva HTTP 400 para campos ausentes, valores ou tipos inválidos e propriedades fora do contrato.
+
+4. Criar uma biblioteca `shared-types` e exportar `SpeakerDTO` para uso compartilhado pelo frontend e pelo backend.
+
+5. Adicionar testes Jest para a validação da API, o estado inicial do formulário, o bloqueio do envio e os retornos de sucesso e erro.
+
+6. Implementar o formulário Angular 22 com Signals para valores, campos tocados, estado de envio e disponibilidade derivada do botão.
+
+7. Usar HttpClient com payload tipado por `SpeakerDTO`, impedir envios repetidos, preservar os valores quando a API falhar e anunciar o estado em uma região acessível.
+
+8. Após uma submissão bem-sucedida, mostrar “Proposal submitted successfully.” por aproximadamente dois segundos e redirecionar automaticamente para `/dashboard`.
+
+Fonte da reconstrução: `openspec/changes/add-cfp-feature/`, implementação atual em `shared-types/`, `api/` e `frontend/`, e pedidos confirmados no histórico.

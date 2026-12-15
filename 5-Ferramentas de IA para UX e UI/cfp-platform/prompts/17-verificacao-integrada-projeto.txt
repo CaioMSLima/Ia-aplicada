@@ -1,0 +1,21 @@
+PROMPT RECONSTRUÍDO A PARTIR DAS TAREFAS OPENSPEC E DO ESTADO ATUAL — NÃO É TEXTO ORIGINAL
+
+Objetivo: reconciliar as tarefas OpenSpec com o código existente e verificar o CFP Platform sem declarar conclusões sem evidência.
+
+Diretrizes:
+
+1. Comparar `add-cfp-feature/tasks.md` com `shared-types/`, `api/` e o formulário Angular. Reconhecer que as tarefas 3.1–3.3 possuem implementação e testes, embora estejam desmarcadas; manter 4.1 aberta até haver verificação integrada e por teclado.
+
+2. Comparar `add-cfp-dashboard/tasks.md` com a coleção em memória, GET, componente, rota, testes e estilos já existentes. Não marcar 3.1 como concluída sem executar o fluxo completo formulário → API → dashboard.
+
+3. Rodar as verificações unitárias e HTTP relevantes, distinguir regressões novas de falhas preexistentes e atualizar checkboxes somente com evidência reproduzível.
+
+4. Verificar o formulário por teclado, erros associados, bloqueio de envio repetido, mensagem de sucesso, espera, redirecionamento e retorno ao formulário.
+
+5. Verificar dashboard vazio, carregando, com erro e preenchido em telas estreitas e largas, incluindo contraste, foco e resumos longos.
+
+6. Manter `create-event-tests` como planejado até a configuração Cypress ser aplicada. Registrar `/event/new` como ausente em vez de criar dados ou resultados falsos.
+
+7. Ao final, relatar separadamente: implementado e testado; implementado sem verificação integrada; planejado e não implementado; bloqueado por pré-requisito externo.
+
+Fontes: os três diretórios em `openspec/changes/`, código atual e histórico de implementação.

@@ -1,0 +1,11 @@
+PROMPT VISUAL DERIVADO DO PROJETO — SUGERIDO, NÃO HISTÓRICO
+
+Crie um mockup de interface web de alta fidelidade para uma plataforma “Call for Proposals”. Mostre uma página desktop responsiva, limpa e acessível, sem moldura de dispositivo e sem fotografia de banco de imagens.
+
+A composição principal é um card central com largura máxima aproximada de 1024 px, cantos arredondados de 16 px, borda fina e sombra muito suave. Divida o card em duas colunas: à esquerda, um painel verde-escuro `#123b36` com o pequeno título “CALL FOR PROPOSALS”, o heading “Submit a talk proposal” e uma introdução curta; à direita, uma superfície branca com o formulário.
+
+O formulário deve conter os campos “Speaker name”, “Email address”, “Talk title” e “Abstract”, além do texto “All fields are required.” e do botão “Submit proposal”. Use fundo geral `#eef3f2`, texto `#162d2b`, ação principal `#08675a`, bordas `#d6e2df` e foco verde `#08796b`. Use tipografia de sistema, bastante espaço em branco, campos com 8 px de raio e hierarquia visual clara.
+
+Mostre o estado normal e inclua sinais discretos de acessibilidade: labels visíveis, contraste alto, foco evidente e área reservada para mensagens de erro ou status. Em telas pequenas, a coluna verde deve ficar acima do formulário.
+
+Estilo: produto SaaS editorial, sóbrio, humano, moderno, sem gradientes, sem efeitos 3D, sem ilustrações decorativas excessivas e sem adicionar campos ou botões que não foram solicitados. Proporção 16:10, acabamento nítido e pronto para handoff de UI.

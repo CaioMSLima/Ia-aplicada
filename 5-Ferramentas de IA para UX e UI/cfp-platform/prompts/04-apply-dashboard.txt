@@ -1,0 +1,3 @@
+/opsx:apply add-cpf-dashboard
+
+Observação: comando preservado exatamente como foi digitado no histórico, incluindo "cpf" em vez de "cfp".

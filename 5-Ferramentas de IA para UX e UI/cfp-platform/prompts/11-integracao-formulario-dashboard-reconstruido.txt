@@ -1,0 +1,23 @@
+PROMPT RECONSTRUÍDO A PARTIR DO OPENSPEC, DO CÓDIGO E DO HISTÓRICO — NÃO É TEXTO ORIGINAL
+
+Estado de referência: as partes principais existem, mas o fluxo integrado completo ainda não está comprovado por E2E.
+
+Objetivo: finalizar e verificar o percurso formulário → API → dashboard.
+
+Diretrizes:
+
+1. Subir frontend e API com o proxy configurado e abrir o formulário na rota `/`.
+
+2. Preencher uma proposta válida e confirmar que o frontend envia uma única requisição para `POST /api/cfp/submissions` com o contrato `SpeakerDTO`.
+
+3. Após HTTP 201, manter a mensagem de sucesso visível por aproximadamente dois segundos e redirecionar automaticamente para `/dashboard`.
+
+4. No dashboard, confirmar que a proposta recém-enviada aparece com título, nome e resumo e que o e-mail não é exibido.
+
+5. Usar “Back to form” para retornar ao início sem submeter outro formulário; garantir foco visível e navegação completa por teclado.
+
+6. Repetir com uma resposta de erro e confirmar que não há redirecionamento, que os valores permanecem preenchidos e que a mensagem de falha é anunciada.
+
+7. Não marcar as tarefas integradas do OpenSpec como concluídas sem evidência de execução real.
+
+Fontes: tarefas 4.1 de `add-cfp-feature` e 3.1 de `add-cfp-dashboard`, implementação atual e pedido histórico de redirecionamento após o sucesso.

@@ -1,0 +1,15 @@
+PROMPT VISUAL DERIVADO DO PROJETO — SUGERIDO, NÃO HISTÓRICO
+
+Crie uma prancha de UI com quatro variações lado a lado do mesmo dashboard “Talk submissions”, demonstrando seus estados de interface: carregamento, lista vazia, erro e lista preenchida.
+
+Mantenha em todos os quadros a identidade visual CFP: fundo `#eef3f2`, painel branco, texto `#162d2b`, ação verde `#08675a`, borda `#d6e2df`, cantos arredondados e tipografia de sistema. Inclua sempre o botão/link “Back to form” sem sublinhado e com foco visível.
+
+Quadro 1 — Loading: mensagem “Loading submissions…” com indicador discreto e não animado.
+
+Quadro 2 — Empty: mensagem “No submissions yet.”, acolhedora e direta, sem ilustração infantil.
+
+Quadro 3 — Error: mensagem “Could not load submissions.” em vermelho acessível `#a61b29`, claramente diferente do estado vazio.
+
+Quadro 4 — Ready: lista semântica de cards com título, nome e resumo, sem mostrar e-mail.
+
+Priorize consistência, contraste, hierarquia e comparação clara entre estados. Não adicione filtros, tabelas, gráficos ou navegação lateral. Formato de presentation board 16:9, alta fidelidade e texto legível.

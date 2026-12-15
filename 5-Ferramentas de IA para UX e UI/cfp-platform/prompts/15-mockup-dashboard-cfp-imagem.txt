@@ -1,0 +1,11 @@
+PROMPT VISUAL DERIVADO DO PROJETO — SUGERIDO, NÃO HISTÓRICO
+
+Crie um mockup web de alta fidelidade para o dashboard de uma plataforma de Call for Proposals, mantendo exatamente a mesma identidade visual do formulário CFP.
+
+Use fundo `#eef3f2`, um painel branco central com largura máxima aproximada de 1024 px, borda `#d6e2df`, cantos arredondados de 16 px e sombra mínima. No topo, mostre o heading “Talk submissions” e um botão/link verde “Back to form”, com texto branco, raio de 8 px, foco visível e sem sublinhado.
+
+Abaixo, renderize uma lista semântica de três cards de propostas. Cada card deve mostrar somente título da palestra, nome do palestrante e resumo. Não mostre e-mail, avatar, métricas, filtros ou ações administrativas. Use texto `#162d2b`, ação `#08675a`, bordas suaves e espaçamento generoso. Permita resumos longos com quebra de linha confortável.
+
+O resultado deve parecer acessível, responsivo e coerente com o formulário existente: tipografia de sistema, contraste alto, leitura fácil e layout que vira uma única coluna em telas estreitas.
+
+Estilo: dashboard editorial minimalista, sem gráficos, sem gradientes, sem glassmorphism, sem fotografias e sem elementos inventados. Proporção 16:10, texto legível e acabamento pronto para implementação Angular.

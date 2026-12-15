@@ -1,0 +1,21 @@
+PROMPT RECONSTRUÍDO A PARTIR DO OPENSPEC E DO CÓDIGO — NÃO É TEXTO ORIGINAL
+
+Estado de referência: funcionalidade implementada; a tarefa correspondente continua desmarcada no OpenSpec antigo.
+
+Objetivo: armazenar durante a sessão local as propostas válidas e disponibilizá-las para o dashboard.
+
+Diretrizes:
+
+1. Manter no `AppService` uma coleção em memória de `SpeakerDTO` aceitos pelo POST.
+
+2. Registrar somente propostas que já passaram pela validação HTTP. Payloads rejeitados com HTTP 400 nunca devem entrar na coleção.
+
+3. Criar `GET /api/cfp/submissions`, devolvendo HTTP 200 com uma cópia da lista no formato `SpeakerDTO[]` e na ordem de recebimento.
+
+4. Devolver um array vazio quando nenhuma proposta tiver sido aceita desde o início da API.
+
+5. Preservar a resposta existente `{ received: true }` do POST válido.
+
+6. Testar lista inicial vazia, ordem de duas propostas válidas, exclusão de uma proposta inválida e rejeição de propriedade extra.
+
+Fontes: tarefa 1.1 de `add-cfp-dashboard`, `api/src/app/app.service.ts`, `app.controller.ts` e `cfp-submission.spec.ts`.

@@ -1,0 +1,25 @@
+PROMPT RECONSTRUÍDO A PARTIR DO OPENSPEC, DO CÓDIGO E DOS FEEDBACKS VISUAIS — NÃO É TEXTO ORIGINAL
+
+Estado de referência: funcionalidade implementada; as tarefas antigas ainda aparecem desmarcadas.
+
+Objetivo: criar em Angular 22 um dashboard acessível para visualizar as propostas CFP recebidas.
+
+Diretrizes:
+
+1. Criar `CfpDashboardComponent` e registrá-lo na rota `/dashboard`.
+
+2. Consultar `GET /api/cfp/submissions` com HttpClient e representar por Signals os estados `loading`, `ready` e `error`.
+
+3. Mostrar mensagens distintas e acessíveis para carregamento, erro e lista vazia. Quando houver propostas, renderizar uma lista semântica de cards.
+
+4. Em cada card, exibir apenas título da palestra, nome do palestrante e resumo. Não mostrar o e-mail no dashboard.
+
+5. Adicionar um botão/link “Back to form” para `/`, com aparência de ação, foco visível e sem sublinhado.
+
+6. Reutilizar a identidade do formulário: fundo `#eef3f2`, superfície branca, texto `#162d2b`, ação verde `#08675a`, borda `#d6e2df`, cantos arredondados, espaçamento amplo e tipografia de sistema.
+
+7. Manter leitura adequada em telas estreitas e largas, permitir quebra de palavras e preservar resumos longos.
+
+8. Testar carregamento, vazio, erro, conteúdo dos cards, ausência do e-mail e link de retorno.
+
+Fontes: tarefas 2.1–2.3 de `add-cfp-dashboard`, `frontend/src/app/cfp-dashboard.ts`, `cfp-dashboard.spec.ts`, `styles.css` e feedbacks enviados com imagens.

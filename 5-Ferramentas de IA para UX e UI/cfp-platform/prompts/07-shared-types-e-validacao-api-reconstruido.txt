@@ -1,0 +1,21 @@
+PROMPT RECONSTRUÍDO A PARTIR DO OPENSPEC E DO CÓDIGO — NÃO É TEXTO ORIGINAL
+
+Estado de referência: funcionalidade implementada.
+
+Objetivo: criar o contrato compartilhado e a validação HTTP do fluxo de submissão de propostas CFP.
+
+Diretrizes:
+
+1. Criar a biblioteca Nx `shared-types` e exportar uma classe `SpeakerDTO` pelo ponto de entrada público.
+
+2. Definir como obrigatórios os campos `name`, `email`, `title` e `abstract`. Validar e-mail com `IsEmail` e impedir strings vazias ou compostas somente por espaços nos demais campos.
+
+3. Criar `POST /api/cfp/submissions` no NestJS, recebendo o DTO por `@Body()` e aplicando um `ValidationPipe` local com transformação, whitelist e rejeição de propriedades extras ou valores desconhecidos.
+
+4. Para uma proposta válida, registrar os dados no serviço e devolver HTTP 201 com `{ received: true }`. Para campo ausente, tipo ou formato inválido ou propriedade extra, devolver HTTP 400.
+
+5. Manter `shared-types` sem dependência de NestJS, permitindo que a API importe o DTO como valor e que o frontend o importe como tipo.
+
+6. Cobrir com testes o DTO válido e inválido, a transformação do pipe, a rejeição de propriedades extras e a rota HTTP real.
+
+Fontes: tarefas 1.1, 2.1 e 2.2 de `add-cfp-feature`, `shared-types/src/speaker.dto.ts`, `api/src/app/app.controller.ts` e `api/src/app/cfp-submission.spec.ts`.

@@ -1,0 +1,23 @@
+PROMPT DERIVADO DO OPENSPEC — PLANEJADO E AINDA NÃO IMPLEMENTADO
+
+/opsx:apply create-event-tests
+
+Objetivo: configurar Cypress 16 no projeto real `frontend-e2e`, preservando o runner Playwright existente.
+
+Diretrizes:
+
+1. Preservar as alterações locais que já adicionam `cypress` e `@nx/cypress`; não reinstalar nem substituir dependências sem necessidade.
+
+2. Criar `frontend-e2e/cypress.config.ts` com o preset do Nx, `cypressDir` apontando para `src` e `baseUrl` em `http://localhost:4200`.
+
+3. Configurar o servidor local pelo target `frontend:serve` e o fluxo de CI por `frontend:serve-static`.
+
+4. Manter Playwright no target `frontend-e2e:e2e` e usar um nome exclusivo como `cypress-e2e` para o target inferido do Cypress, evitando a colisão atual em `nx.json`.
+
+5. Adicionar o suporte mínimo do Cypress e escopar tipos TypeScript e regras ESLint para que `*.cy.ts` não receba regras específicas de Playwright.
+
+6. Verificar em `nx show project frontend-e2e` que os dois targets são resolvidos e confirmar que o Playwright ainda consegue listar seus testes.
+
+7. Não implementar `/event/new` nesta mudança; registrar a ausência da rota como pré-requisito externo.
+
+Fontes: `openspec/changes/create-event-tests/design.md` e tarefas 1.1, 1.2 e 3.1.
