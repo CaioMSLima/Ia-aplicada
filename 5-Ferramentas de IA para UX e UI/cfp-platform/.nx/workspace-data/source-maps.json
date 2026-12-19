@@ -1736,15 +1736,355 @@
       "frontend-e2e/playwright.config.mts",
       "@nx/playwright/plugin"
     ],
+    "projectType": [
+      "frontend-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "metadata.targetGroups.E2E (CI).3": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "metadata.targetGroups.E2E (CI).4": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.cache": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.inputs.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.inputs.1": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.inputs.2": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.inputs.3": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.inputs": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.outputs.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.outputs.1": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.outputs": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.metadata": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.dependsOn.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.dependsOn": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.executor": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.options.cwd": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.options.env": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.options.command": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.options": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.metadata.technologies": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.metadata.technologies.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.metadata.description": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.metadata.help": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.metadata.help.command": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e.metadata.help.example": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.outputs.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.outputs.1": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.outputs": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.inputs.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.inputs.1": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.inputs.2": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.inputs": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.cache": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.metadata": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.dependsOn.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.dependsOn": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.executor": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.options.cwd": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.options.env": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.options.command": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.options": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.metadata.technologies": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.metadata.technologies.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.metadata.description": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.metadata.help": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.metadata.help.command": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.metadata.help.example": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.metadata.testFileDirectives": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.metadata.testFileDirectives.file": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration.cy.ts.metadata.testFileDirectives.ignore-server-inputs": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.executor": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.cache": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.inputs.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.inputs.1": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.inputs.2": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.inputs": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.outputs.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.outputs.1": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.outputs": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.dependsOn.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.dependsOn": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.metadata": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.metadata.technologies": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.metadata.technologies.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.metadata.description": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.metadata.nonAtomizedTarget": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.metadata.help": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.metadata.help.command": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.metadata.help.example": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.open-cypress": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.open-cypress.metadata": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.open-cypress.executor": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.open-cypress.options.cwd": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.open-cypress.options.env": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.open-cypress.options.command": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.open-cypress.options": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.open-cypress.metadata.technologies": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.open-cypress.metadata.technologies.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.open-cypress.metadata.description": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.open-cypress.metadata.help": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.open-cypress.metadata.help.command": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.open-cypress.metadata.help.example": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
     "name": [
       "frontend-e2e/project.json",
       "nx/core/project-json"
     ],
     "$schema": [
-      "frontend-e2e/project.json",
-      "nx/core/project-json"
-    ],
-    "projectType": [
       "frontend-e2e/project.json",
       "nx/core/project-json"
     ],

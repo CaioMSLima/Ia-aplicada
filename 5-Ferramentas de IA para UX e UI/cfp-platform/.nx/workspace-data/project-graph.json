@@ -227,6 +227,183 @@
             },
             "configurations": {},
             "parallelism": true
+          },
+          "cypress-e2e": {
+            "cache": true,
+            "inputs": [
+              "default",
+              "^default",
+              {
+                "externalDependencies": [
+                  "cypress"
+                ]
+              },
+              {
+                "env": "CI"
+              }
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/cypress/frontend-e2e/videos",
+              "{workspaceRoot}/dist/cypress/frontend-e2e/screenshots"
+            ],
+            "metadata": {
+              "technologies": [
+                "cypress"
+              ],
+              "description": "Runs Cypress Tests",
+              "help": {
+                "command": "npx cypress run --help",
+                "example": {
+                  "args": [
+                    "--dev",
+                    "--headed"
+                  ]
+                }
+              }
+            },
+            "dependsOn": [
+              {
+                "projects": [
+                  "frontend"
+                ],
+                "target": "serve",
+                "waitFor": "ready"
+              }
+            ],
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "frontend-e2e",
+              "env": {
+                "TS_NODE_COMPILER_OPTIONS": "{\"customConditions\":null}"
+              },
+              "command": "cypress run"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "cypress-e2e-ci--src/e2e/event-registration.cy.ts": {
+            "outputs": [
+              "{workspaceRoot}/dist/cypress/frontend-e2e/videos/src-e2e-event-registration-cy-ts",
+              "{workspaceRoot}/dist/cypress/frontend-e2e/screenshots/src-e2e-event-registration-cy-ts"
+            ],
+            "inputs": [
+              "default",
+              "^default",
+              {
+                "externalDependencies": [
+                  "cypress"
+                ]
+              }
+            ],
+            "cache": true,
+            "metadata": {
+              "technologies": [
+                "cypress"
+              ],
+              "description": "Runs Cypress Tests in src/e2e/event-registration.cy.ts in CI",
+              "help": {
+                "command": "npx cypress run --help",
+                "example": {
+                  "args": [
+                    "--dev",
+                    "--headed"
+                  ]
+                }
+              },
+              "testFileDirectives": {
+                "file": "frontend-e2e/src/e2e/event-registration.cy.ts",
+                "ignore-server-inputs": true
+              }
+            },
+            "dependsOn": [
+              {
+                "target": "serve",
+                "projects": [
+                  "frontend"
+                ],
+                "waitFor": "ready"
+              }
+            ],
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "frontend-e2e",
+              "env": {
+                "TS_NODE_COMPILER_OPTIONS": "{\"customConditions\":null}"
+              },
+              "command": "cypress run --env webServerCommand=\"npx nx run frontend:serve\" --spec src/e2e/event-registration.cy.ts --config=\"{\\\"e2e\\\":{\\\"videosFolder\\\":\\\"../dist/cypress/frontend-e2e/videos/src-e2e-event-registration-cy-ts\\\",\\\"screenshotsFolder\\\":\\\"../dist/cypress/frontend-e2e/screenshots/src-e2e-event-registration-cy-ts\\\"}}\""
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "cypress-e2e-ci": {
+            "executor": "nx:noop",
+            "cache": true,
+            "inputs": [
+              "default",
+              "^default",
+              {
+                "externalDependencies": [
+                  "cypress"
+                ]
+              }
+            ],
+            "outputs": [
+              "{workspaceRoot}/dist/cypress/frontend-e2e/videos",
+              "{workspaceRoot}/dist/cypress/frontend-e2e/screenshots"
+            ],
+            "dependsOn": [
+              {
+                "target": "cypress-e2e-ci--src/e2e/event-registration.cy.ts",
+                "params": "forward",
+                "options": "forward"
+              }
+            ],
+            "metadata": {
+              "technologies": [
+                "cypress"
+              ],
+              "description": "Runs Cypress Tests in CI",
+              "nonAtomizedTarget": "cypress-e2e",
+              "help": {
+                "command": "npx cypress run --help",
+                "example": {
+                  "args": [
+                    "--dev",
+                    "--headed"
+                  ]
+                }
+              }
+            },
+            "configurations": {},
+            "options": {},
+            "parallelism": true
+          },
+          "open-cypress": {
+            "metadata": {
+              "technologies": [
+                "cypress"
+              ],
+              "description": "Opens Cypress",
+              "help": {
+                "command": "npx cypress open --help",
+                "example": {
+                  "args": [
+                    "--dev",
+                    "--e2e"
+                  ]
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "frontend-e2e",
+              "env": {
+                "TS_NODE_COMPILER_OPTIONS": "{\"customConditions\":null}"
+              },
+              "command": "cypress open"
+            },
+            "configurations": {},
+            "parallelism": true
           }
         },
         "metadata": {
@@ -234,13 +411,15 @@
             "E2E (CI)": [
               "e2e-ci--src/example.spec.ts",
               "e2e-ci",
-              "e2e-ci--merge-reports"
+              "e2e-ci--merge-reports",
+              "cypress-e2e-ci--src/e2e/event-registration.cy.ts",
+              "cypress-e2e-ci"
             ]
           }
         },
+        "projectType": "application",
         "name": "frontend-e2e",
         "$schema": "../node_modules/nx/schemas/project-schema.json",
-        "projectType": "application",
         "sourceRoot": "frontend-e2e/src",
         "implicitDependencies": [
           "frontend"
@@ -14855,6 +15034,16 @@
         "source": "frontend-e2e",
         "target": "frontend",
         "type": "implicit"
+      },
+      {
+        "source": "frontend-e2e",
+        "target": "npm:@nx/cypress",
+        "type": "static"
+      },
+      {
+        "source": "frontend-e2e",
+        "target": "npm:cypress",
+        "type": "static"
       },
       {
         "source": "frontend-e2e",
@@ -33967,5 +34156,5 @@
   },
   "version": "6.0",
   "errors": [],
-  "computedAt": 1797289258207
+  "computedAt": 1797632746085
 }
