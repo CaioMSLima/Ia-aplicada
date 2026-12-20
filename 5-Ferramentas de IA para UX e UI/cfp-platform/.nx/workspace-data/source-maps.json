@@ -1748,6 +1748,10 @@
       "frontend-e2e/cypress.config.ts",
       "@nx/cypress/plugin"
     ],
+    "metadata.targetGroups.E2E (CI).5": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
     "targets.cypress-e2e": [
       "frontend-e2e/cypress.config.ts",
       "@nx/cypress/plugin"
@@ -1841,6 +1845,110 @@
       "@nx/cypress/plugin"
     ],
     "targets.cypress-e2e.metadata.help.example": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.outputs.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.outputs.1": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.outputs": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.inputs.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.inputs.1": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.inputs.2": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.inputs": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.cache": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.metadata": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.dependsOn.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.dependsOn": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.executor": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.options.cwd": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.options.env": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.options.command": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.options": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.metadata.technologies": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.metadata.technologies.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.metadata.description": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.metadata.help": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.metadata.help.command": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.metadata.help.example": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.metadata.testFileDirectives": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.metadata.testFileDirectives.file": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts.metadata.testFileDirectives.ignore-server-inputs": [
       "frontend-e2e/cypress.config.ts",
       "@nx/cypress/plugin"
     ],
@@ -1989,6 +2097,10 @@
       "@nx/cypress/plugin"
     ],
     "targets.cypress-e2e-ci.dependsOn.0": [
+      "frontend-e2e/cypress.config.ts",
+      "@nx/cypress/plugin"
+    ],
+    "targets.cypress-e2e-ci.dependsOn.1": [
       "frontend-e2e/cypress.config.ts",
       "@nx/cypress/plugin"
     ],

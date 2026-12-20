@@ -281,6 +281,60 @@
             "configurations": {},
             "parallelism": true
           },
+          "cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts": {
+            "outputs": [
+              "{workspaceRoot}/dist/cypress/frontend-e2e/videos/src-e2e-event-registration-ai-cy-ts",
+              "{workspaceRoot}/dist/cypress/frontend-e2e/screenshots/src-e2e-event-registration-ai-cy-ts"
+            ],
+            "inputs": [
+              "default",
+              "^default",
+              {
+                "externalDependencies": [
+                  "cypress"
+                ]
+              }
+            ],
+            "cache": true,
+            "metadata": {
+              "technologies": [
+                "cypress"
+              ],
+              "description": "Runs Cypress Tests in src/e2e/event-registration-ai.cy.ts in CI",
+              "help": {
+                "command": "npx cypress run --help",
+                "example": {
+                  "args": [
+                    "--dev",
+                    "--headed"
+                  ]
+                }
+              },
+              "testFileDirectives": {
+                "file": "frontend-e2e/src/e2e/event-registration-ai.cy.ts",
+                "ignore-server-inputs": true
+              }
+            },
+            "dependsOn": [
+              {
+                "target": "serve",
+                "projects": [
+                  "frontend"
+                ],
+                "waitFor": "ready"
+              }
+            ],
+            "executor": "nx:run-commands",
+            "options": {
+              "cwd": "frontend-e2e",
+              "env": {
+                "TS_NODE_COMPILER_OPTIONS": "{\"customConditions\":null}"
+              },
+              "command": "cypress run --env webServerCommand=\"npx nx run frontend:serve\" --spec src/e2e/event-registration-ai.cy.ts --config=\"{\\\"e2e\\\":{\\\"videosFolder\\\":\\\"../dist/cypress/frontend-e2e/videos/src-e2e-event-registration-ai-cy-ts\\\",\\\"screenshotsFolder\\\":\\\"../dist/cypress/frontend-e2e/screenshots/src-e2e-event-registration-ai-cy-ts\\\"}}\""
+            },
+            "configurations": {},
+            "parallelism": true
+          },
           "cypress-e2e-ci--src/e2e/event-registration.cy.ts": {
             "outputs": [
               "{workspaceRoot}/dist/cypress/frontend-e2e/videos/src-e2e-event-registration-cy-ts",
@@ -353,6 +407,11 @@
             ],
             "dependsOn": [
               {
+                "target": "cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts",
+                "params": "forward",
+                "options": "forward"
+              },
+              {
                 "target": "cypress-e2e-ci--src/e2e/event-registration.cy.ts",
                 "params": "forward",
                 "options": "forward"
@@ -412,6 +471,7 @@
               "e2e-ci--src/example.spec.ts",
               "e2e-ci",
               "e2e-ci--merge-reports",
+              "cypress-e2e-ci--src/e2e/event-registration-ai.cy.ts",
               "cypress-e2e-ci--src/e2e/event-registration.cy.ts",
               "cypress-e2e-ci"
             ]
@@ -34156,5 +34216,5 @@
   },
   "version": "6.0",
   "errors": [],
-  "computedAt": 1797632746085
+  "computedAt": 1797727304223
 }
