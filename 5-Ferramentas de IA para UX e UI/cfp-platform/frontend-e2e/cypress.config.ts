@@ -11,6 +11,7 @@ const preset = nxE2EPreset(import.meta.url, {
 });
 
 export default defineConfig({
+  projectId: '64yebj',
   e2e: {
     ...preset,
     baseUrl: 'http://localhost:4200',

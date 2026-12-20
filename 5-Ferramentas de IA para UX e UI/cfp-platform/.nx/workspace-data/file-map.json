@@ -49,317 +49,243 @@
   "fileMap": {
     "nonProjectFiles": [
       {
-        "file": "openspec/changes/add-cfp-dashboard/.openspec.yaml",
-        "hash": "8090485787767294009"
-      },
-      {
-        "file": "prompts/07-shared-types-e-validacao-api-reconstruido.txt",
-        "hash": "8889924726774369896"
-      },
-      {
-        "file": ".gitignore",
-        "hash": "8470057970957317349"
-      },
-      {
-        "file": "prompts/12-configuracao-cypress-nx-planejado.txt",
-        "hash": "887434433174644612"
-      },
-      {
-        "file": "openspec/specs/.gitkeep",
-        "hash": "3244421341483603138"
-      },
-      {
-        "file": ".agents/skills/openspec/SKILL.md",
-        "hash": "16077693878450727251"
-      },
-      {
-        "file": "openspec/changes/add-cfp-dashboard/specs/cfp-dashboard/spec.md",
-        "hash": "6471490301042403459"
-      },
-      {
-        "file": ".vscode/settings.json",
-        "hash": "6116244627666912728"
-      },
-      {
-        "file": ".agents/skills/.openspec-target",
-        "hash": "6088874245090643636"
-      },
-      {
-        "file": "openspec/changes/add-cfp-dashboard/proposal.md",
-        "hash": "12004835474513259193"
+        "file": "prompts/05-archive-cfp-feature.txt",
+        "hash": "2215156217637544682"
       },
       {
         "file": "docs/desenvolvimento-local.md",
         "hash": "15008198118368200593"
       },
       {
-        "file": "openspec/changes/create-event-tests/design.md",
-        "hash": "12439629794800452960"
-      },
-      {
-        "file": "prompts/08-formulario-cfp-angular-reconstruido.txt",
-        "hash": "16819097209663195011"
-      },
-      {
-        "file": "prompts/03-add-cfp-feature-reconstruido.txt",
-        "hash": "17452678396254565900"
-      },
-      {
-        "file": ".agents/skills/openspec-explore/SKILL.md",
-        "hash": "15458029501791987766"
-      },
-      {
-        "file": "openspec/changes/archive/.gitkeep",
-        "hash": "3244421341483603138"
-      },
-      {
-        "file": ".agents/skills/openspec-sync-specs/SKILL.md",
-        "hash": "13124702093957728524"
-      },
-      {
-        "file": "prompts/17-verificacao-integrada-projeto.txt",
-        "hash": "12347653475578334575"
-      },
-      {
-        "file": "prompts/15-mockup-dashboard-cfp-imagem.txt",
-        "hash": "17481612887937789714"
-      },
-      {
-        "file": "openspec/changes/create-event-tests/tasks.md",
-        "hash": "4293400181607946127"
-      },
-      {
-        "file": ".agents/skills/openspec-update-change/SKILL.md",
-        "hash": "10323522782573002570"
-      },
-      {
-        "file": "prompts/10-dashboard-angular-reconstruido.txt",
-        "hash": "8236935141370006866"
-      },
-      {
-        "file": "openspec/changes/add-cfp-feature/.openspec.yaml",
-        "hash": "6685089614829548771"
-      },
-      {
-        "file": "debug.log",
-        "hash": "16248658303710229853"
-      },
-      {
-        "file": "openspec/changes/create-event-tests/proposal.md",
-        "hash": "1452638944213756864"
-      },
-      {
-        "file": ".agents/skills/openspec-propose/SKILL.md",
-        "hash": "9213343316553354547"
-      },
-      {
-        "file": "openspec/changes/add-cfp-dashboard/design.md",
-        "hash": "10359498796118312741"
-      },
-      {
-        "file": ".agents/skills/openspec-archive-change/SKILL.md",
-        "hash": "9250027090716106659"
-      },
-      {
-        "file": "prompts/16-estados-dashboard-cfp-imagem.txt",
-        "hash": "1012509474513849633"
-      },
-      {
         "file": "openspec/changes/add-cfp-feature/proposal.md",
         "hash": "13775723102409862716"
-      },
-      {
-        "file": "eslint.config.mjs",
-        "hash": "12057952751283343288"
-      },
-      {
-        "file": "prompts/11-integracao-formulario-dashboard-reconstruido.txt",
-        "hash": "10224896818255038380"
-      },
-      {
-        "file": "jest.config.ts",
-        "hash": "14236175072743533737"
-      },
-      {
-        "file": "nx.json",
-        "hash": "9282771659654660609"
-      },
-      {
-        "file": ".agents/skills/openspec/references/answers.md",
-        "hash": "486238697676553857"
-      },
-      {
-        "file": "jest.preset.js",
-        "hash": "13737983450217408137"
-      },
-      {
-        "file": ".vscode/launch.json",
-        "hash": "8788780858178528664"
-      },
-      {
-        "file": "openspec/config.yaml",
-        "hash": "3824138819829171359"
       },
       {
         "file": ".vscode/extensions.json",
         "hash": "5078439347900406702"
       },
       {
-        "file": "prompts/04-apply-dashboard.txt",
-        "hash": "7034800620363262436"
+        "file": "api-build.log",
+        "hash": "13008345896947021176"
       },
       {
-        "file": "openspec/changes/add-cfp-feature/tasks.md",
-        "hash": "17252507241660729304"
+        "file": "prompts/17-verificacao-integrada-projeto.txt",
+        "hash": "12347653475578334575"
       },
       {
-        "file": "prompts/README.txt",
-        "hash": "9985726862382955070"
-      },
-      {
-        "file": "prompts/02-add-cfp-dashboard-imagem.txt",
-        "hash": "11221588467396039938"
-      },
-      {
-        "file": "prompts/13-cenarios-cypress-evento-planejado.txt",
-        "hash": "12017782454395235763"
-      },
-      {
-        "file": "package.json",
-        "hash": "5644744919381669477"
-      },
-      {
-        "file": ".agents/skills/openspec-apply-change/SKILL.md",
-        "hash": "4931004564599334329"
-      },
-      {
-        "file": "openspec/changes/add-cfp-feature/design.md",
-        "hash": "15986867734211134997"
-      },
-      {
-        "file": "prompts/06-ajustes-visuais-dashboard-com-imagem.txt",
-        "hash": "4244140261548916879"
-      },
-      {
-        "file": "package-lock.json",
-        "hash": "15466000389628527368"
-      },
-      {
-        "file": "openspec/changes/create-event-tests/.openspec.yaml",
-        "hash": "16857626281815717810"
-      },
-      {
-        "file": ".agents/skills/openspec/references/where-things-stand.md",
-        "hash": "12798278851641307647"
+        "file": ".agents/skills/openspec/SKILL.md",
+        "hash": "16077693878450727251"
       },
       {
         "file": "openspec/changes/add-cfp-feature/specs/cfp-submission/spec.md",
         "hash": "5732493157129050786"
       },
       {
-        "file": "prompts/14-mockup-formulario-cfp-imagem.txt",
-        "hash": "7975944913604871241"
+        "file": "nx.json",
+        "hash": "9282771659654660609"
+      },
+      {
+        "file": "openspec/config.yaml",
+        "hash": "3824138819829171359"
+      },
+      {
+        "file": "prompts/16-estados-dashboard-cfp-imagem.txt",
+        "hash": "1012509474513849633"
+      },
+      {
+        "file": ".agents/skills/openspec-propose/SKILL.md",
+        "hash": "9213343316553354547"
+      },
+      {
+        "file": "prompts/README.txt",
+        "hash": "9985726862382955070"
       },
       {
         "file": "prompts/01-create-event-tests.txt",
         "hash": "6017048206214490923"
       },
       {
-        "file": "prompts/05-archive-cfp-feature.txt",
-        "hash": "2215156217637544682"
+        "file": ".agents/skills/.openspec-target",
+        "hash": "6088874245090643636"
       },
       {
         "file": "prompts/09-api-dashboard-reconstruido.txt",
         "hash": "8845667754153928319"
       },
       {
-        "file": "openspec/changes/add-cfp-dashboard/tasks.md",
-        "hash": "10187545462484531481"
+        "file": ".gitignore",
+        "hash": "8470057970957317349"
+      },
+      {
+        "file": "openspec/changes/add-cfp-dashboard/proposal.md",
+        "hash": "12004835474513259193"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "13737983450217408137"
+      },
+      {
+        "file": ".agents/skills/openspec-apply-change/SKILL.md",
+        "hash": "4931004564599334329"
       },
       {
         "file": "tsconfig.base.json",
         "hash": "3697568380219878071"
       },
       {
-        "file": "api-build.log",
-        "hash": "13008345896947021176"
+        "file": "prompts/13-cenarios-cypress-evento-planejado.txt",
+        "hash": "12017782454395235763"
+      },
+      {
+        "file": "openspec/changes/add-cfp-feature/.openspec.yaml",
+        "hash": "6685089614829548771"
+      },
+      {
+        "file": ".vscode/launch.json",
+        "hash": "8788780858178528664"
+      },
+      {
+        "file": "openspec/changes/add-cfp-feature/design.md",
+        "hash": "15986867734211134997"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "15466000389628527368"
+      },
+      {
+        "file": ".vscode/settings.json",
+        "hash": "6116244627666912728"
+      },
+      {
+        "file": ".agents/skills/openspec-explore/SKILL.md",
+        "hash": "15458029501791987766"
+      },
+      {
+        "file": "prompts/06-ajustes-visuais-dashboard-com-imagem.txt",
+        "hash": "4244140261548916879"
+      },
+      {
+        "file": ".agents/skills/openspec-sync-specs/SKILL.md",
+        "hash": "13124702093957728524"
+      },
+      {
+        "file": "openspec/changes/create-event-tests/tasks.md",
+        "hash": "4293400181607946127"
+      },
+      {
+        "file": "prompts/12-configuracao-cypress-nx-planejado.txt",
+        "hash": "887434433174644612"
+      },
+      {
+        "file": "openspec/changes/add-cfp-dashboard/tasks.md",
+        "hash": "10187545462484531481"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "12057952751283343288"
+      },
+      {
+        "file": "prompts/03-add-cfp-feature-reconstruido.txt",
+        "hash": "17452678396254565900"
+      },
+      {
+        "file": "prompts/10-dashboard-angular-reconstruido.txt",
+        "hash": "8236935141370006866"
+      },
+      {
+        "file": "openspec/changes/add-cfp-dashboard/.openspec.yaml",
+        "hash": "8090485787767294009"
+      },
+      {
+        "file": "jest.config.ts",
+        "hash": "14236175072743533737"
+      },
+      {
+        "file": ".agents/skills/openspec-archive-change/SKILL.md",
+        "hash": "9250027090716106659"
+      },
+      {
+        "file": "openspec/changes/create-event-tests/.openspec.yaml",
+        "hash": "16857626281815717810"
+      },
+      {
+        "file": "prompts/14-mockup-formulario-cfp-imagem.txt",
+        "hash": "7975944913604871241"
+      },
+      {
+        "file": "prompts/04-apply-dashboard.txt",
+        "hash": "7034800620363262436"
+      },
+      {
+        "file": "openspec/specs/.gitkeep",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "openspec/changes/add-cfp-dashboard/specs/cfp-dashboard/spec.md",
+        "hash": "6471490301042403459"
+      },
+      {
+        "file": "openspec/changes/add-cfp-dashboard/design.md",
+        "hash": "10359498796118312741"
+      },
+      {
+        "file": "debug.log",
+        "hash": "16248658303710229853"
+      },
+      {
+        "file": "package.json",
+        "hash": "5644744919381669477"
+      },
+      {
+        "file": "prompts/07-shared-types-e-validacao-api-reconstruido.txt",
+        "hash": "8889924726774369896"
+      },
+      {
+        "file": "prompts/15-mockup-dashboard-cfp-imagem.txt",
+        "hash": "17481612887937789714"
+      },
+      {
+        "file": "openspec/changes/add-cfp-feature/tasks.md",
+        "hash": "17252507241660729304"
+      },
+      {
+        "file": ".agents/skills/openspec-update-change/SKILL.md",
+        "hash": "10323522782573002570"
+      },
+      {
+        "file": ".agents/skills/openspec/references/answers.md",
+        "hash": "486238697676553857"
+      },
+      {
+        "file": "openspec/changes/create-event-tests/design.md",
+        "hash": "12439629794800452960"
+      },
+      {
+        "file": ".agents/skills/openspec/references/where-things-stand.md",
+        "hash": "12798278851641307647"
+      },
+      {
+        "file": "prompts/11-integracao-formulario-dashboard-reconstruido.txt",
+        "hash": "10224896818255038380"
+      },
+      {
+        "file": "openspec/changes/archive/.gitkeep",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "prompts/08-formulario-cfp-angular-reconstruido.txt",
+        "hash": "16819097209663195011"
+      },
+      {
+        "file": "openspec/changes/create-event-tests/proposal.md",
+        "hash": "1452638944213756864"
+      },
+      {
+        "file": "prompts/02-add-cfp-dashboard-imagem.txt",
+        "hash": "11221588467396039938"
       }
     ],
     "projectFileMap": {
-      "api-e2e": [
-        {
-          "file": "api-e2e/eslint.config.mjs",
-          "hash": "4306073681789860965"
-        },
-        {
-          "file": "api-e2e/jest.config.cts",
-          "hash": "14961014252722642131"
-        },
-        {
-          "file": "api-e2e/project.json",
-          "hash": "15352867437349278041"
-        },
-        {
-          "file": "api-e2e/src/api/api.spec.ts",
-          "hash": "4747019362565984448",
-          "deps": [
-            "npm:axios"
-          ]
-        },
-        {
-          "file": "api-e2e/src/support/global-setup.ts",
-          "hash": "3444053551545844372",
-          "deps": [
-            "npm:@nx/node"
-          ]
-        },
-        {
-          "file": "api-e2e/src/support/global-teardown.ts",
-          "hash": "18176614999450167852",
-          "deps": [
-            "npm:@nx/node"
-          ]
-        },
-        {
-          "file": "api-e2e/src/support/test-setup.ts",
-          "hash": "11749744855473391997",
-          "deps": [
-            "npm:axios"
-          ]
-        },
-        {
-          "file": "api-e2e/tsconfig.json",
-          "hash": "2346920493880922870"
-        },
-        {
-          "file": "api-e2e/tsconfig.spec.json",
-          "hash": "17514012667061082414"
-        }
-      ],
-      "shared-types": [
-        {
-          "file": "shared-types/project.json",
-          "hash": "9746499937434441341"
-        },
-        {
-          "file": "shared-types/src/event.dto.ts",
-          "hash": "5824329538820170593",
-          "deps": [
-            "npm:class-validator"
-          ]
-        },
-        {
-          "file": "shared-types/src/index.ts",
-          "hash": "2927846051090424485"
-        },
-        {
-          "file": "shared-types/src/speaker.dto.ts",
-          "hash": "12969280424526553066",
-          "deps": [
-            "npm:class-validator"
-          ]
-        }
-      ],
       "api": [
         {
           "file": "api/eslint.config.mjs",
@@ -484,57 +410,28 @@
           ]
         }
       ],
-      "frontend-e2e": [
+      "shared-types": [
         {
-          "file": "frontend-e2e/cypress.config.ts",
-          "hash": "18350122100908428807",
+          "file": "shared-types/project.json",
+          "hash": "9746499937434441341"
+        },
+        {
+          "file": "shared-types/src/event.dto.ts",
+          "hash": "5824329538820170593",
           "deps": [
-            "npm:@nx/cypress",
-            "npm:cypress"
+            "npm:class-validator"
           ]
         },
         {
-          "file": "frontend-e2e/eslint.config.mjs",
-          "hash": "10159598625421709154",
+          "file": "shared-types/src/index.ts",
+          "hash": "2927846051090424485"
+        },
+        {
+          "file": "shared-types/src/speaker.dto.ts",
+          "hash": "12969280424526553066",
           "deps": [
-            "npm:eslint-plugin-playwright"
+            "npm:class-validator"
           ]
-        },
-        {
-          "file": "frontend-e2e/playwright.config.mts",
-          "hash": "15596407372200705173",
-          "deps": [
-            "npm:@playwright/test",
-            "npm:@nx/playwright",
-            "npm:@nx/devkit"
-          ]
-        },
-        {
-          "file": "frontend-e2e/project.json",
-          "hash": "9589688224954893727"
-        },
-        {
-          "file": "frontend-e2e/src/e2e/event-registration.cy.ts",
-          "hash": "17485912774354057358"
-        },
-        {
-          "file": "frontend-e2e/src/example.spec.ts",
-          "hash": "1525020882581341903",
-          "deps": [
-            "npm:@playwright/test"
-          ]
-        },
-        {
-          "file": "frontend-e2e/src/support/e2e.ts",
-          "hash": "4595979742548113990"
-        },
-        {
-          "file": "frontend-e2e/tsconfig.cypress.json",
-          "hash": "5557803723095070069"
-        },
-        {
-          "file": "frontend-e2e/tsconfig.json",
-          "hash": "13846846826580276482"
         }
       ],
       "frontend": [
@@ -673,6 +570,113 @@
         {
           "file": "frontend/tsconfig.spec.json",
           "hash": "6501866911986492693"
+        }
+      ],
+      "api-e2e": [
+        {
+          "file": "api-e2e/eslint.config.mjs",
+          "hash": "4306073681789860965"
+        },
+        {
+          "file": "api-e2e/jest.config.cts",
+          "hash": "14961014252722642131"
+        },
+        {
+          "file": "api-e2e/project.json",
+          "hash": "15352867437349278041"
+        },
+        {
+          "file": "api-e2e/src/api/api.spec.ts",
+          "hash": "4747019362565984448",
+          "deps": [
+            "npm:axios"
+          ]
+        },
+        {
+          "file": "api-e2e/src/support/global-setup.ts",
+          "hash": "3444053551545844372",
+          "deps": [
+            "npm:@nx/node"
+          ]
+        },
+        {
+          "file": "api-e2e/src/support/global-teardown.ts",
+          "hash": "18176614999450167852",
+          "deps": [
+            "npm:@nx/node"
+          ]
+        },
+        {
+          "file": "api-e2e/src/support/test-setup.ts",
+          "hash": "11749744855473391997",
+          "deps": [
+            "npm:axios"
+          ]
+        },
+        {
+          "file": "api-e2e/tsconfig.json",
+          "hash": "2346920493880922870"
+        },
+        {
+          "file": "api-e2e/tsconfig.spec.json",
+          "hash": "17514012667061082414"
+        }
+      ],
+      "frontend-e2e": [
+        {
+          "file": "frontend-e2e/cypress.config.ts",
+          "hash": "2712657875547562432",
+          "deps": [
+            "npm:@nx/cypress",
+            "npm:cypress"
+          ]
+        },
+        {
+          "file": "frontend-e2e/eslint.config.mjs",
+          "hash": "10159598625421709154",
+          "deps": [
+            "npm:eslint-plugin-playwright"
+          ]
+        },
+        {
+          "file": "frontend-e2e/playwright.config.mts",
+          "hash": "15596407372200705173",
+          "deps": [
+            "npm:@playwright/test",
+            "npm:@nx/playwright",
+            "npm:@nx/devkit"
+          ]
+        },
+        {
+          "file": "frontend-e2e/project.json",
+          "hash": "9589688224954893727"
+        },
+        {
+          "file": "frontend-e2e/src/e2e/event-registration-ai.cy.ts",
+          "hash": "17437873269530191271"
+        },
+        {
+          "file": "frontend-e2e/src/e2e/event-registration.cy.ts",
+          "hash": "17485912774354057358"
+        },
+        {
+          "file": "frontend-e2e/src/example.spec.ts",
+          "hash": "1525020882581341903",
+          "deps": [
+            "npm:@playwright/test"
+          ]
+        },
+        {
+          "file": "frontend-e2e/src/support/e2e.ts",
+          "hash": "4595979742548113990"
+        },
+        {
+          "file": "frontend-e2e/tsconfig.cypress.json",
+          "hash": "5557803723095070069"
+        },
+        {
+          "file": "frontend-e2e/tsconfig.json",
+          "hash": "13846846826580276482"
         }
       ]
     }
