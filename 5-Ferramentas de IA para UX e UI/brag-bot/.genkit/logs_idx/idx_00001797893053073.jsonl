@@ -1,0 +1,4 @@
+{"timestamp":1797893055732,"severityText":"WARN","severityNumber":13,"file":"logs-2026-12-21-19.jsonl","offset":2145,"length":276}
+{"traceId":"a653b45677dd1ed1f221221d92361500","spanId":"02443d2938b7f91a","timestamp":1797893073060,"severityText":"ERROR","severityNumber":17,"file":"logs-2026-12-21-19.jsonl","offset":2421,"length":3220}
+{"timestamp":1797893193981,"severityText":"WARN","severityNumber":13,"file":"logs-2026-12-21-19.jsonl","offset":5641,"length":276}
+{"timestamp":1797893196829,"severityText":"ERROR","severityNumber":17,"file":"logs-2026-12-21-19.jsonl","offset":5917,"length":265}

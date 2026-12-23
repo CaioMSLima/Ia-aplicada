@@ -1,0 +1,78 @@
+# Local environment
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+
+# compiled output
+dist
+tmp
+out-tsc
+*.tsbuildinfo
+.vite/
+.eslintcache
+
+# dependencies
+node_modules
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+/.sass-cache
+/connect.lock
+coverage/
+playwright-report/
+test-results/
+blob-report/
+*.log
+/typings
+
+# System Files
+.DS_Store
+Thumbs.db
+
+.nx/cache
+.nx/workspace-data
+
+.angular
+.playwright-mcp
+
+vite.config.*.timestamp*
+vitest.config.*.timestamp*
+
+.nx/polygraph
+.nx/self-healing
+.nx/migrate-runs
+
+# Local AI assistants and generated Nx guidance
+/.agents/
+/.claude/
+/.codex/
+/.cursor/
+/.gemini/
+/.opencode/
+/opencode.json
+/CLAUDE.md
+/.github/agents/ci-monitor-subagent.agent.md
+/.github/prompts/monitor-ci.prompt.md
+/.github/instructions/nx.instructions.md
+/.github/skills/monitor-ci/
+/.github/skills/link-workspace-packages/
+/.github/skills/nx-*/
+/tools/ai-migrations/

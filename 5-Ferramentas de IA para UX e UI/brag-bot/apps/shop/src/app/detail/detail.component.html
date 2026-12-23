@@ -1,0 +1,30 @@
+<main class="wrap detail py-12">
+  <a routerLink="/" class="back inline-flex items-center gap-2">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20 12H4m7-7-7 7 7 7" />
+    </svg>
+    Voltar ao Dashboard
+  </a>
+  @if (brag(); as item) {
+    <article class="panel">
+      <h1>{{ item.title }}</h1>
+      <h2>Contexto</h2>
+      <p>{{ item.context }}</p>
+      <h2>Impacto</h2>
+      <p>{{ item.impact }}</p>
+      <h2>Métricas</h2>
+      <p>{{ item.metrics }}</p>
+      <h2>Tecnologias</h2>
+      <div class="tags">
+        @for (tech of item.technologies; track tech) {
+          <span>{{ tech }}</span>
+        }
+      </div>
+    </article>
+  } @else {
+    <article class="panel">
+      <h1>Conquista não encontrada</h1>
+      <p>As conquistas ficam disponíveis até você recarregar a página.</p>
+    </article>
+  }
+</main>

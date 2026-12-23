@@ -1,0 +1,92 @@
+<header>
+  <div class="wrap flex items-center justify-between gap-2">
+    <h1 class="flex items-center gap-3">
+      <img src="bot.svg" width="38" height="38" alt="" />
+      <span>Brag-Bot <span class="course">| Pós IA UNIPDS</span></span>
+    </h1>
+    <span class="mode flex items-center gap-2">Gemini</span>
+  </div>
+</header>
+
+<main class="wrap pb-14">
+  <section class="hero">
+    <h2>Destile suas <em>conquistas</em></h2>
+    <p>Transforme o que você fez em resultados que mostram seu impacto.</p>
+    <img src="trophy.svg" alt="" />
+  </section>
+
+  <form class="panel composer" (submit)="submit($event)">
+    <label class="flex items-center gap-2" for="prompt">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M14 5l5 5m-16 11 5-1L21 7a2 2 0 0 0 0-3l-1-1a2 2 0 0 0-3 0L4 16z"
+        />
+      </svg>
+      O que você conquistou?
+    </label>
+    <textarea
+      #field
+      id="prompt"
+      maxlength="1000"
+      required
+      rows="3"
+      [value]="prompt()"
+      (input)="prompt.set(field.value)"
+      [disabled]="service.loading()"
+      placeholder="Ex.: Automatizei um processo manual que levava 3 horas por semana usando Python..."
+    ></textarea>
+    <div class="flex items-center justify-between gap-2">
+      <small>{{ prompt().length }} / 1000</small>
+      <button
+        type="submit"
+        [disabled]="!prompt().trim() || service.loading()"
+        aria-live="polite"
+      >
+        @if (service.loading()) {
+          <span class="spinner motion-safe:animate-spin"></span> Destilando...
+        } @else {
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M10 4Q11 13 19 14Q11 15 10 23Q9 15 1 14Q9 13 10 4ZM19 1v7m-3.5-3.5h7M4 3v4M2 5h4"
+            />
+          </svg>
+          Destilar Conquista
+        }
+      </button>
+    </div>
+    @if (service.error()) {
+      <p role="alert">{{ service.error() }}</p>
+    }
+  </form>
+
+  <section class="collection" aria-labelledby="list">
+    <h2 id="list" class="flex items-center gap-3" aria-live="polite">
+      Minhas conquistas <span>{{ service.brags().length }}</span>
+    </h2>
+    <div class="grid gap-5 md:grid-cols-3">
+      @for (item of service.brags(); track item.id) {
+        <a class="panel card flex flex-col" [routerLink]="['/detail', item.id]">
+          <div class="flex items-center justify-between">
+            <span class="symbol">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M10 3Q11 12 20 13Q11 14 10 23Q9 14 1 13Q9 12 10 3ZM19 1v7m-3.5-3.5h7"
+                />
+              </svg>
+            </span>
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 19 19 5M6 5h13v13" />
+            </svg>
+          </div>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.impact }}</p>
+          <div class="tags mt-auto">
+            @for (tech of item.technologies; track tech) {
+              <span>{{ tech }}</span>
+            }
+          </div>
+        </a>
+      }
+    </div>
+  </section>
+</main>
